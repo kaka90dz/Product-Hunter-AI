@@ -42,6 +42,19 @@ par les critères fournisseurs/logistique (étape 5).
 - Écartés : housse pare-brise (1,49 € chez Action), tapis à lécher, organiseurs auto, vaporisateur d'huile, cerceau,
   cubes de compression, parapluie bulle, produits animaux (l'utilisateur n'a pas d'animal pour filmer).
 
+### Recherche produit France — séance du 29/11/2026 (ne pas refaire)
+Marché retenu : France + Belgique (déc. → juin), puis Québec (sept. →), une seule boutique (Shopify Markets).
+Critères ajoutés : introuvable chez Action/Lidl/Gifi ; sans prise ; livrable UE et Amérique du Nord ; +3 € douane UE.
+Écartés avec preuve (prix magasins FR relevés) : nettoyeur de vitres magnétique (Action), gel nettoyant (Gifi 1,48 €),
+rasoir anti-bouloches (Action 3 €, Lidl 4,99 €), grattoir à givre avec gant (Action 0,99 €), organisateur de coffre
+(Action 10 €), distributeur liquide vaisselle (Action 3 €), mini-imprimante thermique (Lidl 19,99 €), lampe cristal
+tactile (Action 4,99 €), chauffe-tasse (Lidl 8,99 €), gourde aromatisée (marque Air Up), cadeaux personnalisés
+(marché saturé, POD UE 22–30 €, marque Spotify), coussin chauffant (Lidl 11,99 € ; AliExpress 13–26 € → marge < 30 %),
+sous-main chauffant (Lanaform 47–60 € ; AliExpress 17–27 € + 3 € → marge ~44 %).
+Conclusion : en France, les gadgets bon marché sont tués par les magasins discount. Il manque la source de preuve
+décisive : bibliothèque publicitaire Meta (France) et TikTok Creative Center, à consulter par l'utilisateur.
+Note : en organique (sans pub), le seuil « prix ≥ 3–4 × coût » vient des vidéos sur la pub payante ; ≥ 2,5 × peut suffire.
+
 ### Analyses déjà faites (ne pas refaire)
 - Audit des sources (25 et 27/11/2026) : voir `config/sources.yaml`.
 - Règles YouTube (27/11/2026) : voir `DECISIONS.md` D4.
