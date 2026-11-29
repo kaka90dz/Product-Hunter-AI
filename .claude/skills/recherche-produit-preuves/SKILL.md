@@ -55,7 +55,9 @@ Une demande vague (« trouve-moi un produit gagnant ») donne une réponse sans 
 ## Sources gratuites autorisées (vérifiées le 29/11/2026)
 - Recherche web (prix publics, tests, avis), AliExpress en consultation ponctuelle (prix, ventes, notes),
   base du logiciel (`python -m phai status`, branche data), transcriptions YouTube via CleanTranscript (10/jour, sans clé) et youtube-transcript.ai (10/jour, `Authorization: Bearer proxy-injected`) et Supadata (100/mois, `x-api-key: proxy-injected`, GET https://api.supadata.ai/v1/youtube/transcript?url=…&text=true).
-- Bibliothèque publicitaire Meta, Reddit, avis Amazon, TikTok Creative Center : **bloqués depuis le cloud**.
+- Reddit : via recherche Google limitée à reddit.com (API HasData, `x-api-key: proxy-injected`, GET https://api.hasdata.com/scrape/google/serp?q=site:reddit.com+…).
+- **Coût livré UE : ajouter 3 € de droit de douane par article** (colis < 150 € hors UE, depuis le 01/07/2026).
+- Bibliothèque publicitaire Meta, avis Amazon, TikTok Creative Center : **bloqués depuis le cloud**.
   Accès possible seulement via le navigateur de l'utilisateur (captures, liens, ou Claude in Chrome sur son ordinateur).
 - Le connecteur Facebook `ads_library_search` est inutilisable pour ça (recherche floue, pas de tri par ancienneté).
 - Outils payants cités par les vidéos (Trendtrack, Winning Hunter, Volo, Minea) : **exclus** (budget 0 €).

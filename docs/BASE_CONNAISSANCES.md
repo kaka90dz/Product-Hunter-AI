@@ -123,9 +123,42 @@ ce qui vend déjà.
 
 ---
 
-## 5. Reddit
-Inaccessible depuis le serveur cloud : Reddit renvoie 403 et refuse aussi l'outil de recherche web de Claude.
-Possibilités : extension Chrome de Claude sur l'ordinateur de l'utilisateur, ou copier/coller de discussions.
+## 5. Reddit (14 recherches, ~140 discussions, 29/11/2026)
+Accès : API Reddit fermée aux nouveaux développeurs ; Reddit bloque le serveur et l'outil de recherche de Claude.
+Méthode retenue, conforme : **recherche Google limitée à reddit.com via l'API HasData** (titres + extraits uniquement ;
+1 000 crédits gratuits ; clé injectée par le proxy, en-tête `x-api-key`). Services qui aspirent Reddit : exclus.
+
+**Recherche produit**
+- Avis dominant : « l'IA est très bien pour une partie de la recherche, pas pour savoir ce qui se vend vraiment ».
+  Lui donner ses contraintes, puis vérifier soi-même demande et concurrence.
+- Validation gratuite citée : Google Trends (US, CA, AU) ; dans la bibliothèque Meta, la **plus ancienne pub encore active**
+  d'un concurrent (si elle tourne depuis longtemps, elle est sans doute rentable).
+- Test de demande sans pub : une annonce Facebook Marketplace a obtenu 211 clics, 9 enregistrements et 7 messages en
+  3 jours (ne jamais encaisser d'argent pour un produit qu'on n'a pas).
+- Filtres : arrête-t-il le défilement ? a-t-il plusieurs angles ? Commencer avec AliExpress + DSers, agent privé ensuite.
+
+**Organique**
+- « 300 000 vues TikTok la première semaine, seulement 3 ventes » : **des vues ne font pas des ventes**.
+- Normal au début : 200 à 300 vues par vidéo ; certains restent bloqués des mois. Un utilisateur se demande s'il faut
+  abandonner après **60 Reels**.
+- Reels « trop dropshipping » = ignorés : faire du contenu qui ressemble à du vrai contenu, pas à une pub.
+- **Géographie** : une personne en Argentine visant les États-Unis : presque 100 % de ses spectateurs étaient argentins.
+  L'audience suit le pays du compte et du téléphone.
+- Partage de succès : « 3 700 $ en 12 jours, la première vidéo virale 16 jours après le lancement » ; « 0 £ dépensé,
+  65 % de marge ».
+
+**Boutique avec Claude**
+- Connecteur Shopify officiel dans l'annuaire de Claude : « aucune connaissance en code nécessaire ».
+- Faire travailler Claude sur une **copie** du thème ; lui donner des données structurées (CSV) et des consignes claires.
+- Éviter de faire créer des applications Shopify par Claude (il peut se fier à une ancienne documentation).
+- Ne pas passer des semaines à peaufiner la boutique : la tester vite. Freins à l'achat les plus cités : proposition
+  de valeur absente en haut de page, pas de preuves (avis), lenteur ; passer une commande test.
+
+**France / fiscalité**
+- Micro-entreprise : franchise de TVA jusqu'à un plafond (montant à vérifier pour 2026).
+- **Depuis le 1er juillet 2026 : droit de douane de 3 € par article** (ou par catégorie, selon les sources) sur les
+  colis de moins de 150 € venant de l'extérieur de l'UE, jusqu'au 1er juillet 2028 ([Commission européenne](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en)).
+  À ajouter au coût de chaque produit expédié de Chine, sauf s'il est déjà inclus par le fournisseur (à vérifier).
 
 ---
 
