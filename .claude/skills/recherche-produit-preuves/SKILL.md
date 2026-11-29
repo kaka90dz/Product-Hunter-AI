@@ -1,6 +1,6 @@
 ---
 name: recherche-produit-preuves
-description: Méthode de recherche de produit « par les preuves » (synthèse de 4 vidéos YouTube sur la recherche produit avec Claude, adaptée au cahier des charges). À utiliser quand l'utilisateur demande de trouver, valider ou comparer un produit à vendre.
+description: Méthode de recherche de produit « par les preuves » (synthèse de 9 vidéos YouTube sur la recherche produit avec Claude, adaptée au cahier des charges). À utiliser quand l'utilisateur demande de trouver, valider ou comparer un produit à vendre.
 ---
 
 # Recherche de produit par les preuves
@@ -26,6 +26,17 @@ Une demande vague (« trouve-moi un produit gagnant ») donne une réponse sans 
 5. **Noter sur 100** avec preuves ; < 70 = abandonner ; ≥ 70 = approfondir. Viser 10 candidats suivis dans un tableau.
 6. Pour le meilleur : « pourquoi il se vend » (angles, audience, raisons d'achat) puis « produits similaires pour la même
    audience ou le même problème ».
+
+## Apports des vidéos 5 à 9 (lues le 29/11/2026)
+- **Fenêtres 30 / 60 / 90 jours** (Ricky Amador) : chercher ce qui montera dans les 3 prochains mois (saison, fêtes, météo).
+- **5 validations** (Alexander Shenton) : ventes actuelles ; plusieurs vendeurs ; marge 50–70 % ; problème clair ;
+  plusieurs angles possibles (plusieurs publics : bureau, étudiants, seniors…).
+- **Avatars** (Ecom King) : 3 à 5 personnes précises, chacune avec « la phrase qu'elle dit à un ami » ; un angle = une page
+  produit dédiée ; on laisse les chiffres départager les angles, pas l'intuition.
+- **Mots des clients** : avis Amazon/Trustpilot, commentaires YouTube (API YouTube autorisée), Reddit → objections et accroches.
+- **Fournisseur** : AliExpress pour repérer, agent privé / 3PL une fois les ventes là (qualité, délais 3–7 j, emballage).
+- **Interdit** : générer de faux témoignages vidéo par IA (montré dans une vidéo) = faux avis ; copier les visuels concurrents.
+- Biais : 8 vidéos sur 9 visent la **publicité payante Facebook** et vendent un outil payant ; les adapter à l'organique.
 
 ## Sources gratuites autorisées (vérifiées le 29/11/2026)
 - Recherche web (prix publics, tests, avis), AliExpress en consultation ponctuelle (prix, ventes, notes),
