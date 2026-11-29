@@ -34,6 +34,14 @@ infuser basket, cane earrings, 2-in-1 cordless electric broom, phone holder, spo
 génériques (kitchen tools, water pump, dc fans) et matériel lourd (smith machine, power rack) — filtrés plus tard
 par les critères fournisseurs/logistique (étape 5).
 
+### Recherche produit manuelle (27–29/11/2026)
+- Méthode tirée de 4 vidéos YouTube → skill `.claude/skills/recherche-produit-preuves`.
+- Retenu (confiance moyenne) : **barre lumineuse pour écran** — AliExpress 12,49 € livré FR, 4 000+ ventes, 4,9★ ;
+  vendue ~40 € (Nedis, LDLC) à 110 € (BenQ). Plaintes fréquentes : reflets, éclairage inégal, écrans incurvés, webcam.
+  Reste à vérifier : délai de livraison FR, preuves TikTok, certificats CE.
+- Écartés : housse pare-brise (1,49 € chez Action), tapis à lécher, organiseurs auto, vaporisateur d'huile, cerceau,
+  cubes de compression, parapluie bulle, produits animaux (l'utilisateur n'a pas d'animal pour filmer).
+
 ### Analyses déjà faites (ne pas refaire)
 - Audit des sources (25 et 27/11/2026) : voir `config/sources.yaml`.
 - Règles YouTube (27/11/2026) : voir `DECISIONS.md` D4.

@@ -2,7 +2,18 @@
   "mcpServers": {
     "playwright": {
       "command": "npx",
-      "args": ["playwright-mcp", "--headless", "--isolated", "--executable-path", "/opt/pw-browsers/chromium", "--no-sandbox"]
+      "args": [
+        "playwright-mcp",
+        "--headless",
+        "--isolated",
+        "--executable-path",
+        "/opt/pw-browsers/chromium",
+        "--no-sandbox"
+      ]
+    },
+    "cleantranscript": {
+      "type": "http",
+      "url": "https://cleantranscript.com/mcp"
     }
   }
 }
