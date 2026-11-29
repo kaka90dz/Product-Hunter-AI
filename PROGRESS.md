@@ -35,7 +35,7 @@ génériques (kitchen tools, water pump, dc fans) et matériel lourd (smith mach
 par les critères fournisseurs/logistique (étape 5).
 
 ### Recherche produit manuelle (27–29/11/2026)
-- Méthode tirée de 18 vidéos YouTube (9 recherche produit + 9 TikTok organique) → skill `.claude/skills/recherche-produit-preuves`.
+- Base de connaissances : 43 vidéos YouTube → docs/BASE_CONNAISSANCES.md (produit, organique, boutique). Supadata : 25 crédits utilisés sur 100 (novembre). → skill `.claude/skills/recherche-produit-preuves`.
 - Retenu (confiance moyenne) : **barre lumineuse pour écran** — AliExpress 12,49 € livré FR, 4 000+ ventes, 4,9★ ;
   vendue ~40 € (Nedis, LDLC) à 110 € (BenQ). Plaintes fréquentes : reflets, éclairage inégal, écrans incurvés, webcam.
   Reste à vérifier : délai de livraison FR, preuves TikTok, certificats CE.

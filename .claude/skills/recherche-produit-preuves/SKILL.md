@@ -1,6 +1,6 @@
 ---
 name: recherche-produit-preuves
-description: Méthode de recherche de produit « par les preuves » (synthèse de 18 vidéos YouTube sur la recherche produit avec Claude, adaptée au cahier des charges). À utiliser quand l'utilisateur demande de trouver, valider ou comparer un produit à vendre.
+description: Méthode de recherche de produit « par les preuves » (synthèse de 43 vidéos YouTube ; détail complet dans docs/BASE_CONNAISSANCES.md sur la recherche produit avec Claude, adaptée au cahier des charges). À utiliser quand l'utilisateur demande de trouver, valider ou comparer un produit à vendre.
 ---
 
 # Recherche de produit par les preuves
@@ -54,7 +54,7 @@ Une demande vague (« trouve-moi un produit gagnant ») donne une réponse sans 
 
 ## Sources gratuites autorisées (vérifiées le 29/11/2026)
 - Recherche web (prix publics, tests, avis), AliExpress en consultation ponctuelle (prix, ventes, notes),
-  base du logiciel (`python -m phai status`, branche data), transcriptions YouTube via CleanTranscript (10/jour, sans clé) et youtube-transcript.ai (10/jour, clé injectée par le proxy : `Authorization: Bearer proxy-injected`).
+  base du logiciel (`python -m phai status`, branche data), transcriptions YouTube via CleanTranscript (10/jour, sans clé) et youtube-transcript.ai (10/jour, `Authorization: Bearer proxy-injected`) et Supadata (100/mois, `x-api-key: proxy-injected`, GET https://api.supadata.ai/v1/youtube/transcript?url=…&text=true).
 - Bibliothèque publicitaire Meta, Reddit, avis Amazon, TikTok Creative Center : **bloqués depuis le cloud**.
   Accès possible seulement via le navigateur de l'utilisateur (captures, liens, ou Claude in Chrome sur son ordinateur).
 - Le connecteur Facebook `ads_library_search` est inutilisable pour ça (recherche floue, pas de tri par ancienneté).

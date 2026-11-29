@@ -21,6 +21,13 @@
       "headers": {
         "Authorization": "Bearer proxy-injected"
       }
+    },
+    "supadata": {
+      "type": "http",
+      "url": "https://api.supadata.ai/mcp",
+      "headers": {
+        "x-api-key": "proxy-injected"
+      }
     }
   }
 }
