@@ -1,6 +1,6 @@
 # Base de connaissances — produit gagnant, marketing organique, boutique avec Claude
 
-> Synthèse de **43 vidéos YouTube** (transcriptions lues les 29/11/2026 via CleanTranscript, youtube-transcript.ai et
+> Synthèse de **55 vidéos YouTube** (transcriptions lues les 29/11/2026 via CleanTranscript, youtube-transcript.ai et
 > Supadata) + guides écrits (Carro, Copyfy, Trendtrack). Chiffres de revenus annoncés par les créateurs : **non vérifiés**.
 > La plupart des vidéos vendent un outil ou une formation (lien d'affiliation) : leurs conseils sont filtrés ici.
 > Reddit : inaccessible depuis le cloud (403 et refus du moteur de recherche) — voir la section 5.
@@ -162,11 +162,47 @@ Méthode retenue, conforme : **recherche Google limitée à reddit.com via l'API
 
 ---
 
-## Sources (43 vidéos)
+## 6. Vidéos faites avec l'IA et idées de vidéos (12 vidéos + 8 recherches Reddit, 29/11/2026)
+
+### Avatars et faux « clients » générés par IA (UGC IA) : à éviter en organique
+- Une agence TikTok Shop qui a dépensé **plus de 100 000 $** en vidéos IA : ça a marché **environ 6 mois** (une vidéo à
+  60 M de vues), puis plus du tout en 2026. L'algorithme repère les vidéos non réelles, les comptes finissent bannis,
+  le public reconnaît le format et ne fait plus confiance ; une fois soignées par un humain, ces vidéos coûtaient
+  **autant** que de vrais créateurs. Prévision : Instagram, Facebook et YouTube suivront.
+- Reddit : « l'UGC IA fait des vues, le vrai UGC fait des ventes » ; contenu qui « meurt » après un temps ; commentaires
+  qui démasquent l'IA. Quelques succès rapportés surtout en **publicité payante** (11 tests sur 20 gagnés au taux de clic).
+- Plateformes : TikTok et Instagram **étiquettent** le contenu IA ; Instagram limiterait la portée des profils IA non
+  déclarés. Retirer les marqueurs IA = contournement : interdit.
+- Droit : un faux témoignage (personne générée qui dit « je l'ai utilisé ») est une **pratique commerciale trompeuse**.
+
+### Ce qui fonctionne avec l'IA, honnêtement
+- **Hybride** : vous filmez le produit vous-même (**mains seulement**, sans visage), l'IA fait le reste : script, voix off,
+  sous-titres, montage, variantes. Recommandé par plusieurs vidéos (« un humain doit rester dans la boucle »).
+- **Formats non trompeurs** : animations et explications (« et si… », mini-dessins animés générés par Claude Code —
+  une chaîne annonce 1 M de vues au premier reel), diaporamas photo (un utilisateur Reddit : 1 000 $ en 5 jours,
+  invérifié), texte à l'écran + démonstration, « micro-drames » scénarisés autour du produit.
+- Outils cités : Sora 2, Veo, Kling, Higgsfield, Arcads, InVideo, Creatify (payants) ; ElevenLabs (voix) ;
+  Claude Code + Remotion (animations codées, disponible dans ce projet).
+
+### Trouver des idées de vidéos virales avec Claude
+- **Erreur n°1** : « écris-moi 10 accroches virales » → 10 suppositions. Claude n'a jamais ouvert TikTok.
+- **Méthode** : 1) rassembler 10 à 20 vidéos **récentes** qui ont percé dans la niche (outliers : bien plus de vues que
+  d'habitude pour le compte) ; 2) les transcrire, lire les commentaires ; 3) demander à Claude de **classer les accroches
+  par structure** (pas par sujet) et d'expliquer la rétention et l'appel à l'action ; 4) « voler la structure, pas les
+  mots » ; 5) générer 3 scripts par idée, uniquement des idées **réalisables par vous** ; 6) tester, garder ce qui marche.
+- Donner à Claude le contexte : produit, public, pays, contraintes (pas de visage), concurrents.
+- Reddit : quand on lui demande d'analyser des accroches, Claude classe presque tout en « curiosité » et les nouvelles
+  accroches sont vagues → lui imposer des catégories précises (problème, peur de perdre, raccourci, liste, avant/après).
+- Outils de données virales cités (Volo, ViralFinder…) : payants. Équivalent gratuit possible : API YouTube (Shorts les plus
+  vus par mot-clé) + transcriptions + liens TikTok/Instagram fournis par l'utilisateur.
+
+## Sources (55 vidéos)
 **Recherche produit** : 2BeYaPOPcEo, h3afEafoszc, iY3hPuE6kvE, 2UplXuEwutU, PxeZen9b1YE, cLQFY63Ek6M, IgkDbdcjQhk,
 mYv9qkjXRRo, XdTtBh0yVSw, YsSb2BjIClk, blwESLCVh-A, 4VBGYHK8p8Y.
 **Organique** : QE4lIhT8ntE, -_LqTr2cgTg, Ro-8yMiX5BY, vxdmNl-iDQw, D3C9oOlekwc, lftX53Ip81I, 1odhSHekswQ, fj5Y98mlROU,
 Hx9cu3c_7Tw, 3joaO9OOfm4, vwXWyTe1RBU, yrxyF6oiHRM, fUEcXSORHF0, 00ypxlwY4ZE, NPnRbL7772I, 2Ako6DCFX0g, irHPrOxfGEA,
 j2cANlpY8Nk, 8GlRNw00dxo, 63Zi78F1UJM, KigTxNuv7OM, 6PFFFfV1Nio, hv20OZkh8OU.
 **Boutique** : RtX_0C86FTA, MXgK_IkTYl4, uftXCZ5RJkU, VjOItyNOmpA, ugU3HQy016g, IQDtl0Dacjo, ptnWksC9TXY, duhUHO5qTIw.
+**IA et idées** : 2JBgwjJui9s, oHM-90wnKvE, DlRkBQNzKAw, wCB_sLuOQg0, umQxIXR9o3U, sx6w32Rn3HE, BYLWXWSLEzs,
+TKz3QL_JskM, lw69SOTKRM4, -i40Vv1e990, wqWR1j_ugjw, Q9QtFDaEDVM.
 (Adresse : https://www.youtube.com/watch?v=IDENTIFIANT)
