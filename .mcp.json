@@ -14,6 +14,13 @@
     "cleantranscript": {
       "type": "http",
       "url": "https://cleantranscript.com/mcp"
+    },
+    "youtube-transcript-ai": {
+      "type": "http",
+      "url": "https://youtube-transcript.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer proxy-injected"
+      }
     }
   }
 }

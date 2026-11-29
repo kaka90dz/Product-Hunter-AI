@@ -1,6 +1,6 @@
 ---
 name: recherche-produit-preuves
-description: Méthode de recherche de produit « par les preuves » (synthèse de 9 vidéos YouTube sur la recherche produit avec Claude, adaptée au cahier des charges). À utiliser quand l'utilisateur demande de trouver, valider ou comparer un produit à vendre.
+description: Méthode de recherche de produit « par les preuves » (synthèse de 18 vidéos YouTube sur la recherche produit avec Claude, adaptée au cahier des charges). À utiliser quand l'utilisateur demande de trouver, valider ou comparer un produit à vendre.
 ---
 
 # Recherche de produit par les preuves
@@ -38,9 +38,23 @@ Une demande vague (« trouve-moi un produit gagnant ») donne une réponse sans 
 - **Interdit** : générer de faux témoignages vidéo par IA (montré dans une vidéo) = faux avis ; copier les visuels concurrents.
 - Biais : 8 vidéos sur 9 visent la **publicité payante Facebook** et vendent un outil payant ; les adapter à l'organique.
 
+## Marketing organique TikTok (9 vidéos lues le 29/11/2026)
+- **Réalité** : un test honnête = des centaines de vidéos → ~2 000 visites → 3 ventes, bilan –19 $. Une autre : vidéo virale
+  au 10e–15e essai (5 M de vues). Prévoir **30 à 50 vidéos** avant qu'une perce ; c'est une loterie de volume.
+- **Prix** : TikTok organique convertit mieux **sous 25–30 €** (public jeune, achat d'impulsion) ; Instagram accepte 45–100 €.
+- **Produit** : effet « waouh » compris en 1 s, simple, public présent sur TikTok, idéalement absent des magasins.
+- **Vidéo** : accroche en 1–3 s (question, problème, « 5 raisons… », chose étrange), plans de 1–4 s, texte à l'écran,
+  son tendance, voix off informative, lumière naturelle (dehors) ou mini-studio < 100 €, filmer son propre échantillon.
+- **Appel à l'action** clair mais pas commercial ; répondre aux « où l'acheter ? » en commentaire.
+- **Lien** : TikTok exige ~1 000 abonnés pour le lien en bio (selon une vidéo, à vérifier) → relier son Instagram, qui
+  autorise le lien tout de suite ; trafic plus faible mais très qualifié.
+- **SEO TikTok** : suggestions de la barre de recherche = vrais mots-clés ; les dire à voix haute, les mettre en texte,
+  légende et hashtags (« meilleure lampe de bureau pour réviser » plutôt que « lampe cool »).
+- Plus tard : petits créateurs (10 k–100 k vues) en partenariat long ; Spark Ads sur les vidéos organiques qui marchent.
+
 ## Sources gratuites autorisées (vérifiées le 29/11/2026)
 - Recherche web (prix publics, tests, avis), AliExpress en consultation ponctuelle (prix, ventes, notes),
-  base du logiciel (`python -m phai status`, branche data), transcriptions YouTube via le MCP CleanTranscript (10 vidéos/jour).
+  base du logiciel (`python -m phai status`, branche data), transcriptions YouTube via CleanTranscript (10/jour, sans clé) et youtube-transcript.ai (10/jour, clé injectée par le proxy : `Authorization: Bearer proxy-injected`).
 - Bibliothèque publicitaire Meta, Reddit, avis Amazon, TikTok Creative Center : **bloqués depuis le cloud**.
   Accès possible seulement via le navigateur de l'utilisateur (captures, liens, ou Claude in Chrome sur son ordinateur).
 - Le connecteur Facebook `ads_library_search` est inutilisable pour ça (recherche floue, pas de tri par ancienneté).
