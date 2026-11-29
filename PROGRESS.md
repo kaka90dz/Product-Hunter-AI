@@ -55,6 +55,17 @@ Conclusion : en France, les gadgets bon marché sont tués par les magasins disc
 décisive : bibliothèque publicitaire Meta (France) et TikTok Creative Center, à consulter par l'utilisateur.
 Note : en organique (sans pub), le seuil « prix ≥ 3–4 × coût » vient des vidéos sur la pub payante ; ≥ 2,5 × peut suffire.
 
+### Session locale (ordinateur, 29/11/2026) — revue
+- TikTok Creative Center : « Top Products » n'existe plus (même connecté) ; Top Ads France = ~16 pubs peu utiles.
+- Reddit bloqué aussi pour Claude in Chrome. 18 candidats vérifiés chez Action/Lidl/Gifi (11 écartés : support tél.
+  voiture, brosse électrique, aspirateur voiture, tracker BT, ruban LED détecteur, support PC, moulin électrique,
+  hachoir, thermomètre BT, gonfleur pneus, bloc couteaux magnétique ; + pare-soleil parapluie, mini scelleuse, lampe tour
+  de cou, distributeur dentifrice 58/100).
+- Son top 3, recontrôlé côté cloud sur Amazon.fr / TikTok FR :
+  minuteur cube (Amazon 14–22 €) → écarté ; affûteur à rouleau (nombreux clones Amazon, original Horl, Kaufland 22,99 €)
+  → prix de 42,90 € peu crédible ; planche « titane » (Amazon saturé, débat « abîme les couteaux », étiquetage inox) → faible.
+- Aucun produit validé. Preuve de demande FR manquante → bibliothèque publicitaire Meta (API, en attente d'identité).
+
 ### Analyses déjà faites (ne pas refaire)
 - Audit des sources (25 et 27/11/2026) : voir `config/sources.yaml`.
 - Règles YouTube (27/11/2026) : voir `DECISIONS.md` D4.
