@@ -66,6 +66,15 @@ Note : en organique (sans pub), le seuil « prix ≥ 3–4 × coût » vient des
   → prix de 42,90 € peu crédible ; planche « titane » (Amazon saturé, débat « abîme les couteaux », étiquetage inox) → faible.
 - Aucun produit validé. Preuve de demande FR manquante → bibliothèque publicitaire Meta (API, en attente d'identité).
 
+### API Meta Ad Library opérationnelle (30/11/2026) — outils/meta_ads_fr.py
+9 110 pubs FR actives depuis > 30 jours (14 expressions), 1 825 annonceurs. Candidats avec preuve :
+- Cache-espace entre sièges voiture : Autosport Actu (autovia-fr.com), pub depuis 22/07/2025, portée UE 957 192 (une
+  seule pub). Concurrent vendu 13,90 € (GapBlock PRO), Amazon lots de 2, Cdiscount 24,37 €. AliExpress 4,19–8,79 €.
+- Portefeuille fin à éjection : Maison Corval, 72 pubs depuis 29/09/2026, portée ~860 000, vendu 59 € (1 011 avis).
+  AliExpress 11–13 € ; mais Action vend un porte-cartes intelligent 5,49 € ; Ögon 37,90 €.
+- Chiffons microfibres « Magic-Chiffons » (Maison Orbaal) : portée 833 620 en 7 semaines (Action vend des microfibres).
+- Écartés (santé, cosmétique, vêtement, animaux, grandes marques, services) : Luveon, Mielle/Lanolia (pieds), DoctinoLab…
+
 ### Analyses déjà faites (ne pas refaire)
 - Audit des sources (25 et 27/11/2026) : voir `config/sources.yaml`.
 - Règles YouTube (27/11/2026) : voir `DECISIONS.md` D4.
