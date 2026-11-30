@@ -79,3 +79,10 @@ Note : en organique (sans pub), le seuil « prix ≥ 3–4 × coût » vient des
 - Audit des sources (25 et 27/11/2026) : voir `config/sources.yaml`.
 - Règles YouTube (27/11/2026) : voir `DECISIONS.md` D4.
 - Trendtrack (27/11/2026) : API/MCP payants → exclu.
+
+### Grande recherche toutes niches (30/11/2026) — docs/RECHERCHE_PRODUITS_2026-11-30.md
+Meta Ad Library : 74 expressions → 30 800 pubs FR actives ≥ 30 j, 2 318 annonceurs. 27 produits chiffrés
+(AliExpress FR + Google FR). Top : cache-espace siège 81, bracelet photo thermosensible personnalisé 78,
+curseur de réparation de zip 77, sacoche antivol 75, porte-clés photo bois 74, collier + carte message 72.
+11 écartés avec preuve discount (Action/Lidl/Decathlon). Crédits HasData épuisés (rien acheté).
+Idée clé : les cadeaux personnalisés échappent aux discounters → viser la Saint-Valentin 2027.
