@@ -42,6 +42,11 @@ GitHub Actions : 1 recherche/jour + boutons, 15 min max par exécution, maintena
 **D8 — Données personnelles.** Aucune donnée personnelle (pays de résidence, statut) dans le dépôt.
 Elles seront demandées au moment des calculs fiscaux et gardées hors de Git.
 
+**D9 — Boutique (01/12/2026).** Nom choisi : **Carnestly** (boutique d'accessoires auto, francophone, France puis
+Québec). carnestly.com libre le 01/12/2026 (non acheté) ; aucune occurrence exacte sur Google (Serper). Recherche INPI
+impossible depuis le serveur (Cloudflare 403) → à faire par l'utilisateur. Premier produit : cache-espace siège, lot de 2,
+24,90 € conseillé. Exécution : AliExpress + DSers ; agent privé au-delà de ~10 commandes/jour.
+
 ## Limitations connues
 - Extraction par règles : du bruit possible (ex. « hunger games » vient des tendances) ; seuil de 2 créateurs.
 - Un même produit dans deux langues = deux fiches tant qu'il n'est pas fusionné.
