@@ -107,3 +107,6 @@ Preuves de demande indépendantes qui restent : AliExpress (plusieurs annonces 7
 vendu par Amazon.fr, Cdiscount, ManoMano, Leroy Merlin, Walmart.ca, CAA-Québec. Règle ajoutée au skill de recherche.
 - Undercart (undercart.co) : clé gratuite enregistrée dans l'environnement (en-tête X-API-Key, ~25 consultations/mois).
   Test sur 3 concurrents : estimations avec confiance 0,17–0,21, incohérentes avec les autres signaux → indicatif seulement.
+- Store Detector (storedetector.com/openapi.json) : API publique sans clé, mais seulement le top 50 des plus grosses
+  boutiques Shopify par pays/catégorie. France : aucune boutique auto dans le top 50 ; Canada : 1 (pièces auto). Peu utile
+  pour notre niche (01/12/2026).
