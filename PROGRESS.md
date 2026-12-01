@@ -86,3 +86,12 @@ Meta Ad Library : 74 expressions → 30 800 pubs FR actives ≥ 30 j, 2 318 anno
 curseur de réparation de zip 77, sacoche antivol 75, porte-clés photo bois 74, collier + carte message 72.
 11 écartés avec preuve discount (Action/Lidl/Decathlon). Crédits HasData épuisés (rien acheté).
 Idée clé : les cadeaux personnalisés échappent aux discounters → viser la Saint-Valentin 2027.
+
+### 01/12/2026 — Cache-espace : sourcing et nom de boutique
+- Concurrent autovia-fr.com (AutoCare.fr) : GapBlock PRO 13,90 € / lot de 2 19,90 €, 36 pubs, logos de marques auto.
+- Taobao (capture utilisateur) : même modèle, lot de 2 conducteur + passager ¥5,6, 1 bande ¥2,8, > 10 000 vendus ;
+  envoi international non compris. 1688 et Taobao web : connexion obligatoire (pas de contournement).
+- Prix conseillés : bande 16,90 €, lot de 2 27,90 €, bloc 24,90 € ; pas de faux prix barré.
+- Noms avec .com libre (01/12) : Carstuce, Astucar, Caréclat. Choix en attente (vérifier INPI + Instagram).
+- Serper (google.serper.dev) : clé enregistrée dans l'environnement (jamais dans Git) → recherches Google/Reddit.
+  Script : scratchpad `serper.sh`. Reddit direct et WebSearch Reddit : bloqués.

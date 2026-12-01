@@ -162,6 +162,21 @@ Méthode retenue, conforme : **recherche Google limitée à reddit.com via l'API
 
 ---
 
+**Fournisseurs et agents (12 recherches Reddit via Serper, 01/12/2026)**
+- Débuter : AliExpress + DSers (version gratuite suffisante pour commencer, limites ensuite). Un utilisateur :
+  commandes AliExpress livrées en 5–7 jours ouvrés (vers les États-Unis).
+- Passer à un agent privé : seuil souvent cité « 10–20 commandes par jour régulièrement » (exemples à 20–30/jour).
+- Taobao/1688 : les vendeurs n'expédient pas à l'étranger → agent obligatoire (achat, contrôle, envoi DDP).
+- Frais d'agent : commission par commande ou abonnement mensuel. Exemple cité : produit à 27 $ livré DDP par un agent
+  contre 53 $ sur AliExpress (vendu 70 $) ; un article encombrant (lit pour chien) à 50 $ l'envoi vers la France.
+- CJdropshipping : avis partagés (plus rapide qu'AliExpress pour certains ; commandes bloquées, support inégal pour
+  d'autres). Zendrop : simple, mais coûts vers l'Europe jugés élevés.
+- Signaux d'alerte : agent qui demande de l'argent avant de travailler, qui refuse de détailler ses coûts, délais
+  irréalistes, pas de photos de contrôle. Bonne pratique : tester 2–3 vraies commandes, demander un échantillon et des
+  photos/vidéos de contrôle, une preuve d'achat. Beaucoup d'« agents » sur Reddit font leur propre publicité.
+- Droit de douane UE : selon r/dropship et la FAQ r/Aliexpress, **3 € par catégorie douanière (code SH) et par colis,
+  + TVA sur ces 3 €** (≈ 3,60 €). Un lot de 2 articles identiques = une seule fois 3 €.
+
 ## 6. Vidéos faites avec l'IA et idées de vidéos (12 vidéos + 8 recherches Reddit, 29/11/2026)
 
 ### Avatars et faux « clients » générés par IA (UGC IA) : à éviter en organique
