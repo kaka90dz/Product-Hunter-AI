@@ -98,3 +98,10 @@ Idée clé : les cadeaux personnalisés échappent aux discounters → viser la 
 - ⚠️ Le connecteur Shopify du compte Claude est relié à la boutique d'une autre personne (compte partagé) :
   ne JAMAIS la modifier. Avant de créer la boutique Carnestly, changer de boutique dans le connecteur
   (switch-shop) et vérifier avec get-shop-info que la boutique connectée est bien Carnestly.
+
+### 01/12/2026 — Correction : réputation du concurrent autovia-fr.com (AutoCare.fr)
+Signalé par l'utilisateur, confirmé via Google (Serper) : Trustpilot 52 avis, majorité déçus (colis non reçus) ;
+un site de vérification lui donne 32/100 (« indices de boutique frauduleuse »), un autre 45 %. Contact en @gmail.com.
+→ Ne plus le citer comme modèle ni comme preuve de rentabilité (estimation de ses ventes retirée).
+Preuves de demande indépendantes qui restent : AliExpress (plusieurs annonces 7 000–10 000+ ventes), Taobao 10 000+,
+vendu par Amazon.fr, Cdiscount, ManoMano, Leroy Merlin, Walmart.ca, CAA-Québec. Règle ajoutée au skill de recherche.

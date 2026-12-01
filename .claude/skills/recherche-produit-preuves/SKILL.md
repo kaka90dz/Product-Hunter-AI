@@ -21,6 +21,10 @@ Une demande vague (« trouve-moi un produit gagnant ») donne une réponse sans 
 1. **Partir d'un problème**, pas d'un produit : plaintes répétées (avis, commentaires, forums). Copier les mots exacts des clients.
 2. **Preuves, pas des clones** : boutiques et publicités actives depuis longtemps ; noter lien + date pour chaque preuve.
    « Personne n'en fait la pub » = pas de demande ; « des centaines d'annonceurs identiques » = saturé. Viser le milieu.
+   **Vérifier la réputation de chaque concurrent cité** (Trustpilot, sites de vérification, « nom + avis/arnaque » via
+   Serper) AVANT de s'en servir comme preuve. Une boutique qui ne livre pas peut faire de la pub longtemps : sa pub prouve
+   que des gens achètent la promesse, pas que l'affaire est saine. Ne jamais présenter un site douteux comme modèle.
+   Croiser avec des preuves indépendantes (ventes fournisseur, grandes enseignes qui vendent le produit).
 3. **Meilleur angle** : une personne précise, un moment précis ; s'appuyer sur les défauts reprochés aux concurrents.
 4. **L'argent d'abord** : coût livré, frais, retours, TVA selon le statut, marge, gain par vente (calcul Python, sans IA).
 5. **Noter sur 100** avec preuves ; < 70 = abandonner ; ≥ 70 = approfondir. Viser 10 candidats suivis dans un tableau.
