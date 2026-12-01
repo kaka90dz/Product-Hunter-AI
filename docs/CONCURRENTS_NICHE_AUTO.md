@@ -35,3 +35,11 @@ sites de vérification (franceverif, scamdoc…). Le chiffre d'affaires réel n'
 - Les boutiques **fiables** (Shine, CarTech) sont de **vraies marques spécialisées** avec des milliers d'avis vérifiés.
 - Opportunité : une boutique **honnête et transparente** (vraies vidéos, délai annoncé, service client en
   français, avis réels) se démarque dans cette niche.
+
+## Estimations Undercart (API gratuite, 01/12/2026) — modèle, pas les vraies ventes
+| Boutique | CA annuel estimé | Confiance | Produits | Prix moyen | Autres signaux |
+|---|---|---|---|---|---|
+| autovia-fr.com | ~286 000 | 0,20 (très faible) | 94 | 19,19 € | Créée 2025, trafic « Top 100K » en France |
+| autocarre.com | ~67 500 | 0,17 (très faible) | 7 | 26,93 € | Aucun trafic mesuré, pas de pub active détectée |
+| rayondeserenite.com | ~3 600 000 | 0,21 (très faible) | 212 | 46,66 € | 9 abonnés Instagram, 3 avis Trustpilot, pas de pub active → estimation peu crédible |
+Unité monétaire non précisée par l'API. Confiance ≤ 0,21 : à ne pas utiliser pour décider.

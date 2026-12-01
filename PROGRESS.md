@@ -105,3 +105,5 @@ un site de vérification lui donne 32/100 (« indices de boutique frauduleuse »
 → Ne plus le citer comme modèle ni comme preuve de rentabilité (estimation de ses ventes retirée).
 Preuves de demande indépendantes qui restent : AliExpress (plusieurs annonces 7 000–10 000+ ventes), Taobao 10 000+,
 vendu par Amazon.fr, Cdiscount, ManoMano, Leroy Merlin, Walmart.ca, CAA-Québec. Règle ajoutée au skill de recherche.
+- Undercart (undercart.co) : clé gratuite enregistrée dans l'environnement (en-tête X-API-Key, ~25 consultations/mois).
+  Test sur 3 concurrents : estimations avec confiance 0,17–0,21, incohérentes avec les autres signaux → indicatif seulement.
