@@ -95,3 +95,6 @@ Idée clé : les cadeaux personnalisés échappent aux discounters → viser la 
 - Noms avec .com libre (01/12) : Carstuce, Astucar, Caréclat. Choix en attente (vérifier INPI + Instagram).
 - Serper (google.serper.dev) : clé enregistrée dans l'environnement (jamais dans Git) → recherches Google/Reddit.
   Script : scratchpad `serper.sh`. Reddit direct et WebSearch Reddit : bloqués.
+- ⚠️ Le connecteur Shopify du compte Claude est relié à la boutique d'une autre personne (compte partagé) :
+  ne JAMAIS la modifier. Avant de créer la boutique Carnestly, changer de boutique dans le connecteur
+  (switch-shop) et vérifier avec get-shop-info que la boutique connectée est bien Carnestly.
