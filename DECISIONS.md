@@ -44,7 +44,9 @@ Elles seront demandées au moment des calculs fiscaux et gardées hors de Git.
 
 **D9 — Boutique (01/12/2026).** Nom choisi : **Carnestly** (boutique d'accessoires auto, francophone, France puis
 Québec). carnestly.com libre le 01/12/2026 (non acheté) ; aucune occurrence exacte sur Google (Serper). Recherche INPI
-impossible depuis le serveur (Cloudflare 403) → à faire par l'utilisateur. Premier produit : cache-espace siège, lot de 2,
+impossible depuis le serveur (Cloudflare 403). Vérifiée par l'utilisateur : marque UE « CARNEST » enregistrée
+(dépôt 29/06/2017, Eclipse Automotive Technology Limited, classes 7, 37, 39). Risque de confusion signalé ; nom
+gardé en connaissance de cause (01/12/2026). Toujours écrire « Carnestly » en entier, jamais « Carnest ». Premier produit : cache-espace siège, lot de 2,
 24,90 € conseillé. Exécution : AliExpress + DSers ; agent privé au-delà de ~10 commandes/jour.
 
 ## Limitations connues
