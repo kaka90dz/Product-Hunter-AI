@@ -60,3 +60,22 @@ Bracelet photo et collier gravé retirés. Élargissement (pubs ≥ 90 jours, �
 
 Classement sans personnalisation : chiffon miroir 70 · curseur zip 66 · cache-espace 60. Aucun ne passe
 nettement le critère strict. Piste : nouvelle collecte Meta avec d'autres expressions (gratuite).
+
+## Nouvelle collecte Meta (02/12/2026) — 82 expressions « problème du quotidien »
+22 216 pubs FR actives ≥ 30 jours → 165 annonceurs avec pubs ≥ 90 jours et ≥ 30 000 personnes touchées.
+Réputation vérifiée (Serper) des candidats non personnalisés :
+| Boutique | Produit | Réputation | Discount | Verdict |
+|---|---|---|---|---|
+| monpetitcurieux.fr | Feutres acryliques double pointe (coloriage) | Trustpilot 4,5 (260) ; 4,8/5 sur 634 avis vérifiés ; 187 pubs | Action : marqueurs acryliques 24–48 pièces ~4–10 € ; Lidl 36 pièces 8,99 € | 🔶 72 — vraie marque, mais Action |
+| phoneside.com | Support téléphone qui se clipse sur l'ordinateur | Trustpilot 109 avis « exceptionnels » ; 1 pub (112 j) | Amazon 16,99 € ; AliExpress 4,89–11,49 € | 🔶 64 |
+| dunelace.com | Kits de tricot | Trustpilot 4★ (744) | — | contenu/modèles = travail de marque |
+| lamaisonjeanne.fr | Sac à pain | 25 % de confiance, « produit de Chine présenté comme français » | — | ❌ |
+| eclire.com | Sac pliable, crochets de porte | 16/100, non-livraison | — | ❌ |
+| odozod.com | Clé de plomberie | plaintes, 59–60 % | — | ❌ |
+| boutiquefortun.com | Rideau isolant | « grosse arnaque » signalée | — | ❌ |
+| kimeo-shop.com | Fendeur de bûches, mastic | Trustpilot 1 166 avis plutôt satisfaits mais signalements d'arnaque | — | ❌ mitigé |
+| iconic-puzzles.fr | Puzzles en bois sous licence (PSG, OM) | — | — | ❌ marques sous licence |
+
+Constat : les produits non personnalisés vendus avec succès par des boutiques **fiables** sont presque tous des
+**marques** (Miroclean, Clip&Zip, SmartWorkout, Pop Brush, Mon Petit Curieux, Phoneside) dont la catégorie existe
+aussi à bas prix chez Action/Lidl/Amazon. Elles gagnent par la marque, la démonstration et les avis, pas par le produit.
