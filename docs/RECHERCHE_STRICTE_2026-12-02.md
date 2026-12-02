@@ -79,3 +79,23 @@ Réputation vérifiée (Serper) des candidats non personnalisés :
 Constat : les produits non personnalisés vendus avec succès par des boutiques **fiables** sont presque tous des
 **marques** (Miroclean, Clip&Zip, SmartWorkout, Pop Brush, Mon Petit Curieux, Phoneside) dont la catégorie existe
 aussi à bas prix chez Action/Lidl/Amazon. Elles gagnent par la marque, la démonstration et les avis, pas par le produit.
+
+## Recherche refaite (02/12/2026, après-midi) — 3 collectes Meta fusionnées
+48 219 pubs FR uniques (≥ 30 jours). Nouvelle collecte de 40 expressions de vendeurs (« livraison offerte »,
+« satisfait ou remboursé », « 1 acheté = 1 offert », « best-seller »…) : 15 744 pubs. Annonceurs ≥ 90 jours,
+≥ 50 000 personnes, ≥ 2 pubs, hors catégories exclues et hors boutiques déjà étudiées : 83, presque tous des
+services, grandes marques ou produits exclus. Un seul nouveau candidat sérieux :
+- **SafePro X (safe-pro.co)** — brise-vitre + coupe-ceinture porte-clés : Trustpilot 4,7 (~1 500 avis), 35 pubs,
+  4,6 M de personnes, 112 jours ✅. Mais Norauto vend un marteau de survie 3,99 €, Amazon plein de copies
+  (10,99–18,78 €), AliExpress 1,83–4,59 €, et **risque de responsabilité** (objet de sécurité qui doit marcher le jour
+  d'un accident) → 60/100.
+
+### Classement final (sans personnalisation, critère « se vend déjà bien chez des concurrents fiables »)
+| # | Produit | Note | Concurrent fiable qui vend bien | Point faible |
+|---|---|---|---|---|
+| 1 | **Chiffon miroir/vitres sans traces (lot)** | **72** | Miroclean : 1 487 avis 4★, 59 pubs, > 2 M de personnes en 3 mois | Action vend des « chiffons magiques » |
+| 2 | Kit curseurs fermeture éclair | 66 | Clip&Zip : ~13 000 avis 4,3/5, pub 380 jours | Prix bas (Decathlon 2,99 €) |
+| 3 | Cache-espace de siège (lot de 2) | 62 | Aucun vendeur indépendant fiable (Amazon, Leroy Merlin, CAA-Québec) | Pas de modèle fiable à suivre |
+| 4 | Brise-vitre coupe-ceinture | 60 | SafePro X : 1 500 avis 4,7 | Norauto 3,99 €, responsabilité |
+| 5 | Support téléphone pour ordinateur | 60 | Phoneside : 109 avis | Une seule pub, Amazon 16,99 € |
+En attente : recherche complémentaire de Codex (meilleures ventes Amazon, produits viraux) → `docs/codex/`.
