@@ -99,3 +99,27 @@ services, grandes marques ou produits exclus. Un seul nouveau candidat sérieux 
 | 4 | Brise-vitre coupe-ceinture | 60 | SafePro X : 1 500 avis 4,7 | Norauto 3,99 €, responsabilité |
 | 5 | Support téléphone pour ordinateur | 60 | Phoneside : 109 avis | Une seule pub, Amazon 16,99 € |
 En attente : recherche complémentaire de Codex (meilleures ventes Amazon, produits viraux) → `docs/codex/`.
+
+## Recherche « vous deux » — partie Claude : validation par les vrais clients (Reddit complet, 02/12/2026)
+71 fils Reddit de recommandations (« petit achat qui a changé ma vie », « accessoire auto indispensable », « gadget
+cuisine utilisé tous les jours », « produit ménager qui tient ses promesses »…), **8 252 commentaires** lus via Arctic
+Shift, classés par votes, puis croisés avec les 48 219 pubs Meta FR.
+- **Cache-espace de siège** : cité spontanément dans **9 commentaires de fils différents** (« simple, pas cher,
+  efficace », « sous-estimé », « plus de frites ni de pièces perdues » ; un commentaire à 120 votes dans « le petit
+  accessoire auto qui a amélioré vos trajets »). La marque américaine Drop Stop (passée à l'émission Shark Tank) le
+  vend 19,99 $ avec 4,6★ sur Amazon (extrait cité sur Reddit 🔶). → **Vraie demande confirmée par les clients**, mais
+  toujours pas de vendeur indépendant fiable en France.
+- **Chiffons microfibres** : bien notés en général (« les chiffons vitres violets Norwex sont incroyables »), sans
+  engouement fort ; en France, Miroclean fait toujours beaucoup de pub (17 pubs de plus trouvées, ~404 000 personnes
+  en 45 jours).
+- Produits très votés mais hors critères : oreiller, bidet, mixeur plongeant, thermomètre de cuisine, friteuse à air
+  (électriques ou volumineux) ; poudre nettoyante, détergent (liquides/chimie) ; éponge type « Scrub Daddy » (1 106
+  votes — mais vendue partout en grande surface) ; traceur de clés (Action 4,95 €).
+- Aucun de ces produits très votés n'a de pubs actives en France dans nos données (poubelle de voiture, cubes de
+  valise, support téléphone d'avion, spatule silicone : 0 pub).
+
+**Conclusion côté Claude** : deux produits ressortent, chacun avec une preuve différente :
+1. **Chiffon miroir sans traces** — preuve : un concurrent français fiable qui fait énormément de pub.
+2. **Cache-espace de siège (lot de 2)** — preuve : les vrais clients le recommandent spontanément + ventes
+   AliExpress/Taobao (> 10 000) + grandes enseignes ; le seul gros annonceur français est douteux.
+En attente : résultat indépendant de Codex (tâche 02).
