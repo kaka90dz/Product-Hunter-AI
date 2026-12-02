@@ -122,6 +122,13 @@ API officielle Reddit : accès sur approbation uniquement (Responsible Builder P
 Pushshift : réservé aux modérateurs depuis 2023. Arctic Shift (archive communautaire, sans clé) : 107 fils, ~4 000
 commentaires lus sur les vidéos IA → docs/VIDEOS_IA_ORGANIQUE.md section 6. Script : outils/reddit_arctic_shift.py.
 
+### 02/12/2026 — Claude : croisement du rapport Codex 01 (PR n° 1, branche codex/recherche-01)
+Codex : 20 familles (rangement/cuisine, vendeurs fiables On Range Tout 4,7/5 et Mathon 4,7/5), notes 20–35/100,
+Amazon et AliExpress inaccessibles, aucun produit validé. Croisement avec 48 219 pubs Meta : paniers pliables,
+séparateurs de tiroir, ciseaux à herbes, coupe-pomme, organisateur d'évier, plateau tournant = 0 pub ; égouttoir
+enroulable = edone.paris 7 pubs / ~490 000 personnes (63 j) mais Lidl Vileda 18,99 €. → Aucune piste Codex ne dépasse
+le chiffon miroir (72/100), qui reste n° 1.
+
 ### 2026-12-02 — Codex : recherche produit 01
 
 - Rapport complémentaire : [docs/codex/RECHERCHE_CODEX_01.md](docs/codex/RECHERCHE_CODEX_01.md), 20 familles examinées, notes partielles sur 100, top 10 de pistes non validées, contrôles discount, vendeurs et sources datés ; Amazon.fr/Amazon.ca et AliExpress inaccessibles, aucun contournement ni coût inventé ; bonnes ventes actuelles, viralité native et délais fournisseurs non établis, aucun produit validé pour un lancement.
