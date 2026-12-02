@@ -211,6 +211,14 @@ Méthode retenue, conforme : **recherche Google limitée à reddit.com via l'API
 - Outils de données virales cités (Volo, ViralFinder…) : payants. Équivalent gratuit possible : API YouTube (Shorts les plus
   vus par mot-clé) + transcriptions + liens TikTok/Instagram fournis par l'utilisateur.
 
+
+### Mise à jour du 02/12/2026 (32 recherches Google/Reddit) → détail dans `docs/VIDEOS_IA_ORGANIQUE.md`
+- Formats sûrs : **hybride** (démo réelle aux mains + IA pour voix, texte, montage) et **objets qui parlent** (3D,
+  sans visage, non trompeur ; un compte neuf : 200 000 vues en 2 semaines 🔶). Diaporamas : sous-estimés.
+- Gratuit : Google Flow/Veo 50 crédits/jour ; Kling ~66 crédits/jour (selon utilisateurs). Higgsfield : nombreuses plaintes.
+- Règles : AI Act art. 50 (depuis 02/08/2026) → étiqueter les deepfakes réalistes ; TikTok/Meta → étiquette IA pour le
+  réaliste ; loi influence 2023 → « Images virtuelles » si visage/silhouette générés.
+
 ## Sources (55 vidéos)
 **Recherche produit** : 2BeYaPOPcEo, h3afEafoszc, iY3hPuE6kvE, 2UplXuEwutU, PxeZen9b1YE, cLQFY63Ek6M, IgkDbdcjQhk,
 mYv9qkjXRRo, XdTtBh0yVSw, YsSb2BjIClk, blwESLCVh-A, 4VBGYHK8p8Y.
