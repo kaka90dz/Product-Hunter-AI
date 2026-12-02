@@ -128,3 +128,7 @@ Amazon et AliExpress inaccessibles, aucun produit validé. Croisement avec 48 21
 séparateurs de tiroir, ciseaux à herbes, coupe-pomme, organisateur d'évier, plateau tournant = 0 pub ; égouttoir
 enroulable = edone.paris 7 pubs / ~490 000 personnes (63 j) mais Lidl Vileda 18,99 €. → Aucune piste Codex ne dépasse
 le chiffon miroir (72/100), qui reste n° 1.
+
+### 2026-12-02 — Codex : recherche produit 01
+
+- Rapport complémentaire : [docs/codex/RECHERCHE_CODEX_01.md](docs/codex/RECHERCHE_CODEX_01.md), 20 familles examinées, notes partielles sur 100, top 10 de pistes non validées, contrôles discount, vendeurs et sources datés ; Amazon.fr/Amazon.ca et AliExpress inaccessibles, aucun contournement ni coût inventé ; bonnes ventes actuelles, viralité native et délais fournisseurs non établis, aucun produit validé pour un lancement.
