@@ -121,3 +121,7 @@ Nom Carnestly remis en question (produit choisi avant le nom).
 API officielle Reddit : accès sur approbation uniquement (Responsible Builder Policy, 2–4 semaines, refus fréquents).
 Pushshift : réservé aux modérateurs depuis 2023. Arctic Shift (archive communautaire, sans clé) : 107 fils, ~4 000
 commentaires lus sur les vidéos IA → docs/VIDEOS_IA_ORGANIQUE.md section 6. Script : outils/reddit_arctic_shift.py.
+
+### 2026-12-02 — Codex : recherche produit 01
+
+- Rapport complémentaire : [docs/codex/RECHERCHE_CODEX_01.md](docs/codex/RECHERCHE_CODEX_01.md), 20 familles examinées, notes partielles sur 100, top 10 de pistes non validées, contrôles discount, vendeurs et sources datés ; Amazon.fr/Amazon.ca et AliExpress inaccessibles, aucun contournement ni coût inventé ; bonnes ventes actuelles, viralité native et délais fournisseurs non établis, aucun produit validé pour un lancement.
