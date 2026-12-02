@@ -116,3 +116,8 @@ Critère : vendeurs fiables (réputation vérifiée) + pubs longues + trafic. To
 personnalisé 80 (Callie 4,93★/1 083 avis, obtenircollierprenom ~2 000 avis), collier gravé + écrin 75 (Milona Paris),
 chiffon miroir 70 (Miroclean), curseur zip 66 (Clip&Zip), cache-espace 60. 15 boutiques éliminées pour réputation.
 Nom Carnestly remis en question (produit choisi avant le nom).
+
+### 02/12/2026 — Reddit complet via Arctic Shift (autorisé par l'utilisateur)
+API officielle Reddit : accès sur approbation uniquement (Responsible Builder Policy, 2–4 semaines, refus fréquents).
+Pushshift : réservé aux modérateurs depuis 2023. Arctic Shift (archive communautaire, sans clé) : 107 fils, ~4 000
+commentaires lus sur les vidéos IA → docs/VIDEOS_IA_ORGANIQUE.md section 6. Script : outils/reddit_arctic_shift.py.

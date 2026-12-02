@@ -51,3 +51,36 @@ pages officielles (TikTok, Meta, Commission européenne, Légifrance) et la sect
 5. **Volume et régularité** : 1 vidéo par jour pendant 30 jours, en testant 3–4 formats, et on garde ce qui marche.
 6. Les idées d'accroches : partir de vidéos réelles qui ont percé dans la niche (méthode section 6 de la base),
    jamais « invente-moi 10 accroches ».
+
+## 6. Lecture des fils Reddit complets (02/12/2026, via Arctic Shift : 107 discussions, ~4 000 commentaires)
+⚠️ Beaucoup de commentaires sont de la publicité déguisée pour des outils (liens, codes de parrainage) : ignorés.
+
+**Ce qui revient le plus souvent**
+- **« L'IA remplace la production, pas la crédibilité »** (bilan de 15 campagnes, beauté/fitness/maison) : l'IA marche
+  pour attirer l'attention et tester des accroches ; le **mélange accroche IA + vraie vidéo du produit** a fait mieux
+  que le 100 % IA et que le 100 % réel. Le script compte plus que l'outil ; le son/la musique trahit souvent l'IA.
+- **« L'IA fait des vues, le vrai fait des ventes »**, puis « le contenu IA finit par mourir ». Les vidéos qui vendent
+  utilisent des accroches **problème → solution** ; les vidéos « tendance » font des enregistrements, pas des clics.
+- **Règle des mains** : « tout ce où des doigts touchent le produit, je le filme au téléphone à la lumière du jour,
+  jamais généré » ; plans IA de moins de 2 secondes, coupés entre de vrais gros plans ; « au moins un vrai plan tenu
+  à la main dans les 2 premières secondes ».
+- **Tester l'ouverture d'abord** : générer seulement les 1,5 premières secondes en 6 versions, garder celle qui retient,
+  puis faire le reste.
+- **Bloqué à 100–200 vues** : la vidéo ressemble trop à une pub ; dès la première image, montrer le produit en action
+  avec le problème écrit à l'écran (« les gens lisent plus vite qu'ils n'écoutent »).
+- **Volume et patience** : témoignage à 75 655 $ de chiffre d'affaires en 4 mois (organique, après 4 ans d'échecs) :
+  produit vu sur TikTok, échantillon commandé, **jusqu'à 10 vidéos par jour** avec l'IA pour varier accroches texte et
+  visuelles, **délai de livraison annoncé honnêtement**. Autre témoignage : 30 jours de vidéos sans vente avant les
+  premières vidéos virales. 1 M de vues pour 10 commandes = faible conversion : les vues ne suffisent pas.
+- **Objets qui parlent** : un compte Instagram/TikTok de 6 semaines → ~5 000 abonnés 🔶.
+- **Instagram** : pas besoin de « chauffer » un compte neuf (démenti par plusieurs) ; interagir chaque jour avec les
+  comptes de la niche aide Instagram à classer le compte.
+- **Étiquette IA** : pas de preuve qu'elle réduit la portée ; la pénalité vient surtout du contenu générique. Un
+  créateur (100 M de vues/an en IA) étiquette tout et a encore fait 500 000 vues sur une vidéo.
+- **TikTok Shop** : les vidéos avec produit tagué ont beaucoup moins de portée en 2026 (témoignage d'une marque à
+  ~400 000 $ de ventes) — pour nous, vendre via la boutique Shopify, pas via le tag TikTok Shop.
+- **Gratuit** : Google Flow 50 crédits/jour (≈ 5 vidéos Veo 3.1 ou 3 vidéos « Omni » de 10 s par jour selon un
+  utilisateur 🔶) ; Kling : crédits quotidiens devenus mensuels pour certains. Fidélité produit : aucun modèle n'est
+  parfait ; utiliser une vraie photo en première et dernière image, peu de mouvement de caméra.
+- Mauvaises pratiques vues sur Reddit (à ne pas faire) : acheter des comptes TikTok Shop, comptes multiples en rotation,
+  « booster » avec des vues achetées.
