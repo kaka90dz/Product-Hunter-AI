@@ -87,3 +87,18 @@ relu (avis : prudent mais utilisable en partie) et a copié 8 skills dans `.clau
 
 **Livrable.** `docs/codex/SECURITE_OOTTO.md` + les 4 fichiers adaptés, une ligne dans `PROGRESS.md`, branche
 `codex/skills-04`, pull request.
+
+## Tâche 05 — Relecture de sécurité de collections de skills GitHub (02/12/2026)
+
+**Contexte.** Claude a repéré des collections de skills utiles (voir `docs/SKILLS_ET_CONNECTEURS.md` § 3). Avant de
+les installer, il faut une relecture indépendante, ton point fort (lecture de code).
+
+**Ce que tu dois faire** (lecture seulement, ne rien exécuter) pour : `sergebulaev/instagram-skills`,
+`sergebulaev/tiktok-skills`, `coreyhaines31/marketingskills`.
+1. Sécurité : scripts, installateurs, appels réseau, collecte de secrets, aspiration avec cookies, consignes cachées.
+2. Utilité pour notre projet (dropshipping, vidéos organiques avec les mains + IA, France/Québec) : quels skills
+   garder, lesquels ignorer, et pourquoi.
+3. Verdict par dépôt : sûr / sûr avec réserves / à éviter.
+
+**Livrable.** `docs/codex/SECURITE_SKILLS_05.md`, une ligne dans `PROGRESS.md`, branche `codex/skills-05`,
+pull request. Ne copie rien dans `.claude/skills/` : Claude installera après validation par l'utilisateur.
