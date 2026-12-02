@@ -49,3 +49,14 @@ cotisations micro-entreprise (~12,3 %). Estimations 🔶.
    avec les mains, Saint-Valentin). Échantillon personnalisé à commander pour vérifier la qualité.
 2. **Collier gravé + écrin** en deuxième choix, ou en produit complémentaire du bracelet (même boutique « cadeaux »).
 3. Le **nom de boutique** doit alors être orienté cadeau / bijoux, pas auto.
+
+## Mise à jour : sans produit personnalisé (choix de l'utilisateur, 02/12/2026)
+Bracelet photo et collier gravé retirés. Élargissement (pubs ≥ 90 jours, ≥ 40 000 personnes touchées, sans
+« personnalisé ») : 36 annonceurs de plus. Nouveaux contrôles :
+- Pop Brush (brosse démêlante) : Trustpilot 4★ (2 725 avis), mais Action vend des brosses démêlantes 0,99–1,59 € ❌.
+- Maison Orbaal (chiffons) : Trustpilot 3,6–3,7 (149 avis), un site lié à 25 % ❌.
+- Play Hit (jeu musical) : pas de réputation trouvée ❓.
+- Chiffons « sans traces » : Action vend aussi des « chiffons magiques » ; Amazon plein de lots.
+
+Classement sans personnalisation : chiffon miroir 70 · curseur zip 66 · cache-espace 60. Aucun ne passe
+nettement le critère strict. Piste : nouvelle collecte Meta avec d'autres expressions (gratuite).
