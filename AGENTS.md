@@ -30,6 +30,18 @@ filmées **avec les mains seulement** (pas de visage), complétées par l'IA (vo
    micro-entreprise (~12,3 %).
 5. Léger, peu fragile, peu de retours, livraison ≤ ~10 jours ; marche aussi au Québec.
 
+## Outils disponibles dans `outils/` (les mêmes que Claude)
+Les clés se lisent dans des **variables d'environnement** (dans Codex : réglages de l'environnement → Secrets).
+Si une variable manque, l'outil échoue proprement : le noter, ne pas chercher de contournement.
+| Outil | Ce qu'il fait | Variable / accès |
+|---|---|---|
+| `outils/meta_ads_fr.py` | Bibliothèque publicitaire Meta (pubs FR actives, durée, personnes touchées) | `META_AD_LIBRARY_TOKEN` ; hôte `graph.facebook.com` |
+| `outils/serper.sh` | Recherche Google (prix, réputation Trustpilot, extraits Reddit) | `SERPER_API_KEY` ; hôte `google.serper.dev` |
+| `outils/undercart.sh` | Estimation trafic/CA d'une boutique Shopify (confiance faible, quota ~25/mois) | `UNDERCART_API_KEY` ; hôte `undercart.co` |
+| `outils/reddit_arctic_shift.py` | Fils Reddit complets + commentaires (archive Arctic Shift, sans clé ; rester lent) | hôte `arctic-shift.photon-reddit.com` |
+| `outils/aliexpress_fr.js` | Prix AliExpress France (pages de recherche) | Playwright + Chromium installés ; hôte `fr.aliexpress.com` |
+Quotas gratuits partagés avec Claude : économiser (pas de boucles inutiles), noter le nombre d'appels utilisés.
+
 ## Comment on travaille à deux (important pour éviter les conflits)
 - **Écris uniquement dans `docs/codex/`** (crée tes fichiers là). Ne modifie pas les fichiers de Claude, sauf pour
   **ajouter** une entrée à la fin de `PROGRESS.md` sous le titre `### <date> — Codex : <sujet>`.

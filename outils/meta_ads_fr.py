@@ -1,5 +1,6 @@
 # Recherche dans la bibliothèque publicitaire Meta (API officielle) : pubs actives en France depuis > 30 jours.
 # Jeton injecté par le proxy (Authorization: Bearer proxy-injected). Modifier ad_delivery_date_max (= aujourd'hui - 30 j).
+# Jeton : variable d environnement META_AD_LIBRARY_TOKEN (Codex : Secrets), sinon injecté par le proxy (Claude).
 import json, time, urllib.parse, urllib.request, os, sys
 TERMS=["livraison offerte","satisfait ou remboursé","stock limité","offre limitée","-50%","paiement en 3x","rupture de stock","astuce","gadget","révolutionnaire","fini les","adieu","commandez maintenant","indispensable"]
 FIELDS="id,page_id,page_name,ad_delivery_start_time,ad_creative_link_titles,ad_creative_bodies,ad_creative_link_captions,eu_total_reach,ad_snapshot_url,publisher_platforms"
@@ -12,7 +13,7 @@ for term in TERMS:
     url="https://graph.facebook.com/v21.0/ads_archive?"+urllib.parse.urlencode(params)
     n=0
     for page in range(4):
-        req=urllib.request.Request(url,headers={"Authorization":"Bearer proxy-injected"})
+        req=urllib.request.Request(url,headers={"Authorization":"Bearer "+__import__("os").environ.get("META_AD_LIBRARY_TOKEN","proxy-injected")})
         try: d=json.load(opener.open(req,timeout=90))
         except Exception as e: print(term,'ERR',e); break
         for a in d.get('data',[]):
