@@ -140,3 +140,11 @@ Contre-vérification Claude : pubs Edone = collection design (aluminium, 15 coul
 7 pubs, ~490 000 pers.) ; générique AliExpress 1,49–3,59 € ; B&M 3,29 € ; Amazon en lots → difficile à vendre 25 €.
 Conclusion commune : aucun produit ne passe tous les critères stricts. Finalistes Claude maintenus : chiffon
 vitres/miroir sans traces et cache-espace de siège (tous deux utilisables en voiture → compatibles avec Carnestly).
+
+### 02/12/2026 — Claude : dépôt Ootto « claude-content-skills » relu
+Verdict : pas de virus ni de code malveillant (install.sh = simple copie de fichiers ; mine_hooks.py = lecture d'un CSV
+local, test OK). Surtout des consignes Markdown + beaucoup de publicité pour ootto.ai ; ~20 skills quasi vides.
+À éviter : agent-reach (aspiration avec cookies/connexion, yt-dlp, proxy de lecture, déclencheur « MUST USE » pour toute
+recherche), comment-responder (messages privés via service tiers). 8 skills utiles copiés dans `.claude/skills/`.
+Reel Analyzer = modèle d'analyse ; il faut le fichier vidéo (Instagram bloqué et téléchargement automatique non
+autorisé) → l'utilisateur envoie des enregistrements d'écran, découpe en images avec ffmpeg.

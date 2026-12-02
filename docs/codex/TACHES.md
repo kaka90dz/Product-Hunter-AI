@@ -69,3 +69,21 @@ trouve le produit**.
 
 **Livrable.** `docs/codex/RECHERCHE_CODEX_03.md` (top 10, preuves, idées de vidéos, ce qui n'a pas pu être vérifié),
 une ligne dans `PROGRESS.md`, branche `codex/recherche-03`, pull request. Serper : 200 requêtes maximum.
+
+## Tâche 04 — Deuxième avis sécurité + adaptation française de skills (02/12/2026)
+
+**Contexte.** L'utilisateur a proposé le dépôt public https://github.com/Ootto-AI/claude-content-skills. Claude l'a
+relu (avis : prudent mais utilisable en partie) et a copié 8 skills dans `.claude/skills/` (voir
+`.claude/skills/_ootto/README.md`). **Ne lis pas l'avis de Claude dans `PROGRESS.md` avant d'avoir fini le tien.**
+
+**Ce que tu dois faire.**
+1. **Relecture de sécurité indépendante** du dépôt (sans rien exécuter d'autre que la lecture) : scripts, fichiers
+   d'installation, liens externes, consignes dangereuses (aspiration avec cookies, contournement de blocage,
+   collecte de secrets, consignes cachées). Verdict clair : sûr / sûr avec réserves / à éviter, skill par skill.
+2. **Adapter en français** pour notre projet, dans `docs/codex/skills_fr/` (pas dans `.claude/skills/`) :
+   `reel-analyzer`, `viral-hook-writer`, `on-screen-text-writer`, `cta-writer`. Ajouter nos règles : produits physiques
+   en dropshipping, vidéos avec les mains + IA étiquetée, pas de faux témoignage ni de fausse urgence, textes français
+   (France et Québec), « commente un mot pour recevoir le lien ».
+
+**Livrable.** `docs/codex/SECURITE_OOTTO.md` + les 4 fichiers adaptés, une ligne dans `PROGRESS.md`, branche
+`codex/skills-04`, pull request.
