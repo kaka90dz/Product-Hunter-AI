@@ -29,6 +29,12 @@ Lire `CAHIER_DES_CHARGES.md` pour le besoin complet. Ce fichier ne résume que l
 - `.github/workflows/` : collectes programmées (gratuites, sans Claude).
 - Pays : `config/countries.yaml` — attention, citer `"NO"` (sinon YAML lit `false`).
 
+## Travail à deux avec Codex (demande de l'utilisateur, 02/12/2026)
+- À chaque demande importante : faire sa part ET préparer en parallèle une tâche pour Codex dans
+  `docs/codex/TACHES.md` (rôles complémentaires, pas de doublon), puis donner à l'utilisateur le prompt à coller.
+- Ensuite : lire la branche/pull request de Codex (`git fetch origin refs/heads/codex/<nom>`), croiser, conclure.
+- Codex suit `AGENTS.md` (mêmes règles) et n'écrit que dans `docs/codex/` + une ligne dans `PROGRESS.md`.
+
 ## Commandes
 - `pip install -r requirements-dev.txt`
 - `python -m phai run [--force]` (recherche complète) · `python -m phai status` · `python -m pytest -q`

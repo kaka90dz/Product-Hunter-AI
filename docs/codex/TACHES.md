@@ -45,3 +45,27 @@ seulement ; 3) réputation de chaque boutique (Trustpilot, Avis Vérifiés, site
 **Livrable.** `docs/codex/RECHERCHE_CODEX_02.md` : top 10 avec, pour chacun, preuves datées (pubs, réputation, prix,
 discount, coût, Reddit), marge 🔶, idée de vidéo hybride, et la liste de ce que tu n'as pas pu vérifier.
 Puis une ligne dans `PROGRESS.md`, branche `codex/recherche-02`, pull request.
+
+## Tâche 03 — Trouver des produits adaptés au « format Wistful Paws » (02/12/2026)
+
+**Contexte.** L'utilisateur veut reproduire la méthode du compte Instagram **@wistfulpaws.usa** (analyse de Claude :
+`docs/ANALYSE_WISTFUL_PAWS.md`, à lire d'abord) : vidéos courtes très probablement générées par IA, même geste de
+main avec le produit dans des décors variés, texte « mème » en haut (« POV: … », « Babe stop buying… / Me: »),
+« commente un mot pour recevoir le lien », boutique à un seul produit avec lot de 2–3. Leur produit (masque de chat
+façon Grinch) est **exclu pour nous** (animaux + personnage protégé). Claude s'occupe de la méthode vidéo ; **toi,
+trouve le produit**.
+
+**Ce que tu dois faire.**
+1. Trouver **10 à 15 produits physiques** qui marchent avec ce format : **effet visible ou drôle en 2 secondes dans
+   une main**, cadeau ou achat d'impulsion à 20–35 €, pas personnalisé, pas d'animal, pas électrique, pas santé /
+   cosmétique / bébé, pas de personnage ou marque protégés.
+2. Preuves de viralité, datées : nombre de publications des pages TikTok « discover » ou hashtags trouvées via
+   `outils/serper.sh` (ex. requête `site:tiktok.com/discover <produit>`), comptes Instagram/TikTok qui vendent ce
+   produit en organique avec leurs vues quand elles sont visibles dans les extraits, pubs Meta FR (`outils/meta_ads_fr.py`).
+3. Pour chacun : vendeurs fiables (réputation), présence Action/Lidl/Gifi/Decathlon, coût AliExpress si accessible,
+   saisonnalité (pense **Saint-Valentin 14/02/2027** et **fête des mères 30/05/2027**), et **une idée de vidéo** au
+   format (texte mème en français + geste de main réel).
+4. Classer et noter sur 100 (critères d'`AGENTS.md` + adaptation au format).
+
+**Livrable.** `docs/codex/RECHERCHE_CODEX_03.md` (top 10, preuves, idées de vidéos, ce qui n'a pas pu être vérifié),
+une ligne dans `PROGRESS.md`, branche `codex/recherche-03`, pull request. Serper : 200 requêtes maximum.
