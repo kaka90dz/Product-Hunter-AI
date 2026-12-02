@@ -121,3 +121,10 @@ Nom Carnestly remis en question (produit choisi avant le nom).
 API officielle Reddit : accès sur approbation uniquement (Responsible Builder Policy, 2–4 semaines, refus fréquents).
 Pushshift : réservé aux modérateurs depuis 2023. Arctic Shift (archive communautaire, sans clé) : 107 fils, ~4 000
 commentaires lus sur les vidéos IA → docs/VIDEOS_IA_ORGANIQUE.md section 6. Script : outils/reddit_arctic_shift.py.
+
+### 02/12/2026 — Claude : croisement du rapport Codex 01 (PR n° 1, branche codex/recherche-01)
+Codex : 20 familles (rangement/cuisine, vendeurs fiables On Range Tout 4,7/5 et Mathon 4,7/5), notes 20–35/100,
+Amazon et AliExpress inaccessibles, aucun produit validé. Croisement avec 48 219 pubs Meta : paniers pliables,
+séparateurs de tiroir, ciseaux à herbes, coupe-pomme, organisateur d'évier, plateau tournant = 0 pub ; égouttoir
+enroulable = edone.paris 7 pubs / ~490 000 personnes (63 j) mais Lidl Vileda 18,99 €. → Aucune piste Codex ne dépasse
+le chiffon miroir (72/100), qui reste n° 1.
