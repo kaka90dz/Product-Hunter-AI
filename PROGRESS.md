@@ -132,3 +132,7 @@ le chiffon miroir (72/100), qui reste n° 1.
 ### 2026-12-02 — Codex : recherche produit 01
 
 - Rapport complémentaire : [docs/codex/RECHERCHE_CODEX_01.md](docs/codex/RECHERCHE_CODEX_01.md), 20 familles examinées, notes partielles sur 100, top 10 de pistes non validées, contrôles discount, vendeurs et sources datés ; Amazon.fr/Amazon.ca et AliExpress inaccessibles, aucun contournement ni coût inventé ; bonnes ventes actuelles, viralité native et délais fournisseurs non établis, aucun produit validé pour un lancement.
+
+### 2026-12-02 — Codex : recherche produit 02
+
+- [Rapport indépendant](docs/codex/RECHERCHE_CODEX_02.md) et [journal de preuves](docs/codex/PREUVES_CODEX_02.json) : collecte Meta, réputation, prix et discount ; dix dossiers notés, aucun produit validé pour lancement. AliExpress inaccessible, Arctic Shift bloqué (403), coûts et commentaires complets manquants ; 67 appels Serper, aucun Undercart, aucun contournement.
