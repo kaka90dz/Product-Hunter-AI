@@ -10,6 +10,7 @@ sites de vérification (franceverif, scamdoc…). Le chiffre d'affaires réel n'
 | autovia-fr.com (AutoCare.fr) | 13,90 € / 19,90 € les 2 | Trustpilot 52 avis, majorité déçus (non-livraison) ; 32/100 et 45 % sur 2 vérificateurs | ❌ Douteux |
 | autocarre.com (AutoCarré) | 19,90 € le lot de 2 | Aucune réputation trouvée (15 avis sur son site) | ❓ Inconnu |
 | rayondeserenite.com | 34,90 € la paire | Trustpilot 4★ mais 3 avis seulement | ❓ Trop peu d'avis |
+| ozerty-france.com (Ozerty, généraliste) | 9,49 € (autre modèle) | Trustpilot 105 avis, majorité déçus ; signalements de prélèvements non autorisés | ❌ Douteux |
 | CAA-Québec (boutique) | 13,95 $ CA les 2 | Organisme connu | ✅ Fiable |
 | Amazon.fr, Cdiscount, ManoMano, Leroy Merlin, Walmart.ca | ~15–26 € | Plateformes connues | ✅ Preuve de demande |
 
@@ -43,3 +44,10 @@ sites de vérification (franceverif, scamdoc…). Le chiffre d'affaires réel n'
 | autocarre.com | ~67 500 | 0,17 (très faible) | 7 | 26,93 € | Aucun trafic mesuré, pas de pub active détectée |
 | rayondeserenite.com | ~3 600 000 | 0,21 (très faible) | 212 | 46,66 € | 9 abonnés Instagram, 3 avis Trustpilot, pas de pub active → estimation peu crédible |
 Unité monétaire non précisée par l'API. Confiance ≤ 0,21 : à ne pas utiliser pour décider.
+
+## Recherche complémentaire (02/12/2026)
+- Google (Serper, 8 recherches FR/BE/QC) : en dehors des grandes plateformes, **aucune autre boutique indépendante**
+  trouvée pour ce produit. Les résultats sont dominés par Amazon, Cdiscount, ManoMano, Leroy Merlin, Walmart.ca.
+- Undercart (recherche par produit « remplisseur », « gap filler » en France) : aucune boutique pertinente ; la
+  catégorie Automotive en France = surtout des boutiques moto et pièces détachées (819 boutiques).
+- AutoCarré : aucune page Trustpilot ni avis externe trouvé → petite boutique récente, réputation inconnue.
