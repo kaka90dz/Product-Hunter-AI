@@ -1,0 +1,51 @@
+# Recherche stricte, toutes niches — 02/12/2026
+
+## Critère strict (demandé par l'utilisateur)
+Un produit n'est gardé que si de **vraies boutiques fiables** le vendent avec succès :
+1. **réputation** correcte (Trustpilot / avis vérifiés en nombre, pas d'alerte « boutique suspecte ») ;
+2. **pubs Meta actives depuis longtemps** en France ;
+3. **trafic réel** quand c'est mesurable (Undercart, gratuit, faible confiance) ;
+plus les règles habituelles : pas vendu moins cher par Action/Lidl/Gifi si possible, filmable avec les mains,
+pas électrique, pas santé/cosmétique/bébé/animaux, marge suffisante.
+
+Sources : API Meta (30 800 pubs FR actives ≥ 30 j) → 77 annonceurs de produits physiques avec pubs ≥ 120 jours et
+≥ 150 000 personnes touchées ; réputation de 34 boutiques via Google (Serper) ; Undercart (4 boutiques) ;
+AliExpress France ; prix concurrents. ✅ vérifié 01–02/12/2026 · 🔶 estimation · ❓ manquant.
+
+## Boutiques éliminées pour mauvaise réputation ❌
+autovia-fr.com (cache-espace), Ozerty, jessemade.fr (porte-clés photo, 56 %), mylumalove.com (collier + message,
+25 %), nomalero.com (sacoche antivol, 45 %, plaintes de non-livraison), protectiondecran.fr, shopbagit.com (25 %),
+lumea-eu.com (patins), farmhousepeace.com, copensunny.com, vitivie.com, exclusive-keys.fr (1,4/5), safehero.eu,
+bangdeel.com, fasviva.com. Maison Corval : 3,9/5 mitigé + Action vend un porte-cartes à 5,49 €.
+
+## Classement strict
+
+| # | Produit | Note | Vendeurs fiables ✅ | Pub / trafic ✅ | Coût AliExpress (+3,60 € douane) | Prix de vente | Reste par vente 🔶 |
+|---|---|---|---|---|---|---|---|
+| 1 | **Bracelet photo thermosensible personnalisé** (la photo apparaît avec la chaleur de la main) | **80** | **Callie** (Trustpilot 4★, 250 000 avis ; ce produit 4,93★ sur 1 083 avis, 24 €) ; obtenircollierprenom.fr (Trustpilot 4/5, ~2 000 avis) ; Amazon, Etsy (40,95 €) | 1 pub à 2,45 M de personnes depuis le 23/08/2026 | 1,37–6,89 € → ~10,50 € (fournisseur exact à valider ❓) | 27,90 € | ~12,90 € |
+| 2 | **Collier gravé au prénom + écrin cadeau** | **75** | **Milona Paris** (Trustpilot 4,5, ~2 000 avis ; adresse à Paris) | Pub depuis 393 jours ; trafic France « Top 50K », en hausse (Undercart) | collier 3,19 € + écrin 1–8 € → ~9–12 € 🔶 | 39,90 € (Milona 39,99–54,90 €) | ~20 € |
+| 3 | **Chiffon microfibre miroir/vitres sans traces** | **70** | **Miroclean** (Trustpilot 4★, 1 487 avis) | Trafic France et Belgique « Top 50K » (Undercart) ; prix moyen 27 € | 3,09–7,79 € → ~7–11 € | 19,90–24,90 € (lot) | ~7–9 € |
+| 4 | Kit curseurs de réparation de fermeture éclair (3 tailles) | 66 | **Clip&Zip** (Avis Vérifiés 4,3/5 sur ~13 000 avis) | Pub depuis 380 jours | 1,99–2,59 € → ~6 € | 14,90 € | ~6 € |
+| 5 | Cache-espace de siège (lot de 2) | 60 | Aucune boutique indépendante fiable trouvée ; seulement Amazon, Leroy Merlin, CAA-Québec… | Seul gros annonceur = douteux | 4,54 € → ~8 € | 24,90 € | ~12,70 € |
+| 6 | Bandes de résistance avec poignées | 58 | **SmartWorkout** (Trustpilot 4,5, ~3 000 avis) | Pub depuis 347 jours | — | — | Action 2,79 €, Lidl 3,49 € ❌ |
+
+Calcul « reste » : prix − coût − douane 3,60 € (une fois par type d'article) − frais de paiement (~2,9 % + 0,30 €) −
+cotisations micro-entreprise (~12,3 %). Estimations 🔶.
+
+## Points d'attention
+- **N° 1 et 2 sont personnalisés** : chaque commande demande d'envoyer la photo/le prénom au fournisseur (à la main
+  au début). Risques : erreur de personnalisation, délai plus long, aucun retour possible (produit personnalisé —
+  exception légale au droit de rétractation pour les biens personnalisés, à mentionner dans les CGV).
+- Bijoux : exiger de l'**acier inoxydable** (risque d'allergie au nickel ; règles REACH) et le vérifier sur
+  l'échantillon.
+- **Calendrier** : cadeaux → **Saint-Valentin (14/02/2027)**, puis fête des mères (30/05/2027). Commander les
+  échantillons en décembre.
+- **Leçon de Miroclean et SmartWorkout** : même quand Action vend un produit proche, une vraie marque peut réussir
+  grâce à la démonstration et à l'image. Mais c'est plus dur pour un débutant sans pub payante.
+- Undercart : quota gratuit presque épuisé pour décembre (4 consultations restantes).
+
+## Recommandation
+1. **Bracelet photo thermosensible** : le meilleur au critère strict (vendeur très fiable, démonstration parfaite
+   avec les mains, Saint-Valentin). Échantillon personnalisé à commander pour vérifier la qualité.
+2. **Collier gravé + écrin** en deuxième choix, ou en produit complémentaire du bracelet (même boutique « cadeaux »).
+3. Le **nom de boutique** doit alors être orienté cadeau / bijoux, pas auto.

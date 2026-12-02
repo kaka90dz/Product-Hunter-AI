@@ -110,3 +110,9 @@ vendu par Amazon.fr, Cdiscount, ManoMano, Leroy Merlin, Walmart.ca, CAA-Québec.
 - Store Detector (storedetector.com/openapi.json) : API publique sans clé, mais seulement le top 50 des plus grosses
   boutiques Shopify par pays/catégorie. France : aucune boutique auto dans le top 50 ; Canada : 1 (pièces auto). Peu utile
   pour notre niche (01/12/2026).
+
+### 02/12/2026 — Recherche stricte toutes niches → docs/RECHERCHE_STRICTE_2026-12-02.md
+Critère : vendeurs fiables (réputation vérifiée) + pubs longues + trafic. Top : bracelet photo thermosensible
+personnalisé 80 (Callie 4,93★/1 083 avis, obtenircollierprenom ~2 000 avis), collier gravé + écrin 75 (Milona Paris),
+chiffon miroir 70 (Miroclean), curseur zip 66 (Clip&Zip), cache-espace 60. 15 boutiques éliminées pour réputation.
+Nom Carnestly remis en question (produit choisi avant le nom).
