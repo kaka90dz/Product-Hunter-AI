@@ -132,3 +132,11 @@ le chiffon miroir (72/100), qui reste n° 1.
 ### 2026-12-02 — Codex : recherche produit 01
 
 - Rapport complémentaire : [docs/codex/RECHERCHE_CODEX_01.md](docs/codex/RECHERCHE_CODEX_01.md), 20 familles examinées, notes partielles sur 100, top 10 de pistes non validées, contrôles discount, vendeurs et sources datés ; Amazon.fr/Amazon.ca et AliExpress inaccessibles, aucun contournement ni coût inventé ; bonnes ventes actuelles, viralité native et délais fournisseurs non établis, aucun produit validé pour un lancement.
+
+### 02/12/2026 — Claude : comparaison Codex 02 (PR n° 2) / Claude
+Codex 02 : 2 061 pubs Meta anciennes, 67 appels Serper ; Arctic Shift (403) et AliExpress inaccessibles pour lui ;
+notes 15–45/100, « aucun produit validé ». Sa 1re piste : cache-éponge adhésif (Edone, Trustpilot 4,8/1 154, 35 €).
+Contre-vérification Claude : pubs Edone = collection design (aluminium, 15 couleurs) depuis le 30/09/2026 (~63 j,
+7 pubs, ~490 000 pers.) ; générique AliExpress 1,49–3,59 € ; B&M 3,29 € ; Amazon en lots → difficile à vendre 25 €.
+Conclusion commune : aucun produit ne passe tous les critères stricts. Finalistes Claude maintenus : chiffon
+vitres/miroir sans traces et cache-espace de siège (tous deux utilisables en voiture → compatibles avec Carnestly).
