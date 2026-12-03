@@ -148,3 +148,9 @@ local, test OK). Surtout des consignes Markdown + beaucoup de publicité pour oo
 recherche), comment-responder (messages privés via service tiers). 8 skills utiles copiés dans `.claude/skills/`.
 Reel Analyzer = modèle d'analyse ; il faut le fichier vidéo (Instagram bloqué et téléchargement automatique non
 autorisé) → l'utilisateur envoie des enregistrements d'écran, découpe en images avec ffmpeg.
+
+### 03/12/2026 — Claude : analyse Pluxy (2e compte « vidéos IA ») → docs/ANALYSE_PLUXY.md
+Clignotants de vélo à projection de flèches ; boutique en pesos mexicains (849 MXN), compte à rebours qui repart ;
+reels 10–19 k vues (mini-sketches IA problème/concept/risque, policiers générés). Produit exclu pour nous (électrique,
+sécurité routière). Tendance qui démarre en France (nouveaux annonceurs « clignotant vélo » fin novembre 2026).
+Tâche 06 préparée pour Codex : 10 autres comptes vendant avec des vidéos IA.

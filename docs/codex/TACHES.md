@@ -102,3 +102,23 @@ les installer, il faut une relecture indépendante, ton point fort (lecture de c
 
 **Livrable.** `docs/codex/SECURITE_SKILLS_05.md`, une ligne dans `PROGRESS.md`, branche `codex/skills-05`,
 pull request. Ne copie rien dans `.claude/skills/` : Claude installera après validation par l'utilisateur.
+
+## Tâche 06 — Bibliothèque de comptes qui vendent avec des vidéos IA (03/12/2026)
+
+**Contexte.** L'utilisateur trouve des comptes qui vendent un produit grâce à des vidéos IA en organique. Claude a
+analysé **Wistful Paws** (`docs/ANALYSE_WISTFUL_PAWS.md`) et **Pluxy** (`docs/ANALYSE_PLUXY.md`). Il faut plus de
+modèles pour choisir le bon format et le bon produit.
+
+**Ce que tu dois faire.**
+1. Trouver **10 autres comptes** Instagram/TikTok/Facebook (France, Espagne, Québec, États-Unis…) qui vendent **un
+   produit physique** avec des vidéos manifestement IA, en organique, avec lien vers une boutique. Sources : extraits
+   Google via `outils/serper.sh` (ex. `site:instagram.com "comment" "link" reel <produit>`), pages TikTok « discover ».
+   N'ouvre pas Instagram/TikTok avec un robot ; pas de téléchargement de vidéos.
+2. Pour chacun : nom du compte, produit, boutique (lien), prix et offre, abonnés et vues visibles dans les extraits
+   (datés), **format de vidéo** (humour/geste répété, mini-sketch problème→solution, objet qui parle, avant/après…),
+   appel à l'action, réputation de la boutique, et si le produit respecte nos exclusions (`AGENTS.md`).
+3. Classer les **formats** du plus efficace au moins efficace (avec les chiffres visibles) et dire quels produits non
+   exclus pourraient être vendus avec le meilleur format.
+
+**Livrable.** `docs/codex/COMPTES_IA_06.md`, une ligne dans `PROGRESS.md`, branche `codex/comptes-06`, pull request.
+Serper : 150 requêtes maximum.
