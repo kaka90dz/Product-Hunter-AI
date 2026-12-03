@@ -44,6 +44,29 @@ Pour info : les vidéos Wistful Paws analysées sont en **720 × 1280** → le 7
 4. **Toujours au mois, jamais à l'année.** Kling se renouvelle à 8,80 $ : résilier avant la date si ça ne sert pas.
    Claude ne souscrit rien : c'est toi qui paies, avec ton accord à chaque fois.
 
+## 4. Payer à la seconde : fal.ai ou kie.ai (ajout du 03/12/2026, prix officiels lus ce jour)
+Ces sites vendent l'accès aux mêmes modèles (dont **Kling Motion Control**) **sans abonnement** : on recharge un solde,
+chaque vidéo est payée à la seconde. Ils s'utilisent par **API** : Claude peut lancer les générations lui-même depuis
+la session (clé saisie par l'utilisateur dans le formulaire sécurisé, jamais dans le chat), récupérer les vidéos et
+**contrôler le produit image par image**. Chaque lot est lancé **seulement après ton accord sur le coût estimé**.
+
+| Kling Motion Control, vidéo de 10 s | Kling (abonnement Standard) | fal.ai | kie.ai |
+|---|---|---|---|
+| Version 2.6 standard | 50 crédits ≈ **0,67 $** 🔶 (8,80 $ / 660 crédits) | **0,70 $** (0,07 $/s) ✅ | dès **0,63 $** (0,063 $/s) ✅ |
+| Version 3.0 standard | 90 crédits ≈ **1,20 $** 🔶 | **1,26 $** (0,126 $/s) ✅ | dès **1,14 $** (0,1135 $/s) ✅ |
+| Engagement | abonnement mensuel à résilier | aucun ; « no minimums or subscriptions » ✅ | aucun ; tâches échouées non facturées ✅ |
+| Fiabilité | officiel | entreprise connue ; crédits achetés **valables 365 jours** ✅ ; échec technique non facturé ✅ | **Trustpilot 2,3/5 (17 avis)** ✅, plaintes : tâches bloquées à 99 %, crédits débités 🔶 |
+| Point d'attention | — | fichiers générés **publics par défaut** (lien) ✅ → les télécharger puis les rendre privés ; usage commercial **selon le modèle** (badge « Commercial use ») ❓ | revendeur ; autorisation de Kling ❓, droits commerciaux ❓ |
+
+**Conclusion 🔶** : à la seconde, le prix est presque le même que l'abonnement Kling. L'intérêt, c'est de **payer
+seulement ce qu'on utilise** et de laisser **Claude produire et vérifier les variantes**. **fal.ai** est conseillé ;
+**kie.ai** n'est que 10 % moins cher pour une réputation faible → non conseillé. Beeble SwitchX par API : 0,10 $/s en
+720p mais **recharge minimale de 50 $** ✅ → moins intéressant que la formule Creator à 19 $.
+Compter **2 à 3 essais par vidéo réussie** 🔶 (vidéos jetées si le produit change) : 10 vidéos de 10 s réussies en
+version 2.6 ≈ 14–21 $ sur fal.ai 🔶. Un essai court de 5 s coûte 0,35 $.
+Sources : https://fal.ai/kling-motion-control , https://fal.ai/docs/documentation/model-apis/faq ,
+https://kie.ai/pricing , https://www.trustpilot.com/review/kie.ai (extrait Google), https://developer.beeble.ai/pricing .
+
 ## Sources
 - Kling, prix des formules : https://kling.ai/blog/kling-video-3-0-credit-cost-guide (28/07/2026, lu le 03/12/2026)
 - Kling, Motion Control (crédits par seconde, 3 à 30 s de mouvement, crédits non remboursés si échec) :

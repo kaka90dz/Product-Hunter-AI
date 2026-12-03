@@ -205,3 +205,11 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 - **PR #2 (`codex/recherche-02`) fusionnée** après contrôle : 3 fichiers (`docs/codex/RECHERCHE_CODEX_02.md`,
   `docs/codex/PREUVES_CODEX_02.json`, 4 lignes ajoutées à `PROGRESS.md`), aucun secret. Contenu déjà croisé le
   02/12 (cache-éponge Edone : générique 1,49–3,59 €, B&M 3,29 € → non retenu).
+
+### 03/12/2026 — Claude : payer la vidéo IA à la seconde (fal.ai, kie.ai)
+- Prix officiels lus le 03/12/2026 (12 recherches Serper + pages officielles) → `docs/OUTILS_VIDEO_IA.md` § 4.
+- Kling Motion Control 10 s : abonnement Kling ≈ 0,67 $ (v2.6) ; fal.ai 0,70 $ ; kie.ai dès 0,63 $. Prix proches ;
+  intérêt : pas d'abonnement + Claude génère et vérifie les variantes par API. **fal.ai conseillé** ; kie.ai
+  déconseillé (Trustpilot 2,3/5, tâches bloquées). Beeble API : recharge minimale 50 $ → non.
+- D10 complétée : chaque lot payant lancé par Claude = accord explicite sur le coût. Tâche 08 Codex ajoutée
+  (conditions d'utilisation fal.ai / kie.ai, confidentialité des fichiers, revendeur autorisé ou non).

@@ -54,6 +54,9 @@ un modèle payant ». Exception à la règle 0 €/mois, **limitée à l'outil v
 rien lui-même ; abonnement **mensuel** résiliable (jamais annuel) ; souscrire seulement une fois l'échantillon reçu et
 la vidéo modèle filmée. Choix conseillé : Kling Standard (6,99 $ le 1er mois puis 8,80 $/mois), repli Beeble Creator
 (19 $/mois) si le produit se déforme. Détail : `docs/OUTILS_VIDEO_IA.md`.
+Option « à la seconde » (03/12/2026) : **fal.ai** par API, pilotée par Claude ; clé saisie par l'utilisateur dans le
+formulaire sécurisé ; **chaque lot de générations nécessite l'accord explicite de l'utilisateur sur le coût estimé** ;
+kie.ai déconseillé (réputation 2,3/5).
 
 **D11 — Fusion des pull requests de Codex par Claude (03/12/2026).** Accord de l'utilisateur : « Oui, tu peux
 fusionner les pull requests de Codex qui ne touchent que docs/codex et PROGRESS.md ». Contrôles avant fusion : liste

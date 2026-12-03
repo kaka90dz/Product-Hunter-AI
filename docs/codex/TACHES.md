@@ -10,6 +10,7 @@
 | 05 — Sécurité collections de skills | ✅ Fait | #4 fusionnée |
 | 06 — Comptes qui vendent avec des vidéos IA | ⏳ À faire | — |
 | 07 — Conditions + mode d'emploi de l'outil vidéo IA | ⏳ À faire | — |
+| 08 — Conditions de fal.ai et kie.ai (paiement à la seconde) | ⏳ À faire | — |
 
 ## Consigne « Fais les tâches en attente » (prompt universel)
 Quand l'utilisateur écrit seulement « Fais les tâches en attente » (ou mentionne `@codex` avec cette phrase) :
@@ -165,3 +166,21 @@ conseillé (Motion Control), **Beeble Creator** (SwitchX) en repli. **Ne refais 
 
 **Livrable.** `docs/codex/OUTILS_VIDEO_07.md`, une ligne dans `PROGRESS.md`, branche `codex/outils-07` (ou le lot du
 jour), pull request. Serper : 80 requêtes maximum. Ne crée aucun compte, ne génère aucune vidéo, ne paie rien.
+
+## Tâche 08 — Conditions de fal.ai et kie.ai (paiement à la seconde) (03/12/2026)
+
+**Contexte.** L'utilisateur veut payer la vidéo IA **à la seconde** via fal.ai ou kie.ai (Kling Motion Control par
+API, piloté par Claude). Claude a comparé les **prix** dans `docs/OUTILS_VIDEO_IA.md` § 4 (à lire d'abord, ne pas le
+refaire). Ta part, en lisant les pages officielles (conditions, FAQ, pages des modèles) :
+1. **fal.ai** : la page du modèle `fal-ai/kling-video/v2.6/standard/motion-control` porte-t-elle le badge « Commercial
+   use » ? Montant minimum de recharge, remboursement, expiration des crédits (365 jours ?), ce que deviennent nos
+   fichiers envoyés (vidéo de nos mains) : liens publics par défaut, durée de conservation, réglage pour les rendre
+   privés, utilisation pour l'entraînement.
+2. **kie.ai** : société exploitante, pays, revendeur **autorisé** de Kling ou non (preuve), droits commerciaux sur les
+   vidéos, remboursement, conservation des fichiers ; lecture de tous les avis Trustpilot (note 2,3/5 le 03/12/2026)
+   et des plaintes sur Reddit : verdict fiable / risqué.
+3. Conclusion : fal.ai et kie.ai sont-ils acceptables avec nos règles (`AGENTS.md`) ? Lequel, et avec quelles
+   précautions ?
+
+**Livrable.** `docs/codex/PAIEMENT_SECONDE_08.md`, une ligne dans `PROGRESS.md`, branche `codex/fal-kie-08` (ou le
+lot du jour), pull request. Serper : 60 requêtes maximum. Ne crée aucun compte, ne génère rien, ne paie rien.
