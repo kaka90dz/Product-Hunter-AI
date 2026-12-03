@@ -239,3 +239,14 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   réception (délai, mesures, ceinture, airbag, photos de référence pour l'IA). Pages produit illisibles par robot →
   non contourné.
 - Tâche 09 de Codex (priorité 1) : plaintes, défauts, airbag central, compatibilité. Tâche 06 mise en pause.
+
+### 03/12/2026 — Claude : forum r/AI_UGC_Marketing (vidéos IA)
+- Forum conseillé par l'utilisateur : **r/AI_UGC_Marketing** (28 248 membres). 4 764 messages téléchargés (mai 2025 →
+  décembre 2026), 40 fils lus en entier (1 670 commentaires) → `docs/AI_UGC_REDDIT.md`.
+- Forum surtout tenu par des agences de « faux témoignages » IA, avec beaucoup d'autopromotion : chiffres 🔶.
+- Retenu : sketch / « ce qui est difficile à filmer » plutôt que personnage IA qui vend ; accroche physique dès la
+  1re image ; plans de 2–4 s ; pas de voix (le son trahit l'IA) ; Kling adapté aux plans produit sans parole ;
+  coût par vidéo **utilisable** ; le moment « mains + produit » est celui que l'IA rate le plus → **2 vrais plans**
+  avec l'échantillon (pose + preuve), le reste en IA.
+- Refusé : témoignages IA, effacement de l'étiquette IA, copie de vidéos virales, plateformes « sans censure ».
+- Tâche 07 de Codex : ajout de la position officielle de Meta / TikTok sur la portée des contenus étiquetés IA.

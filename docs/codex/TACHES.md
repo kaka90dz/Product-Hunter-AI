@@ -166,6 +166,9 @@ conseillé (Motion Control), **Beeble Creator** (SwitchX) en repli. **Ne refais 
 2. **Étiquetage IA** : ces outils ajoutent-ils un filigrane visible ou invisible, ou des métadonnées C2PA (qui
    déclenchent l'étiquette « Infos IA » d'Instagram / TikTok) ? Ce que nous devons écrire nous-mêmes selon Meta,
    TikTok, l'AI Act (article 50) et la loi influence du 09/06/2023 (« Images virtuelles »).
+   **Ajout du 03/12/2026** : ce que Meta et TikTok disent **officiellement** de la diffusion (portée) des contenus
+   étiquetés IA — pages d'aide ou annonces officielles seulement ; les témoignages Reddit sont déjà lus par Claude
+   (`docs/AI_UGC_REDDIT.md`, ne pas les refaire).
 3. **Avis d'utilisateurs** sur Kling Motion Control quand **une main manipule un objet** : l'objet change-t-il
    d'aspect ? Reddit via `outils/reddit_arctic_shift.py`, sans relire les fils déjà lus par Claude (liste dans
    `docs/OUTILS_VIDEO_IA.md`).
