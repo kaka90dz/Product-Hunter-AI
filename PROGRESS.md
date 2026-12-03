@@ -154,6 +154,7 @@ Clignotants de vélo à projection de flèches ; boutique en pesos mexicains (84
 reels 10–19 k vues (mini-sketches IA problème/concept/risque, policiers générés). Produit exclu pour nous (électrique,
 sécurité routière). Tendance qui démarre en France (nouveaux annonceurs « clignotant vélo » fin novembre 2026).
 Tâche 06 préparée pour Codex : 10 autres comptes vendant avec des vidéos IA.
+
 ### 2026-12-02 — Codex : recherche produit 03
 
 - [Recherche format Wistful Paws](docs/codex/RECHERCHE_CODEX_03.md) : dix familles comparées et notées, preuves datées et idées de gestes réels ; bouquet pop-up et portefeuille à élastiques à approfondir, aucun lancement validé. 80 requêtes Serper, 28 appels Meta, aucun Undercart ; viralité chiffrée, fournisseur et marge non établis, blocages consignés dans le journal de preuves.
@@ -170,6 +171,7 @@ Son identique à l'octet près, gestes identiques à la même seconde, chats/dé
 par IA (le masque change d'aspect en cours de vidéo). Structure : mème dès 0 s → geste 0,5–4,5 s → caméra qui tourne
 5–6,5 s → chute tenue 7–10 s → boucle. Adaptations proposées pour le cache-espace et le chiffon vitres.
 Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor » sans changer le produit.
+
 ### 2026-12-03 — Codex : sécurité des skills 05
 
 - [Audit statique des trois collections](docs/codex/SECURITE_SKILLS_05.md), versions figées et sources : verdicts « sûr avec réserves » pour une sélection textuelle adaptée, installation globale déconseillée ; risques de publication, clés, API payantes, relance sur 429 et repli après blocage documentés. Aucun script tiers exécuté ni skill installé ; sélection utile pour les brouillons organiques et la fiche produit.
@@ -195,6 +197,7 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 - Correction : la formule gratuite de Kling interdit l'usage commercial → `docs/VIDEOS_IA_ORGANIQUE.md` corrigé.
 - Tâche 07 de Codex réécrite pour être complémentaire : conditions d'utilisation, étiquetage IA, avis « main + objet »,
   mode d'emploi pas à pas.
+
 ### 2026-12-02 — Codex : recherche produit 02
 
 - [Rapport indépendant](docs/codex/RECHERCHE_CODEX_02.md) et [journal de preuves](docs/codex/PREUVES_CODEX_02.json) : collecte Meta, réputation, prix et discount ; dix dossiers notés, aucun produit validé pour lancement. AliExpress inaccessible, Arctic Shift bloqué (403), coûts et commentaires complets manquants ; 67 appels Serper, aucun Undercart, aucun contournement.
@@ -311,5 +314,18 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 - Reste : enregistrer l'aperçu (décision de l'utilisateur), langue principale en français, format « 24,90 € »,
   vraies photos et vidéo après l'échantillon, mesures, livraison, pages légales, e-mail de contact.
 - Tâche 13 de Codex (priorité 7) : relecture juridique de tous les textes de l'aperçu.
+
 ### 03/12/2026 — Codex : cache-espace, défauts et sécurité (tâche 09)
 - `docs/codex/CACHE_ESPACE_09.md` : plaintes datées, notices constructeur, exemples d'airbag central et FAQ ; compatibilité des références A/C non validée, aucune promesse « universel » ou « compatible airbags » ; 35 recherches Serper et 5 appels Arctic Shift, sans achat ni publication commerciale.
+
+### 2026-12-03 — Codex : sécurité Ootto 04
+
+- [Audit statique Ootto](docs/codex/SECURITE_OOTTO.md) et quatre adaptations françaises avec licence ; aucun script tiers exécuté ni skill installé. Travail commencé avant la mise en pause, conservé pour revue ; avis de Claude déjà connu, indépendance à l’aveugle impossible.
+
+### 2026-12-03 — Codex : comptes IA 06
+
+- [Dix dossiers de comptes](docs/codex/COMPTES_IA_06.md), résultat partiel : aucun ensemble ventes organiques + vidéo IA + vendeur fiable entièrement validé ; 70 recherches Serper. Recherche arrêtée à la découverte de la mise en pause et du choix D13 ; pas de nouveau produit recommandé.
+
+### 2026-12-03 — Codex : vidéo IA 07 et campagne organique
+
+- [Conditions et étiquetage](docs/codex/OUTILS_VIDEO_07.md), [complément Reddit](docs/codex/REDDIT_AI_UGC.md) et [plan de campagne 100 % IA, uniquement organique](docs/codex/PLAN_ORGANIQUE_100IA.md) à la demande de l’utilisateur : formats, variantes et mesure pour Carnestly, sans faux témoignage ni preuve générée. 68 recherches Serper, 22 appels Arctic Shift ; conditions de paiement/confidentialité Kling et lecture intégrale EUR-Lex incomplètes. Mise à jour Meta du 02/12 documentée. Aucune génération, dépense ou publication.
