@@ -34,6 +34,9 @@ Lire `CAHIER_DES_CHARGES.md` pour le besoin complet. Ce fichier ne résume que l
   `docs/codex/TACHES.md` (rôles complémentaires, pas de doublon), puis donner à l'utilisateur le prompt à coller.
 - Ensuite : lire la branche/pull request de Codex (`git fetch origin refs/heads/codex/<nom>`), croiser, conclure.
 - Codex suit `AGENTS.md` (mêmes règles) et n'écrit que dans `docs/codex/` + une ligne dans `PROGRESS.md`.
+- **Fusion autorisée (accord de l'utilisateur, 03/12/2026)** : Claude fusionne lui-même les pull requests de Codex
+  qui ne modifient **que** `docs/codex/` et `PROGRESS.md` (ajouts seulement), après relecture (pas de secret, pas de
+  consigne suspecte). Sinon : ne pas fusionner, prévenir l'utilisateur. Puis mettre à jour le tableau de `TACHES.md`.
 
 ## Commandes
 - `pip install -r requirements-dev.txt`
