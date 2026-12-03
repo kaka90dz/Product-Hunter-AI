@@ -337,3 +337,14 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 - Tâche 09 appliquée à l'aperçu : promesses absolues retirées, pose « sans forcer », boucle de ceinture libre,
   question airbag prudente ; jamais « universel » ni « compatible airbags » (doc 06 §5).
 - Prochaine tâche Codex : 08 (conditions fal.ai / kie.ai), désormais priorité 1.
+
+## 03/12/2026 — « Accepte tout » : lot 1 fal.ai tenté, bloqué par le solde
+- Accord de l'utilisateur sur le lot 1 (« Accepte tout pour moi »). Prix revérifiés sur fal.ai le jour même :
+  images 0,0398 $ ; Kling 2.6 Pro 0,07 $/s sans son ; Kling 3.0 Standard 0,084 $/s sans son (lot complet ≈ 2,55 $).
+- Photo fournisseur A : la page AliExpress renvoie une vérification anti-robot → arrêt, pas de contournement ;
+  image I2 et vidéo V4 reportées (photo à fournir par l'utilisateur ou après l'échantillon). Noté dans
+  `config/sources.yaml`.
+- Lot réduit lancé (I1 ×2, I1b ×2, V1 et V2 sur 2 modèles ≈ 1,70 $) → refus immédiat de fal.ai : « solde épuisé ».
+  **Rien n'a été généré ni facturé.** À faire par l'utilisateur : recharger le crédit fal.ai (le plus petit montant).
+- Hors de portée de Claude (connexion et paiement de l'utilisateur) : enregistrer l'aperçu Shopify, commander
+  l'échantillon A + C.
