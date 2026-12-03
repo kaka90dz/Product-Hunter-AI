@@ -164,3 +164,9 @@ qui se déplie (Papercrush 14,90 €, 4,8/5 sur 1 697 avis) et portefeuille « m
 Contre-vérification Claude : AliExpress = cartes pop-up roses 2,08–3,49 € (mécanisme proche) ; portefeuille à élastiques
 exact non trouvé ; pubs Meta FR actives : aucune pour ces produits (« bouquet pop-up », « portefeuille magique »).
 → Aucune piste ne dépasse les finalistes (chiffon vitres, cache-espace). PR n° 2 (Codex 02) toujours ouverte.
+
+### 03/12/2026 — Claude : 2 Reels Wistful Paws analysés image par image → docs/ANALYSE_REELS_WISTFUL_PAWS.md
+Son identique à l'octet près, gestes identiques à la même seconde, chats/décors différents → une vidéo modèle déclinée
+par IA (le masque change d'aspect en cours de vidéo). Structure : mème dès 0 s → geste 0,5–4,5 s → caméra qui tourne
+5–6,5 s → chute tenue 7–10 s → boucle. Adaptations proposées pour le cache-espace et le chiffon vitres.
+Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor » sans changer le produit.

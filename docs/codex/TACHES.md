@@ -122,3 +122,21 @@ modèles pour choisir le bon format et le bon produit.
 
 **Livrable.** `docs/codex/COMPTES_IA_06.md`, une ligne dans `PROGRESS.md`, branche `codex/comptes-06`, pull request.
 Serper : 150 requêtes maximum.
+
+## Tâche 07 — Quel outil IA fait « même geste, autre décor » sans changer le produit ? (03/12/2026)
+
+**Contexte.** Claude a analysé 2 Reels de Wistful Paws image par image (`docs/ANALYSE_REELS_WISTFUL_PAWS.md`) : même
+son, mêmes gestes à la même seconde, chat et décor différents → une vidéo modèle déclinée par un outil IA
+« vidéo vers vidéo » / « référence de mouvement ». Nous voulons faire pareil **avec notre vrai produit filmé par
+l'utilisateur**, en changeant seulement le décor et l'ambiance, **sans que le produit change d'aspect**.
+
+**Ce que tu dois faire.**
+1. Lister les outils capables de « garder le mouvement d'une vidéo réelle et changer le décor » (ex. Kling, Runway,
+   Google Flow/Veo, Seedance, Pika, Luma, Higgsfield…) : nom exact de la fonction, **offre gratuite réelle** (crédits,
+   durée, filigrane, droits commerciaux), qualité de fidélité du produit et des mains, durée max, sources datées.
+2. Avis d'utilisateurs (Reddit via `outils/reddit_arctic_shift.py` si accessible, sinon extraits Serper).
+3. Règles : étiquetage IA (Meta, TikTok, AI Act art. 50), droits commerciaux des vidéos générées en offre gratuite.
+4. Recommander **1 outil gratuit** + une méthode pas à pas pour un débutant sur téléphone/ordinateur.
+
+**Livrable.** `docs/codex/OUTILS_VIDEO_07.md`, une ligne dans `PROGRESS.md`, branche `codex/outils-07`, pull request.
+Serper : 100 requêtes maximum. Ne crée aucun compte et ne génère aucune vidéo.
