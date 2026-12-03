@@ -50,7 +50,7 @@ Quotas gratuits partagés avec Claude : économiser (pas de boucles inutiles), n
 - Avant de commencer : lis `PROGRESS.md`, `DECISIONS.md`, `docs/RECHERCHE_STRICTE_2026-12-02.md`,
   `docs/CONCURRENTS_NICHE_AUTO.md`, `docs/VIDEOS_IA_ORGANIQUE.md` pour **ne pas refaire** ce qui est déjà fait.
 - Les tâches qui te sont confiées sont décrites dans `docs/codex/TACHES.md`.
-- **« Fais les tâches en attente »** : fais toutes les tâches marquées ⏳ dans le tableau en haut de
-  `docs/codex/TACHES.md`, dans une seule branche `codex/lot-AAAA-MM-JJ` et une seule pull request.
+- **« Fais les tâches en attente »** : fais **une seule** tâche, la ⏳ de plus haute priorité du tableau en haut de
+  `docs/codex/TACHES.md` (crédits d'utilisation limités), avec sa branche et sa pull request.
 - Chaque pull request ne doit modifier **que** `docs/codex/` et la fin de `PROGRESS.md` : Claude vérifie ce point
   avant toute fusion.

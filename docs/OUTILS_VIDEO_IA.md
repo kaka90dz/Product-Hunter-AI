@@ -56,7 +56,7 @@ la session (clé saisie par l'utilisateur dans le formulaire sécurisé, jamais 
 | Version 3.0 standard | 90 crédits ≈ **1,20 $** 🔶 | **1,26 $** (0,126 $/s) ✅ | dès **1,14 $** (0,1135 $/s) ✅ |
 | Engagement | abonnement mensuel à résilier | aucun ; « no minimums or subscriptions » ✅ | aucun ; tâches échouées non facturées ✅ |
 | Fiabilité | officiel | entreprise connue ; crédits achetés **valables 365 jours** ✅ ; échec technique non facturé ✅ | **Trustpilot 2,3/5 (17 avis)** ✅, plaintes : tâches bloquées à 99 %, crédits débités 🔶 |
-| Point d'attention | — | fichiers générés **publics par défaut** (lien) ✅ → les télécharger puis les rendre privés ; usage commercial **selon le modèle** (badge « Commercial use ») ❓ | revendeur ; autorisation de Kling ❓, droits commerciaux ❓ |
+| Point d'attention | — | fichiers générés **publics par défaut** (lien) ✅ → les télécharger puis les rendre privés ; usage commercial : badge « Commercial use » présent sur Kling Motion Control v2.6 et v3 standard ✅ (vérifié le 03/12/2026) | revendeur ; autorisation de Kling ❓, droits commerciaux ❓ |
 
 **Conclusion 🔶** : à la seconde, le prix est presque le même que l'abonnement Kling. L'intérêt, c'est de **payer
 seulement ce qu'on utilise** et de laisser **Claude produire et vérifier les variantes**. **fal.ai** est conseillé ;

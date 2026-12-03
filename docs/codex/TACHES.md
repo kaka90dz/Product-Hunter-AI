@@ -6,18 +6,19 @@
 | 01 — Recherche complémentaire | ✅ Fait | #1 fusionnée |
 | 02 — Recherche indépendante | ✅ Fait | #2 fusionnée par Claude (03/12) |
 | 03 — Produits format Wistful Paws | ✅ Fait | #3 fusionnée |
-| 04 — Sécurité Ootto + skills en français | ⏳ À faire | — |
+| 04 — Sécurité Ootto + skills en français | ⏸ En pause (priorité 4, faible) | — |
 | 05 — Sécurité collections de skills | ✅ Fait | #4 fusionnée |
-| 06 — Comptes qui vendent avec des vidéos IA | ⏳ À faire | — |
-| 07 — Conditions + mode d'emploi de l'outil vidéo IA | ⏳ À faire | — |
-| 08 — Conditions de fal.ai et kie.ai (paiement à la seconde) | ⏳ À faire | — |
+| 06 — Comptes qui vendent avec des vidéos IA | ⏳ À faire (priorité 3) | — |
+| 07 — Étiquetage IA + avis « main + objet » | ⏳ À faire (priorité 2) | — |
+| 08 — Conditions de fal.ai et kie.ai (paiement à la seconde) | ⏳ À faire (priorité 1) | — |
 
 ## Consigne « Fais les tâches en attente » (prompt universel)
 Quand l'utilisateur écrit seulement « Fais les tâches en attente » (ou mentionne `@codex` avec cette phrase) :
 1. Lis `AGENTS.md`, puis ce fichier.
-2. Fais **toutes les tâches marquées ⏳ À faire**, l'une après l'autre, chacune avec son livrable dans `docs/codex/`.
-3. **Une seule branche** `codex/lot-AAAA-MM-JJ` et **une seule pull request** pour tout le lot ; une ligne par
-   tâche à la fin de `PROGRESS.md`.
+2. Fais **une seule tâche : la tâche ⏳ de plus haute priorité** (priorité 1 d'abord), pour économiser tes crédits
+   d'utilisation (limites de 5 heures et de la semaine). Les tâches ⏸ en pause ne se font pas.
+3. Une branche `codex/<nom indiqué dans la tâche>` et une pull request ; une ligne à la fin de `PROGRESS.md`.
+   Reste bref : livrable court, pas de recherche au-delà du budget Serper de la tâche.
 4. Ne modifie pas ce tableau (c'est Claude qui le met à jour après avoir relu ton travail).
 5. Si une tâche est impossible (clé absente, site bloqué), livre ce que tu as pu faire et explique ce qui manque.
 
@@ -160,9 +161,8 @@ conseillé (Motion Control), **Beeble Creator** (SwitchX) en repli. **Ne refais 
 3. **Avis d'utilisateurs** sur Kling Motion Control quand **une main manipule un objet** : l'objet change-t-il
    d'aspect ? Reddit via `outils/reddit_arctic_shift.py`, sans relire les fils déjà lus par Claude (liste dans
    `docs/OUTILS_VIDEO_IA.md`).
-4. **Mode d'emploi pas à pas pour un débutant** (téléphone ou ordinateur) de Kling Motion Control, d'après le guide
-   officiel https://kling.ai/quickstart/motion-control-user-guide : formats acceptés, durée, réglages, ce qui
-   consomme des crédits, cas où les crédits ne sont pas remboursés.
+4. ~~Mode d'emploi de l'application Kling~~ : **supprimé le 03/12/2026** (Claude pilotera Kling par l'API de fal.ai).
+   Point 1 réduit à **Kling** seulement (Beeble n'est plus qu'un plan B).
 
 **Livrable.** `docs/codex/OUTILS_VIDEO_07.md`, une ligne dans `PROGRESS.md`, branche `codex/outils-07` (ou le lot du
 jour), pull request. Serper : 80 requêtes maximum. Ne crée aucun compte, ne génère aucune vidéo, ne paie rien.
@@ -172,8 +172,8 @@ jour), pull request. Serper : 80 requêtes maximum. Ne crée aucun compte, ne g�
 **Contexte.** L'utilisateur veut payer la vidéo IA **à la seconde** via fal.ai ou kie.ai (Kling Motion Control par
 API, piloté par Claude). Claude a comparé les **prix** dans `docs/OUTILS_VIDEO_IA.md` § 4 (à lire d'abord, ne pas le
 refaire). Ta part, en lisant les pages officielles (conditions, FAQ, pages des modèles) :
-1. **fal.ai** : la page du modèle `fal-ai/kling-video/v2.6/standard/motion-control` porte-t-elle le badge « Commercial
-   use » ? Montant minimum de recharge, remboursement, expiration des crédits (365 jours ?), ce que deviennent nos
+1. **fal.ai** : badge « Commercial use » sur les modèles Kling Motion Control v2.6 et v3 standard **déjà vérifié par
+   Claude le 03/12/2026 ✅** (ne pas refaire). Reste : montant minimum de recharge, remboursement, expiration des crédits (365 jours ?), ce que deviennent nos
    fichiers envoyés (vidéo de nos mains) : liens publics par défaut, durée de conservation, réglage pour les rendre
    privés, utilisation pour l'entraînement.
 2. **kie.ai** : société exploitante, pays, revendeur **autorisé** de Kling ou non (preuve), droits commerciaux sur les

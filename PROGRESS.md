@@ -213,3 +213,11 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   déconseillé (Trustpilot 2,3/5, tâches bloquées). Beeble API : recharge minimale 50 $ → non.
 - D10 complétée : chaque lot payant lancé par Claude = accord explicite sur le coût. Tâche 08 Codex ajoutée
   (conditions d'utilisation fal.ai / kie.ai, confidentialité des fichiers, revendeur autorisé ou non).
+
+### 03/12/2026 — Claude : Codex à court de crédits
+- L'utilisateur signale que Codex n'a plus de crédits ; aucune branche des tâches 04/06/07/08 n'a été poussée.
+- Règles OpenAI (pages d'aide, 03/12/2026) : limites sur 5 heures et sur la semaine, visibles dans Codex → Réglages →
+  Usage ; à la limite : attendre, ou payer (crédits, remise à zéro payante, formule supérieure) → **on attend**.
+- File de Codex réorganisée : **une tâche à la fois, par priorité** (08, puis 07 allégée, puis 06 ; 04 en pause).
+- Claude a vérifié lui-même le point bloquant de la tâche 08 : Kling Motion Control (v2.6 et v3 standard) porte le
+  badge « Commercial use » sur fal.ai ✅.
