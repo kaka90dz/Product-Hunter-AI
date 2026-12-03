@@ -14,6 +14,7 @@
 | 09 — Cache-espace : défauts, plaintes, airbag, compatibilité | ⏳ À faire (**priorité 1**) | — |
 | 10 — Sons libres de droits + relecture juridique des 3 scripts | ⏳ À faire (priorité 3) | — |
 | 11 — Boutique : médiateur, pages légales, DSers, prix Shopify en euros | ⏳ À faire (priorité 5) | — |
+| 12 — Boutiques mono-produit fiables : ce qui inspire confiance | ⏳ À faire (priorité 6) | — |
 
 ## Consigne « Fais les tâches en attente » (prompt universel)
 Quand l'utilisateur écrit seulement « Fais les tâches en attente » (ou mentionne `@codex` avec cette phrase) :
@@ -250,4 +251,20 @@ pages, menu : voir `docs/boutique/00_CREATION_BOUTIQUE.md`, à lire d'abord). **
 
 **Livrable.** `docs/codex/BOUTIQUE_LEGAL_11.md`, une ligne dans `PROGRESS.md`, branche `codex/boutique-11`, pull
 request. Serper : 60 requêtes maximum. Aucune donnée personnelle dans le dépôt. Ne crée aucun compte, ne paie rien.
+
+## Tâche 12 — Boutiques mono-produit fiables : ce qui inspire confiance (03/12/2026, priorité 6)
+
+**Contexte.** Claude va construire le design de la boutique Carnestly (`docs/boutique/04_SKILLS_ET_REDDIT_SITE.md`,
+à lire d'abord : skills, leçons de Reddit, 3 directions de design). **Ta part, complémentaire** : regarder de vraies
+boutiques, pas Reddit.
+1. Trouver **8 à 10 boutiques françaises (ou belges) qui vendent surtout 1 à 3 produits**, accessoires auto ou maison,
+   avec une **réputation vérifiée** (Trustpilot ou avis vérifiés en nombre, pas d'alerte « boutique suspecte »).
+2. Pour chacune, relever sur la page d'accueil et la page produit : ce qu'on voit en haut sans faire défiler, place de
+   la vidéo, preuves de confiance (délai, retours, contact, paiement), FAQ, guide de compatibilité / mesures, prix et
+   lots. Lien + date + capture décrite en mots.
+3. Conclure par une **liste de 10 éléments** à reprendre pour Carnestly, et 5 à éviter (faux prix barrés, comptes à
+   rebours, faux avis…).
+
+**Livrable.** `docs/codex/BOUTIQUES_MODELES_12.md`, une ligne dans `PROGRESS.md`, branche `codex/boutiques-12`, pull
+request. Serper : 60 requêtes maximum. Ne crée aucun compte, n'achète rien.
 

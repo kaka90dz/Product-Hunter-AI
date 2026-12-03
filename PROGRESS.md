@@ -273,3 +273,16 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 - Création d'« applis » Shopify : plus possible dans l'admin, seulement par le Dev Dashboard (shopify.dev) → voie trop
   technique, écartée.
 - Tâche 11 de Codex (priorité 5) : médiateur, pages légales, DSers, prix Shopify en euros.
+
+### 03/12/2026 — Claude : skills et leçons de Reddit pour créer le site
+- `docs/boutique/04_SKILLS_ET_REDDIT_SITE.md` : Claude peut créer le site (aperçu, produit, pages, menu, design du
+  thème, captures) avec 4 limites (accord pour l'aperçu, pas de vraies photos avant l'échantillon, actions réservées
+  à l'utilisateur, pas de publication sans accord).
+- Skills : déjà là = « editing-themes » et « admin-graphql » du connecteur Shopify ; à installer = frontend-design et
+  Design (Anthropic). Écartés : shopify-ai-toolkit (données d'usage envoyées par défaut, inutile ici), plugins
+  communautaires sans relecture de sécurité.
+- Reddit (29 fils, ~1 600 commentaires) : marque et `DESIGN.md` d'abord, thème gratuit personnalisé, jamais publier
+  sans validation, défauts des sites IA (texte trop petit, fenêtres impossibles à fermer), vitesse (note mobile
+  médiane 48/100 sur 269 boutiques), échantillon avant de vendre, boutique trop vide = méfiance.
+- 3 directions de design proposées : « Le trou noir », « Signalisation », « Intérieur premium ».
+- Tâche 12 de Codex (priorité 6) : boutiques mono-produit fiables, ce qui inspire confiance.
