@@ -1,5 +1,25 @@
 # Tâches pour Codex
 
+## État des tâches (tenu à jour par Claude)
+| Tâche | Statut | Pull request |
+|---|---|---|
+| 01 — Recherche complémentaire | ✅ Fait | #1 fusionnée |
+| 02 — Recherche indépendante | ✅ Fait | #2 (à fusionner) |
+| 03 — Produits format Wistful Paws | ✅ Fait | #3 fusionnée |
+| 04 — Sécurité Ootto + skills en français | ⏳ À faire | — |
+| 05 — Sécurité collections de skills | ✅ Fait | #4 fusionnée |
+| 06 — Comptes qui vendent avec des vidéos IA | ⏳ À faire | — |
+| 07 — Outil IA « même geste, autre décor » | ⏳ À faire | — |
+
+## Consigne « Fais les tâches en attente » (prompt universel)
+Quand l'utilisateur écrit seulement « Fais les tâches en attente » (ou mentionne `@codex` avec cette phrase) :
+1. Lis `AGENTS.md`, puis ce fichier.
+2. Fais **toutes les tâches marquées ⏳ À faire**, l'une après l'autre, chacune avec son livrable dans `docs/codex/`.
+3. **Une seule branche** `codex/lot-AAAA-MM-JJ` et **une seule pull request** pour tout le lot ; une ligne par
+   tâche à la fin de `PROGRESS.md`.
+4. Ne modifie pas ce tableau (c'est Claude qui le met à jour après avoir relu ton travail).
+5. Si une tâche est impossible (clé absente, site bloqué), livre ce que tu as pu faire et explique ce qui manque.
+
 ## Tâche 01 — Recherche produit complémentaire (sources que Claude n'utilise pas) — 02/12/2026
 
 **Contexte.** Claude analyse la bibliothèque publicitaire Meta (plus de 50 000 pubs françaises), la réputation des

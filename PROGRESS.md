@@ -173,3 +173,15 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 ### 2026-12-03 — Codex : sécurité des skills 05
 
 - [Audit statique des trois collections](docs/codex/SECURITE_SKILLS_05.md), versions figées et sources : verdicts « sûr avec réserves » pour une sélection textuelle adaptée, installation globale déconseillée ; risques de publication, clés, API payantes, relance sur 429 et repli après blocage documentés. Aucun script tiers exécuté ni skill installé ; sélection utile pour les brouillons organiques et la fiche produit.
+
+### 03/12/2026 — Claude : lancer Codex plus simplement
+- Question de l'utilisateur : « Comment faire pour que Codex commence tout seul les tâches et fusionne tout seul ».
+- Ajouté en haut de `docs/codex/TACHES.md` un **tableau d'état** (⏳ À faire / ✅ Fait) et une consigne
+  universelle : l'utilisateur colle toujours la même phrase « Fais les tâches en attente » ; Codex fait toutes les
+  tâches ⏳ dans une seule branche `codex/lot-AAAA-MM-JJ` + une pull request. Rappel dans `AGENTS.md`.
+- Démarrage 100 % automatique : `@codex` dans une issue GitHub existe mais des échecs sont signalés depuis le
+  31/08/2026 (openai/codex #42098) ; GitHub Actions `openai/codex-action` exige une clé API OpenAI payante → refusé
+  (règle 0 €). Essai de création d'une issue de test bloqué par le système d'autorisations : à faire par
+  l'utilisateur ou sur son accord explicite.
+- Fusion : proposée par Claude (après vérification que la PR ne touche que `docs/codex/` + `PROGRESS.md`), en
+  attente de l'accord explicite de l'utilisateur. PR #2 (`codex/recherche-02`) toujours ouverte.
