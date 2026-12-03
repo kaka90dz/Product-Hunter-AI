@@ -164,3 +164,7 @@ qui se déplie (Papercrush 14,90 €, 4,8/5 sur 1 697 avis) et portefeuille « m
 Contre-vérification Claude : AliExpress = cartes pop-up roses 2,08–3,49 € (mécanisme proche) ; portefeuille à élastiques
 exact non trouvé ; pubs Meta FR actives : aucune pour ces produits (« bouquet pop-up », « portefeuille magique »).
 → Aucune piste ne dépasse les finalistes (chiffon vitres, cache-espace). PR n° 2 (Codex 02) toujours ouverte.
+
+### 2026-12-03 — Codex : sécurité des skills 05
+
+- [Audit statique des trois collections](docs/codex/SECURITE_SKILLS_05.md), versions figées et sources : verdicts « sûr avec réserves » pour une sélection textuelle adaptée, installation globale déconseillée ; risques de publication, clés, API payantes, relance sur 429 et repli après blocage documentés. Aucun script tiers exécuté ni skill installé ; sélection utile pour les brouillons organiques et la fiche produit.
