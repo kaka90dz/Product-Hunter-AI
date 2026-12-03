@@ -263,6 +263,42 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   sécurisé) et l'accord de l'utilisateur.
 - Tâche 10 de Codex (priorité 3) : sons libres de droits + relecture juridique des scripts. Tâche 07 → priorité 4.
 
+### 03/12/2026 — Claude : création de la boutique Carnestly (préparation)
+- Demande : « créer déjà le site ». Plan dans `docs/boutique/00_CREATION_BOUTIQUE.md`.
+- Voie conseillée : **aperçu de boutique** créé par l'outil Shopify (sans compte, rattaché à aucun compte, donc pas à
+  la boutique de l'autre personne), enregistré ensuite par l'utilisateur sur **son** compte. **Bloqué** par le contrôle
+  de sécurité automatique de la session → accord explicite de l'utilisateur demandé.
+- Shopify (shopify.com/fr/tarifs, 03/12/2026, prix vus en dollars) : 3 jours gratuits sans carte, puis 1 $/mois
+  pendant 3 mois, puis Basic 29 $/mois (paiement annuel). Conseil : n'enregistrer / payer qu'au moment de vendre.
+- Création d'« applis » Shopify : plus possible dans l'admin, seulement par le Dev Dashboard (shopify.dev) → voie trop
+  technique, écartée.
+- Tâche 11 de Codex (priorité 5) : médiateur, pages légales, DSers, prix Shopify en euros.
+
+### 03/12/2026 — Claude : skills et leçons de Reddit pour créer le site
+- `docs/boutique/04_SKILLS_ET_REDDIT_SITE.md` : Claude peut créer le site (aperçu, produit, pages, menu, design du
+  thème, captures) avec 4 limites (accord pour l'aperçu, pas de vraies photos avant l'échantillon, actions réservées
+  à l'utilisateur, pas de publication sans accord).
+- Skills : déjà là = « editing-themes » et « admin-graphql » du connecteur Shopify ; à installer = frontend-design et
+  Design (Anthropic). Écartés : shopify-ai-toolkit (données d'usage envoyées par défaut, inutile ici), plugins
+  communautaires sans relecture de sécurité.
+- Reddit (29 fils, ~1 600 commentaires) : marque et `DESIGN.md` d'abord, thème gratuit personnalisé, jamais publier
+  sans validation, défauts des sites IA (texte trop petit, fenêtres impossibles à fermer), vitesse (note mobile
+  médiane 48/100 sur 269 boutiques), échantillon avant de vendre, boutique trop vide = méfiance.
+- 3 directions de design proposées : « Le trou noir », « Signalisation », « Intérieur premium ».
+- Tâche 12 de Codex (priorité 6) : boutiques mono-produit fiables, ce qui inspire confiance.
+
+## 03/12/2026 — Analyse de 16 boutiques qui marchent (`docs/boutique/05_ANALYSE_BOUTIQUES.md`)
+- Choix par les preuves : publicités Meta actives depuis 3 à 18 mois + note Trustpilot ≥ 4/5 avec beaucoup d'avis ;
+  6 boutiques écartées (avis d'arnaque ou note faible).
+- 13 pages produit visitées par un robot sur téléphone (texte complet, captures regardées) ; aucun blocage.
+- À reprendre : accueil = page produit, titre « problème → solution » (confirme la direction « Le trou noir »),
+  choix de lots (13/13), guide de compatibilité, « comment ça marche » en 3 gestes avec vraie vidéo, FAQ des peurs,
+  pictogrammes vrais, identité et pages légales visibles ; un thème gratuit suffit (Popbrush sur Dawn).
+- À éviter (avec les articles de loi vérifiés) : faux prix barrés (L112-1-1), comptes à rebours et fausse rareté
+  (L121-4, 7°), chiffres invérifiables, cadeaux à valeur gonflée, faux média, fenêtres qui couvrent la page.
+- Proposition : 2 lots (2 voitures) à 39,90 €, reste estimé ≈ 22 € par commande 🔶 ; point faible = délai AliExpress.
+- Tâche 12 de Codex recentrée (complémentaire) : avis négatifs + pages de règles de ces boutiques.
+
 ### 2026-12-03 — Codex : sécurité Ootto 04
 
 - [Audit statique Ootto](docs/codex/SECURITE_OOTTO.md) et quatre adaptations françaises avec licence ; aucun script tiers exécuté ni skill installé. Travail commencé avant la mise en pause, conservé pour revue ; avis de Claude déjà connu, indépendance à l’aveugle impossible.
