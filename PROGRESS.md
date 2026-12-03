@@ -170,3 +170,6 @@ Son identique à l'octet près, gestes identiques à la même seconde, chats/dé
 par IA (le masque change d'aspect en cours de vidéo). Structure : mème dès 0 s → geste 0,5–4,5 s → caméra qui tourne
 5–6,5 s → chute tenue 7–10 s → boucle. Adaptations proposées pour le cache-espace et le chiffon vitres.
 Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor » sans changer le produit.
+### 2026-12-03 — Codex : sécurité des skills 05
+
+- [Audit statique des trois collections](docs/codex/SECURITE_SKILLS_05.md), versions figées et sources : verdicts « sûr avec réserves » pour une sélection textuelle adaptée, installation globale déconseillée ; risques de publication, clés, API payantes, relance sur 429 et repli après blocage documentés. Aucun script tiers exécuté ni skill installé ; sélection utile pour les brouillons organiques et la fiche produit.
