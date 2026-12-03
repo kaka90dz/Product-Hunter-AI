@@ -262,3 +262,14 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 - Lot 1 de test chiffré à **3,39 $ maximum** : à lancer seulement après le compte fal.ai, la clé (formulaire
   sécurisé) et l'accord de l'utilisateur.
 - Tâche 10 de Codex (priorité 3) : sons libres de droits + relecture juridique des scripts. Tâche 07 → priorité 4.
+
+### 03/12/2026 — Claude : création de la boutique Carnestly (préparation)
+- Demande : « créer déjà le site ». Plan dans `docs/boutique/00_CREATION_BOUTIQUE.md`.
+- Voie conseillée : **aperçu de boutique** créé par l'outil Shopify (sans compte, rattaché à aucun compte, donc pas à
+  la boutique de l'autre personne), enregistré ensuite par l'utilisateur sur **son** compte. **Bloqué** par le contrôle
+  de sécurité automatique de la session → accord explicite de l'utilisateur demandé.
+- Shopify (shopify.com/fr/tarifs, 03/12/2026, prix vus en dollars) : 3 jours gratuits sans carte, puis 1 $/mois
+  pendant 3 mois, puis Basic 29 $/mois (paiement annuel). Conseil : n'enregistrer / payer qu'au moment de vendre.
+- Création d'« applis » Shopify : plus possible dans l'admin, seulement par le Dev Dashboard (shopify.dev) → voie trop
+  technique, écartée.
+- Tâche 11 de Codex (priorité 5) : médiateur, pages légales, DSers, prix Shopify en euros.

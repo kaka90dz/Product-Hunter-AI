@@ -13,6 +13,7 @@
 | 08 — Conditions de fal.ai et kie.ai (paiement à la seconde) | ⏳ À faire (priorité 2) | — |
 | 09 — Cache-espace : défauts, plaintes, airbag, compatibilité | ⏳ À faire (**priorité 1**) | — |
 | 10 — Sons libres de droits + relecture juridique des 3 scripts | ⏳ À faire (priorité 3) | — |
+| 11 — Boutique : médiateur, pages légales, DSers, prix Shopify en euros | ⏳ À faire (priorité 5) | — |
 
 ## Consigne « Fais les tâches en attente » (prompt universel)
 Quand l'utilisateur écrit seulement « Fais les tâches en attente » (ou mentionne `@codex` avec cette phrase) :
@@ -230,4 +231,23 @@ la génération des images (fal.ai). **Ta part** (ne réécris pas les scripts) 
 
 **Livrable.** `docs/codex/SONS_ET_RELECTURE_10.md`, une ligne dans `PROGRESS.md`, branche `codex/scripts-10`, pull
 request. Serper : 60 requêtes maximum. Ne crée aucun compte, ne télécharge aucun son, ne publie rien.
+
+## Tâche 11 — Boutique : médiateur, pages légales, DSers, prix Shopify en euros (03/12/2026, priorité 5)
+
+**Contexte.** L'utilisateur veut créer la boutique Carnestly dès maintenant. Claude construit la boutique (produit,
+pages, menu : voir `docs/boutique/00_CREATION_BOUTIQUE.md`, à lire d'abord). **Ta part** : ce qu'il faut pour
+**ouvrir légalement** la boutique, sans rien acheter ni créer de compte.
+1. **Médiateur de la consommation** (obligatoire pour vendre en ligne en France) : liste officielle des médiateurs
+   agréés (CECMC / economie.gouv.fr), 3 à 5 médiateurs adaptés à une micro-entreprise de vente en ligne, **prix
+   d'adhésion** relevé sur leur site (lien + date), démarches.
+2. **Relecture de `docs/boutique/03_PAGES_LEGALES.md`** avec les sources officielles (economie.gouv.fr, DGCCRF,
+   Légifrance) : ce qui manque ou est faux, avec la règle et la correction ; texte officiel de l'encadré « garantie
+   légale de conformité » (décret n° 2022-946) avec son lien.
+3. **DSers** : version gratuite (limites, nombre de produits / commandes), conditions, avis de fiabilité.
+4. **Prix Shopify en euros pour la France** (forfait Basic au mois et à l'année, frais de carte), page officielle
+   en français. Claude n'a vu que les prix en dollars (3 jours gratuits, puis 1 $/mois pendant 3 mois, Basic 29 $/mois
+   en paiement annuel, le 03/12/2026).
+
+**Livrable.** `docs/codex/BOUTIQUE_LEGAL_11.md`, une ligne dans `PROGRESS.md`, branche `codex/boutique-11`, pull
+request. Serper : 60 requêtes maximum. Aucune donnée personnelle dans le dépôt. Ne crée aucun compte, ne paie rien.
 
