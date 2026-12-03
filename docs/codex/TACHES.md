@@ -14,7 +14,7 @@
 | 09 — Cache-espace : défauts, plaintes, airbag, compatibilité | ⏳ À faire (**priorité 1**) | — |
 | 10 — Sons libres de droits + relecture juridique des 3 scripts | ⏳ À faire (priorité 3) | — |
 | 11 — Boutique : médiateur, pages légales, DSers, prix Shopify en euros | ⏳ À faire (priorité 5) | — |
-| 12 — Boutiques mono-produit fiables : ce qui inspire confiance | ⏳ À faire (priorité 6) | — |
+| 12 — Boutiques modèles : avis négatifs + pages de règles | ⏳ À faire (priorité 6) | — |
 
 ## Consigne « Fais les tâches en attente » (prompt universel)
 Quand l'utilisateur écrit seulement « Fais les tâches en attente » (ou mentionne `@codex` avec cette phrase) :
@@ -252,19 +252,22 @@ pages, menu : voir `docs/boutique/00_CREATION_BOUTIQUE.md`, à lire d'abord). **
 **Livrable.** `docs/codex/BOUTIQUE_LEGAL_11.md`, une ligne dans `PROGRESS.md`, branche `codex/boutique-11`, pull
 request. Serper : 60 requêtes maximum. Aucune donnée personnelle dans le dépôt. Ne crée aucun compte, ne paie rien.
 
-## Tâche 12 — Boutiques mono-produit fiables : ce qui inspire confiance (03/12/2026, priorité 6)
+## Tâche 12 — Boutiques modèles : avis négatifs et pages de règles (mise à jour 03/12/2026, priorité 6)
 
-**Contexte.** Claude va construire le design de la boutique Carnestly (`docs/boutique/04_SKILLS_ET_REDDIT_SITE.md`,
-à lire d'abord : skills, leçons de Reddit, 3 directions de design). **Ta part, complémentaire** : regarder de vraies
-boutiques, pas Reddit.
-1. Trouver **8 à 10 boutiques françaises (ou belges) qui vendent surtout 1 à 3 produits**, accessoires auto ou maison,
-   avec une **réputation vérifiée** (Trustpilot ou avis vérifiés en nombre, pas d'alerte « boutique suspecte »).
-2. Pour chacune, relever sur la page d'accueil et la page produit : ce qu'on voit en haut sans faire défiler, place de
-   la vidéo, preuves de confiance (délai, retours, contact, paiement), FAQ, guide de compatibilité / mesures, prix et
-   lots. Lien + date + capture décrite en mots.
-3. Conclure par une **liste de 10 éléments** à reprendre pour Carnestly, et 5 à éviter (faux prix barrés, comptes à
-   rebours, faux avis…).
+**Changement du 03/12/2026.** Claude analyse lui-même les **pages d'accueil et pages produit** de 17 boutiques qui
+marchent (`docs/boutique/05_ANALYSE_BOUTIQUES.md`, à lire d'abord ; ne refais pas ce travail). **Ta part,
+complémentaire** : ce que Claude ne regarde pas.
+1. **Avis négatifs** : pour 8 de ces boutiques (choisis celles notées 4/5 ou plus avec le plus d'avis : popbrush.fr,
+   lumic.fr, miroclean.co, mychillow.fr, bellutia.com, opsclean.com, unikjournal.com, maisoncorval.com), lis les avis
+   **1 et 2 étoiles** récents sur Trustpilot (page publique, sans compte). Classe les plaintes : délai de livraison,
+   produit différent des photos, qualité, service client, remboursement, prix barré / promo trompeuse, autre. Donne
+   le nombre d'avis lus et 2 citations courtes par boutique, avec la date.
+2. **Pages de règles** de ces mêmes boutiques : livraison (délai annoncé, pays d'expédition s'il est dit), retours
+   (jours, qui paie le retour), mentions légales (société, pays), médiateur de la consommation cité ou non, contact
+   (e-mail, téléphone, adresse). Lien + date.
+3. Conclure : **5 promesses que Carnestly peut tenir** (avec notre délai AliExpress réel ❓) et **5 erreurs** qui font
+   les mauvais avis.
 
-**Livrable.** `docs/codex/BOUTIQUES_MODELES_12.md`, une ligne dans `PROGRESS.md`, branche `codex/boutiques-12`, pull
-request. Serper : 60 requêtes maximum. Ne crée aucun compte, n'achète rien.
-
+**Livrable.** `docs/codex/BOUTIQUES_AVIS_12.md`, une ligne dans `PROGRESS.md`, branche `codex/boutiques-12`, pull
+request. Serper : 40 requêtes maximum. Ne crée aucun compte, n'achète rien, ne laisse aucun avis. Si une page renvoie
+403/429 ou une vérification anti-robot : note-le et passe à la suivante.

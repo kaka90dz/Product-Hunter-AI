@@ -286,3 +286,15 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   médiane 48/100 sur 269 boutiques), échantillon avant de vendre, boutique trop vide = méfiance.
 - 3 directions de design proposées : « Le trou noir », « Signalisation », « Intérieur premium ».
 - Tâche 12 de Codex (priorité 6) : boutiques mono-produit fiables, ce qui inspire confiance.
+
+## 03/12/2026 — Analyse de 16 boutiques qui marchent (`docs/boutique/05_ANALYSE_BOUTIQUES.md`)
+- Choix par les preuves : publicités Meta actives depuis 3 à 18 mois + note Trustpilot ≥ 4/5 avec beaucoup d'avis ;
+  6 boutiques écartées (avis d'arnaque ou note faible).
+- 13 pages produit visitées par un robot sur téléphone (texte complet, captures regardées) ; aucun blocage.
+- À reprendre : accueil = page produit, titre « problème → solution » (confirme la direction « Le trou noir »),
+  choix de lots (13/13), guide de compatibilité, « comment ça marche » en 3 gestes avec vraie vidéo, FAQ des peurs,
+  pictogrammes vrais, identité et pages légales visibles ; un thème gratuit suffit (Popbrush sur Dawn).
+- À éviter (avec les articles de loi vérifiés) : faux prix barrés (L112-1-1), comptes à rebours et fausse rareté
+  (L121-4, 7°), chiffres invérifiables, cadeaux à valeur gonflée, faux média, fenêtres qui couvrent la page.
+- Proposition : 2 lots (2 voitures) à 39,90 €, reste estimé ≈ 22 € par commande 🔶 ; point faible = délai AliExpress.
+- Tâche 12 de Codex recentrée (complémentaire) : avis négatifs + pages de règles de ces boutiques.
