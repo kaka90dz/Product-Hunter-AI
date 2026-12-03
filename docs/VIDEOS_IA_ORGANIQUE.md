@@ -27,6 +27,9 @@ pages officielles (TikTok, Meta, Commission européenne, Légifrance) et la sect
   qualité peut coûter jusqu'à 100 crédits (≈ 1 vidéo tous les 2 jours) ; mode « Lite » moins cher.
 - **Kling** : **66 crédits par jour** selon plusieurs utilisateurs (≈ 5–6 clips standard), certains disent que c'est
   devenu mensuel ; génération d'images gratuite.
+  ⚠️ **Correction du 03/12/2026** : la formule gratuite de Kling interdit l'usage commercial (« generated content is
+  not for commercial use », kling.ai) → inutilisable pour la boutique. Outils payants comparés dans
+  `docs/OUTILS_VIDEO_IA.md`.
 - **CapCut** (montage, sous-titres automatiques), **Remotion + Claude Code** (animations, déjà dans le projet).
 - Voix off : à choisir (attention aux voix clonées d'une vraie personne : interdit sans accord).
 

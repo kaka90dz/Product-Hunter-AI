@@ -49,6 +49,12 @@ impossible depuis le serveur (Cloudflare 403). Vérifiée par l'utilisateur : ma
 gardé en connaissance de cause (01/12/2026). Toujours écrire « Carnestly » en entier, jamais « Carnest ». Premier produit : cache-espace siège, lot de 2,
 24,90 € conseillé. Exécution : AliExpress + DSers ; agent privé au-delà de ~10 commandes/jour.
 
+**D10 — Outil vidéo IA payant accepté (03/12/2026).** Demande de l'utilisateur : « Pour l'outil d'IA je peux utiliser
+un modèle payant ». Exception à la règle 0 €/mois, **limitée à l'outil vidéo IA**. Conditions : Claude ne souscrit
+rien lui-même ; abonnement **mensuel** résiliable (jamais annuel) ; souscrire seulement une fois l'échantillon reçu et
+la vidéo modèle filmée. Choix conseillé : Kling Standard (6,99 $ le 1er mois puis 8,80 $/mois), repli Beeble Creator
+(19 $/mois) si le produit se déforme. Détail : `docs/OUTILS_VIDEO_IA.md`.
+
 ## Limitations connues
 - Extraction par règles : du bruit possible (ex. « hunger games » vient des tendances) ; seuil de 2 créateurs.
 - Un même produit dans deux langues = deux fiches tant qu'il n'est pas fusionné.

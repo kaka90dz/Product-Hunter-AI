@@ -9,7 +9,7 @@
 | 04 — Sécurité Ootto + skills en français | ⏳ À faire | — |
 | 05 — Sécurité collections de skills | ✅ Fait | #4 fusionnée |
 | 06 — Comptes qui vendent avec des vidéos IA | ⏳ À faire | — |
-| 07 — Outil IA « même geste, autre décor » | ⏳ À faire | — |
+| 07 — Conditions + mode d'emploi de l'outil vidéo IA | ⏳ À faire | — |
 
 ## Consigne « Fais les tâches en attente » (prompt universel)
 Quand l'utilisateur écrit seulement « Fais les tâches en attente » (ou mentionne `@codex` avec cette phrase) :
@@ -143,20 +143,25 @@ modèles pour choisir le bon format et le bon produit.
 **Livrable.** `docs/codex/COMPTES_IA_06.md`, une ligne dans `PROGRESS.md`, branche `codex/comptes-06`, pull request.
 Serper : 150 requêtes maximum.
 
-## Tâche 07 — Quel outil IA fait « même geste, autre décor » sans changer le produit ? (03/12/2026)
+## Tâche 07 — Conditions d'utilisation et mode d'emploi de l'outil vidéo IA (mise à jour 03/12/2026)
 
-**Contexte.** Claude a analysé 2 Reels de Wistful Paws image par image (`docs/ANALYSE_REELS_WISTFUL_PAWS.md`) : même
-son, mêmes gestes à la même seconde, chat et décor différents → une vidéo modèle déclinée par un outil IA
-« vidéo vers vidéo » / « référence de mouvement ». Nous voulons faire pareil **avec notre vrai produit filmé par
-l'utilisateur**, en changeant seulement le décor et l'ambiance, **sans que le produit change d'aspect**.
+**Contexte.** L'utilisateur accepte maintenant un **outil vidéo IA payant** (décision D10 dans `DECISIONS.md`). Claude
+a déjà comparé les prix et les fonctions dans `docs/OUTILS_VIDEO_IA.md` (à lire d'abord) : **Kling Standard**
+conseillé (Motion Control), **Beeble Creator** (SwitchX) en repli. **Ne refais pas ce comparatif.** Ta part :
 
-**Ce que tu dois faire.**
-1. Lister les outils capables de « garder le mouvement d'une vidéo réelle et changer le décor » (ex. Kling, Runway,
-   Google Flow/Veo, Seedance, Pika, Luma, Higgsfield…) : nom exact de la fonction, **offre gratuite réelle** (crédits,
-   durée, filigrane, droits commerciaux), qualité de fidélité du produit et des mains, durée max, sources datées.
-2. Avis d'utilisateurs (Reddit via `outils/reddit_arctic_shift.py` si accessible, sinon extraits Serper).
-3. Règles : étiquetage IA (Meta, TikTok, AI Act art. 50), droits commerciaux des vidéos générées en offre gratuite.
-4. Recommander **1 outil gratuit** + une méthode pas à pas pour un débutant sur téléphone/ordinateur.
+1. **Conditions d'utilisation** de Kling (kling.ai) et de Beeble (beeble.ai) : à qui appartiennent les vidéos,
+   usage commercial selon la formule, utilisation de nos vidéos pour entraîner leurs modèles, pays de stockage des
+   données, renouvellement automatique, résiliation, remboursement, expiration des crédits. Citer l'article, le lien
+   et la date de lecture.
+2. **Étiquetage IA** : ces outils ajoutent-ils un filigrane visible ou invisible, ou des métadonnées C2PA (qui
+   déclenchent l'étiquette « Infos IA » d'Instagram / TikTok) ? Ce que nous devons écrire nous-mêmes selon Meta,
+   TikTok, l'AI Act (article 50) et la loi influence du 09/06/2023 (« Images virtuelles »).
+3. **Avis d'utilisateurs** sur Kling Motion Control quand **une main manipule un objet** : l'objet change-t-il
+   d'aspect ? Reddit via `outils/reddit_arctic_shift.py`, sans relire les fils déjà lus par Claude (liste dans
+   `docs/OUTILS_VIDEO_IA.md`).
+4. **Mode d'emploi pas à pas pour un débutant** (téléphone ou ordinateur) de Kling Motion Control, d'après le guide
+   officiel https://kling.ai/quickstart/motion-control-user-guide : formats acceptés, durée, réglages, ce qui
+   consomme des crédits, cas où les crédits ne sont pas remboursés.
 
-**Livrable.** `docs/codex/OUTILS_VIDEO_07.md`, une ligne dans `PROGRESS.md`, branche `codex/outils-07`, pull request.
-Serper : 100 requêtes maximum. Ne crée aucun compte et ne génère aucune vidéo.
+**Livrable.** `docs/codex/OUTILS_VIDEO_07.md`, une ligne dans `PROGRESS.md`, branche `codex/outils-07` (ou le lot du
+jour), pull request. Serper : 80 requêtes maximum. Ne crée aucun compte, ne génère aucune vidéo, ne paie rien.

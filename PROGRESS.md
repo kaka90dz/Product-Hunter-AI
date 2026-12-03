@@ -185,3 +185,13 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   l'utilisateur ou sur son accord explicite.
 - Fusion : proposée par Claude (après vérification que la PR ne touche que `docs/codex/` + `PROGRESS.md`), en
   attente de l'accord explicite de l'utilisateur. PR #2 (`codex/recherche-02`) toujours ouverte.
+
+### 03/12/2026 — Claude : outil vidéo IA payant
+- L'utilisateur accepte un outil vidéo IA payant (D10). Comparatif dans `docs/OUTILS_VIDEO_IA.md` (prix officiels
+  lus le 03/12/2026, 24 recherches Serper, 12 fils Reddit lus en entier).
+- Conseil : ne rien payer avant l'échantillon ; puis **Kling Standard** (6,99 $ le 1er mois, puis 8,80 $/mois,
+  Motion Control = technique de Wistful Paws) ; repli **Beeble Creator** (19 $/mois, SwitchX garde la vraie vidéo).
+  Runway (Aleph) et Luma : trop chers par vidéo.
+- Correction : la formule gratuite de Kling interdit l'usage commercial → `docs/VIDEOS_IA_ORGANIQUE.md` corrigé.
+- Tâche 07 de Codex réécrite pour être complémentaire : conditions d'utilisation, étiquetage IA, avis « main + objet »,
+  mode d'emploi pas à pas.
