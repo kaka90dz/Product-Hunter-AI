@@ -250,3 +250,15 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   avec l'échantillon (pose + preuve), le reste en IA.
 - Refusé : témoignages IA, effacement de l'étiquette IA, copie de vidéos virales, plateformes « sans censure ».
 - Tâche 07 de Codex : ajout de la position officielle de Meta / TikTok sur la portée des contenus étiquetés IA.
+
+### 03/12/2026 — Claude : 3 scripts vidéo du cache-espace + test fal.ai préparé
+- `docs/SCRIPTS_VIDEOS_CACHE_ESPACE.md` : série Pluxy sans voix (texte + bruitages), conducteur vu seulement par les
+  mains (pull bordeaux), aucun logo, mention « Images virtuelles · générées par IA ».
+  1. « Le problème… » : le même plan répété (téléphone, clés, frite, ticket qui tombent dans le trou) → humour ;
+  2. « Le concept… » : surtout de vrais plans (attend l'échantillon : la preuve n'est jamais IA) ;
+  3. « Le risque… » : image figée avant que la main n'atteigne le trou, sans accident ni promesse de sécurité.
+- Prix fal.ai lus le 03/12/2026 ✅ : Kling 2.6 Pro image → vidéo 0,07 $/s ; Kling 3.0 Standard 0,084 $/s affiché
+  (0,14 $ dans le champ de facturation → compté 0,14 $) ; nano-banana/edit 0,0398 $ l'image ; badges « Commercial use ».
+- Lot 1 de test chiffré à **3,39 $ maximum** : à lancer seulement après le compte fal.ai, la clé (formulaire
+  sécurisé) et l'accord de l'utilisateur.
+- Tâche 10 de Codex (priorité 3) : sons libres de droits + relecture juridique des scripts. Tâche 07 → priorité 4.

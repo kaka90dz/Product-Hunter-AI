@@ -9,9 +9,10 @@
 | 04 — Sécurité Ootto + skills en français | ⏸ En pause (priorité 4, faible) | — |
 | 05 — Sécurité collections de skills | ✅ Fait | #4 fusionnée |
 | 06 — Produits vendus avec des vidéos 100 % IA (comptes) | ⏸ En pause (produit choisi le 03/12) | — |
-| 07 — Étiquetage IA + avis « main + objet » | ⏳ À faire (priorité 3) | — |
+| 07 — Étiquetage IA + avis « main + objet » | ⏳ À faire (priorité 4) | — |
 | 08 — Conditions de fal.ai et kie.ai (paiement à la seconde) | ⏳ À faire (priorité 2) | — |
 | 09 — Cache-espace : défauts, plaintes, airbag, compatibilité | ⏳ À faire (**priorité 1**) | — |
+| 10 — Sons libres de droits + relecture juridique des 3 scripts | ⏳ À faire (priorité 3) | — |
 
 ## Consigne « Fais les tâches en attente » (prompt universel)
 Quand l'utilisateur écrit seulement « Fais les tâches en attente » (ou mentionne `@codex` avec cette phrase) :
@@ -212,3 +213,21 @@ qui déçoit les acheteurs et ce qui peut être dangereux, **avant** d'écrire l
 
 **Livrable.** `docs/codex/CACHE_ESPACE_09.md`, une ligne dans `PROGRESS.md`, branche `codex/cache-espace-09`, pull
 request. Serper : 80 requêtes maximum. Ne commande rien, ne publie rien.
+
+## Tâche 10 — Sons libres de droits + relecture juridique des 3 scripts (03/12/2026, priorité 3)
+
+**Contexte.** Claude a écrit les 3 premiers scripts vidéo du cache-espace (`docs/SCRIPTS_VIDEOS_CACHE_ESPACE.md`, à
+lire d'abord) : sans voix, avec bruitages + musique, mention « Images virtuelles · générées par IA ». Claude prépare
+la génération des images (fal.ai). **Ta part** (ne réécris pas les scripts) :
+1. **Sons** : où trouver **musique et bruitages utilisables gratuitement pour une boutique** (compte professionnel)
+   dans des Reels Instagram et des TikTok : bibliothèque de sons de Meta, bibliothèque commerciale de TikTok, sons
+   de CapCut, autres banques gratuites. Pour chacune : licence (usage commercial oui/non, attribution), lien, date.
+   Dire ce qui est **interdit** à un compte professionnel (musiques populaires).
+2. **Relecture juridique des 3 scripts** (droit français, 2026) : publicité automobile et sécurité routière
+   (recommandation de l'ARPP sur l'automobile : peut-on montrer une main qui quitte le volant, même comme exemple à
+   ne pas suivre ?), allégations de sécurité, mentions IA (loi influence art. 5, AI Act art. 50), prix affiché.
+   Pour chaque problème : la règle (texte + lien + date) et **la correction proposée** pour le plan concerné.
+
+**Livrable.** `docs/codex/SONS_ET_RELECTURE_10.md`, une ligne dans `PROGRESS.md`, branche `codex/scripts-10`, pull
+request. Serper : 60 requêtes maximum. Ne crée aucun compte, ne télécharge aucun son, ne publie rien.
+
