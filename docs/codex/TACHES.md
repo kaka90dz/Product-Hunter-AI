@@ -8,9 +8,9 @@
 | 03 — Produits format Wistful Paws | ✅ Fait | #3 fusionnée |
 | 04 — Sécurité Ootto + skills en français | ⏸ En pause (priorité 4, faible) | — |
 | 05 — Sécurité collections de skills | ✅ Fait | #4 fusionnée |
-| 06 — Comptes qui vendent avec des vidéos IA | ⏳ À faire (priorité 3) | — |
-| 07 — Étiquetage IA + avis « main + objet » | ⏳ À faire (priorité 2) | — |
-| 08 — Conditions de fal.ai et kie.ai (paiement à la seconde) | ⏳ À faire (priorité 1) | — |
+| 06 — Produits vendus avec des vidéos 100 % IA (comptes) | ⏳ À faire (**priorité 1**) | — |
+| 07 — Étiquetage IA + avis « main + objet » | ⏳ À faire (priorité 3) | — |
+| 08 — Conditions de fal.ai et kie.ai (paiement à la seconde) | ⏳ À faire (priorité 2) | — |
 
 ## Consigne « Fais les tâches en attente » (prompt universel)
 Quand l'utilisateur écrit seulement « Fais les tâches en attente » (ou mentionne `@codex` avec cette phrase) :
@@ -144,6 +144,13 @@ modèles pour choisir le bon format et le bon produit.
 
 **Livrable.** `docs/codex/COMPTES_IA_06.md`, une ligne dans `PROGRESS.md`, branche `codex/comptes-06`, pull request.
 Serper : 150 requêtes maximum.
+
+**Mise à jour du 03/12/2026 (priorité 1).** L'utilisateur veut d'abord **le produit**, vendable avec des vidéos
+**100 % IA**. Lis `docs/RECHERCHE_100IA_2026-12-03.md` (règles + produits déjà écartés : déguisements pour chat,
+peignoir chien, siège auto chien ; sac de couchage chat non validé). La catégorie **animaux est rouverte** (D12).
+Pour chaque produit trouvé chez ces comptes, ajoute : prix chez Zooplus / Maxi Zoo / Decathlon / Action / Gifi,
+coût AliExpress si visible, et le calcul « reste par vente » d'`AGENTS.md`. Termine par **3 produits maximum** qui
+passent tous les critères (ou « aucun », si c'est le cas).
 
 ## Tâche 07 — Conditions d'utilisation et mode d'emploi de l'outil vidéo IA (mise à jour 03/12/2026)
 

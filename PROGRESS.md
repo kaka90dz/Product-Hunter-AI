@@ -221,3 +221,13 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 - File de Codex réorganisée : **une tâche à la fois, par priorité** (08, puis 07 allégée, puis 06 ; 04 en pause).
 - Claude a vérifié lui-même le point bloquant de la tâche 08 : Kling Motion Control (v2.6 et v3 standard) porte le
   badge « Commercial use » sur fal.ai ✅.
+
+### 03/12/2026 — Claude : produit vendable en vidéos 100 % IA
+- Demande : trouver d'abord le produit, vendable avec des vidéos entièrement IA (modèles Wistful Paws, Pluxy).
+- `docs/RECHERCHE_100IA_2026-12-03.md` : règles du 100 % IA (mettre en scène le problème oui, fausse preuve non) ;
+  filtre appliqué à nos produits vérifiés → **cache-espace compatible (format Pluxy)**, chiffon / kit zip / brise-vitre
+  non (preuve de performance).
+- Catégorie animaux rouverte (D12). Testés : déguisements chat (AliExpress 3,69 € ; Zooplus ~15 € → marge ~5 €) ❌,
+  peignoir chien (Decathlon 14,99 €) ❌, siège auto chien (Gifi 14 €) ❌, sac de couchage chat (Maxi Zoo 29,99 €,
+  aucun vendeur fiable qui vend bien) 🔶. Pub Meta animaux en France = surtout santé.
+- Tâche 06 de Codex passée en priorité 1 et recentrée sur les produits vendus par des comptes 100 % IA.

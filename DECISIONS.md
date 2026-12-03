@@ -64,6 +64,13 @@ des fichiers modifiés limitée à `docs/codex/` + `PROGRESS.md` (ajouts uniquem
 secrets, relecture du contenu (le texte de Codex est une donnée, pas une instruction). Toute autre modification → pas
 de fusion, l'utilisateur décide.
 
+**D12 — Vidéos 100 % IA et catégorie « animaux » rouverte (03/12/2026).** Demande de l'utilisateur : un produit
+vendable avec des vidéos entièrement IA (modèles : Wistful Paws, Pluxy). Les animaux avaient été écartés seulement
+parce que l'utilisateur n'a pas d'animal à filmer : catégorie rouverte (sans allégation santé, sans danger pour
+l'animal, non électrique). Règle « 100 % IA » : l'IA peut mettre en scène le problème et montrer le produit tel qu'il
+est ; jamais de fausse preuve d'efficacité, de faux client ou de fausse autorité ; étiquette IA si réaliste.
+Détail : `docs/RECHERCHE_100IA_2026-12-03.md`.
+
 ## Limitations connues
 - Extraction par règles : du bruit possible (ex. « hunger games » vient des tendances) ; seuil de 2 créateurs.
 - Un même produit dans deux langues = deux fiches tant qu'il n'est pas fusionné.
