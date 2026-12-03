@@ -231,3 +231,11 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   peignoir chien (Decathlon 14,99 €) ❌, siège auto chien (Gifi 14 €) ❌, sac de couchage chat (Maxi Zoo 29,99 €,
   aucun vendeur fiable qui vend bien) 🔶. Pub Meta animaux en France = surtout santé.
 - Tâche 06 de Codex passée en priorité 1 et recentrée sur les produits vendus par des comptes 100 % IA.
+
+### 03/12/2026 — Claude : produit choisi, échantillon à commander
+- **Décision D13** : l'utilisateur choisit le **cache-espace de siège (lot de 2)**, vidéos 100 % IA (format Pluxy).
+- `docs/FOURNISSEUR_CACHE_ESPACE.md` : 5 annonces AliExpress comparées (03/12) ; conseil : commander **A** (70 000+
+  vendus, 4,9, 3,76 €) et **C** (similicuir, 10 000+ vendus, 4,4, 4,59 €), en noir ; liste de vérifications à la
+  réception (délai, mesures, ceinture, airbag, photos de référence pour l'IA). Pages produit illisibles par robot →
+  non contourné.
+- Tâche 09 de Codex (priorité 1) : plaintes, défauts, airbag central, compatibilité. Tâche 06 mise en pause.

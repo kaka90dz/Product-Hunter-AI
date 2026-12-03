@@ -8,9 +8,10 @@
 | 03 — Produits format Wistful Paws | ✅ Fait | #3 fusionnée |
 | 04 — Sécurité Ootto + skills en français | ⏸ En pause (priorité 4, faible) | — |
 | 05 — Sécurité collections de skills | ✅ Fait | #4 fusionnée |
-| 06 — Produits vendus avec des vidéos 100 % IA (comptes) | ⏳ À faire (**priorité 1**) | — |
+| 06 — Produits vendus avec des vidéos 100 % IA (comptes) | ⏸ En pause (produit choisi le 03/12) | — |
 | 07 — Étiquetage IA + avis « main + objet » | ⏳ À faire (priorité 3) | — |
 | 08 — Conditions de fal.ai et kie.ai (paiement à la seconde) | ⏳ À faire (priorité 2) | — |
+| 09 — Cache-espace : défauts, plaintes, airbag, compatibilité | ⏳ À faire (**priorité 1**) | — |
 
 ## Consigne « Fais les tâches en attente » (prompt universel)
 Quand l'utilisateur écrit seulement « Fais les tâches en attente » (ou mentionne `@codex` avec cette phrase) :
@@ -191,3 +192,20 @@ refaire). Ta part, en lisant les pages officielles (conditions, FAQ, pages des m
 
 **Livrable.** `docs/codex/PAIEMENT_SECONDE_08.md`, une ligne dans `PROGRESS.md`, branche `codex/fal-kie-08` (ou le
 lot du jour), pull request. Serper : 60 requêtes maximum. Ne crée aucun compte, ne génère rien, ne paie rien.
+
+## Tâche 09 — Cache-espace : défauts, plaintes, airbag et compatibilité (03/12/2026, priorité 1)
+
+**Contexte.** L'utilisateur a choisi le **cache-espace de siège (lot de 2)** (D13). Claude a choisi les annonces
+AliExpress pour l'échantillon (`docs/FOURNISSEUR_CACHE_ESPACE.md`) et prépare les vidéos. **Ta part** : savoir ce
+qui déçoit les acheteurs et ce qui peut être dangereux, **avant** d'écrire la fiche et de vendre.
+1. **Plaintes et défauts** des cache-espaces : avis Amazon / Leroy Merlin / CAA-Québec visibles dans les extraits
+   Google (`outils/serper.sh`), Reddit (`outils/reddit_arctic_shift.py`, sans relire les 71 fils déjà lus : voir
+   `docs/RECHERCHE_STRICTE_2026-12-02.md`). Classer : ne tient pas, trop épais / trop fin, gêne le siège, gêne la
+   ceinture, odeur, tombe en morceaux, voitures où ça ne va pas.
+2. **Sécurité** : certaines voitures récentes ont un **airbag central** entre les deux sièges avant, ou des capteurs
+   dans le siège. Un cache-espace peut-il gêner ? Que disent les constructeurs, la NHTSA, l'UTAC, CAA-Québec ou des
+   tests ? Liste des modèles concernés si trouvée. Et la **boucle de ceinture** : risque de la cacher ?
+3. **Réponses à préparer** pour la fiche produit (FAQ) et les objections à traiter dans les vidéos.
+
+**Livrable.** `docs/codex/CACHE_ESPACE_09.md`, une ligne dans `PROGRESS.md`, branche `codex/cache-espace-09`, pull
+request. Serper : 80 requêtes maximum. Ne commande rien, ne publie rien.

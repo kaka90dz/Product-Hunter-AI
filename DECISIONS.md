@@ -71,6 +71,12 @@ l'animal, non électrique). Règle « 100 % IA » : l'IA peut mettre en scène l
 est ; jamais de fausse preuve d'efficacité, de faux client ou de fausse autorité ; étiquette IA si réaliste.
 Détail : `docs/RECHERCHE_100IA_2026-12-03.md`.
 
+**D13 — Produit choisi : cache-espace de siège, lot de 2 (03/12/2026).** Réponse de l'utilisateur : « Ok cache
+espace ». Vendu avec des vidéos 100 % IA (format Pluxy : problème / concept / risque, sans fausse preuve ni fausse
+autorité, étiquette IA). Boutique Carnestly, 24,90 € le lot. Échantillon conseillé : annonces A et C de
+`docs/FOURNISSEUR_CACHE_ESPACE.md`, commandées par l'utilisateur lui-même. Le chiffon reste en réserve (vidéo réelle
+obligatoire).
+
 ## Limitations connues
 - Extraction par règles : du bruit possible (ex. « hunger games » vient des tendances) ; seuil de 2 créateurs.
 - Un même produit dans deux langues = deux fiches tant qu'il n'est pas fusionné.
