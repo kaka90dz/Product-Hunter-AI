@@ -154,3 +154,6 @@ Clignotants de vélo à projection de flèches ; boutique en pesos mexicains (84
 reels 10–19 k vues (mini-sketches IA problème/concept/risque, policiers générés). Produit exclu pour nous (électrique,
 sécurité routière). Tendance qui démarre en France (nouveaux annonceurs « clignotant vélo » fin novembre 2026).
 Tâche 06 préparée pour Codex : 10 autres comptes vendant avec des vidéos IA.
+### 2026-12-02 — Codex : recherche produit 03
+
+- [Recherche format Wistful Paws](docs/codex/RECHERCHE_CODEX_03.md) : dix familles comparées et notées, preuves datées et idées de gestes réels ; bouquet pop-up et portefeuille à élastiques à approfondir, aucun lancement validé. 80 requêtes Serper, 28 appels Meta, aucun Undercart ; viralité chiffrée, fournisseur et marge non établis, blocages consignés dans le journal de preuves.

@@ -1,0 +1,1736 @@
+{
+  "date": "2026-12-02",
+  "depart_main": "ca82357",
+  "serper_appels": 80,
+  "serper_plafond": 200,
+  "serper_requetes": [
+    {
+      "requete": "site:tiktok.com/discover vase livre",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Tuto Pliage Livre Vase",
+          "url": "https://www.tiktok.com/discover/tuto-pliage-livre-vase",
+          "extrait": "Vase en livre plié : DIY facile avec un vieux livre. Apprends à créer un vase en livre plié à partir d'un vieux livre. Un DIY simple pour recycler un livre ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:tiktok.com/discover portefeuille magique",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Comment Fabriquer Une Porte Feuille Magique",
+          "url": "https://www.tiktok.com/discover/comment-fabriquer-une-porte-feuille-magique",
+          "extrait": "Ce n'est pas un portefeuille magique mais plutôt un portefeuille magnétique suivez la vidéo pour savoir comment réaliser ce type de ..."
+        },
+        {
+          "titre": "Portefeuille Magic Cuir Nappa Massimo Dutti",
+          "url": "https://www.tiktok.com/discover/portefeuille-magic-cuir-nappa-massimo-dutti",
+          "extrait": "Portefeuille Arko Paris en véritable cuir, fait main — luxe discret qui se ressent, pas qui se remarque. 179 Likes, 6 Comments. TikTok video ..."
+        },
+        {
+          "titre": "Portefeuille Magique A Vendre",
+          "url": "https://www.tiktok.com/discover/portefeuille-magique-a-vendre",
+          "extrait": "Portefeuille Magique en Cuir pour Hommes. Découvrez notre portefeuille magique en cuir pour hommes à 2000 FCFA. Un accessoire incontournable pour votre ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:tiktok.com/discover miroir fleur",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Miroir Fleurs",
+          "url": "https://www.tiktok.com/discover/miroir-fleurs",
+          "extrait": "Step-by-step floral mirror DIY for home decor using faux flowers. Simple materials and tips to create a decorative floral mirror. 22.4K Likes, ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:tiktok.com/discover bague livre support lecture",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Comment Utiliser Une Bague De Lecture",
+          "url": "https://www.tiktok.com/discover/comment-utiliser-une-bague-de-lecture",
+          "extrait": "✨Bague de lecture personnalisable✨ Marre de tenir votre livre à deux mains pendant des heures ? Voici la bague de lecture qui vous libère les doigts et ..."
+        },
+        {
+          "titre": "Bague De Lecture Argile",
+          "url": "https://www.tiktok.com/discover/bague-de-lecture-argile",
+          "extrait": "Avec de l'argile autodurcissante, il est très simple de créer sa propre bague de lecture en DIY. Le principe est simple. On modèle deux petites ..."
+        },
+        {
+          "titre": "Support Livre Argile Autodurcissante",
+          "url": "https://www.tiktok.com/discover/support-livre-argile-autodurcissante",
+          "extrait": "Découvrez comment fabriquer une bague de lecture en argile autodurcissante pour maintenir vos livres ouverts tout en vous adonnant à la lecture."
+        }
+      ]
+    },
+    {
+      "requete": "site:tiktok.com/discover marque page sprout",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Idee Crochet Facile Debutant",
+          "url": "https://www.tiktok.com/discover/idee-crochet-facile-debutant",
+          "extrait": "Tuto Crochet Facile: Marque Page en Crochet Partie 1. Découvrez comment réaliser un marque page en crochet pas à pas! Idéal pour débutants ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:tiktok.com/discover boite cadeau explosion",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Boite Cadeau Qui Souvre",
+          "url": "https://www.tiktok.com/discover/boite-cadeau-qui-souvre",
+          "extrait": "A girl from Ukraine is making custom explosion gift boxes — and they're going viral. They look like normal boxes… but when you open them, layers unfold one ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:tiktok.com/discover bouillotte mains non electrique",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Chaufferette Main Tuto Action",
+          "url": "https://www.tiktok.com/discover/chaufferette-main-tuto-action",
+          "extrait": "Chaufferette Réutilisable à -1€ : L'Astuce pour Rester au Chaud !. Découvrez cette astuce pour rester au chaud tout l'hiver !"
+        }
+      ]
+    },
+    {
+      "requete": "site:tiktok.com/discover soliflore livre",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Pate Autodurcissante Action Soliflore",
+          "url": "https://www.tiktok.com/discover/pate-autodurcissante-action-soliflore",
+          "extrait": "Découvrez comment utiliser la pâte autodurcissante pour créer des soliflores uniques et des décorations avec des fleurs séchées !"
+        }
+      ]
+    },
+    {
+      "requete": "portefeuille magique cadeau prix",
+      "date": "2026-12-02",
+      "nombre_resultats": 7,
+      "sources": [
+        {
+          "titre": "Amazon.fr : Portefeuille Magique",
+          "url": "https://www.amazon.fr/portefeuille-magique/s?k=portefeuille+magique",
+          "extrait": "Trouvez un portefeuille magique en cuir ou cuir synthétique, avec protection RFID et rangements pour cartes, billets et pièces, dans différents coloris."
+        },
+        {
+          "titre": "Portefeuilles Magiques avec Porte-Monnaie - Jaimie Jacobs",
+          "url": "https://www.jaimiejacobs.fr/collections/magic-wallets-with-coin-pocket",
+          "extrait": "Prix habituel À partir de €81,00. Prix habituel €99,00 Prix promotionnel À partir de €81,00. Prix unitaire / par. Promotion. Jaimie Jacobs Geldbeutel ..."
+        },
+        {
+          "titre": "Magic wallet - Etsy France",
+          "url": "https://www.etsy.com/fr/market/magic_wallet",
+          "extrait": "... enchantés, cadeaux portefeuille magique païen. (831). Prix réduit 15,60 € 15,60 €. 52,00 € Prix d'origine 52,00 € (70 % de réduction). Ajouter aux favoris."
+        }
+      ]
+    },
+    {
+      "requete": "bague lecture non personnalisée prix",
+      "date": "2026-12-02",
+      "nombre_resultats": 8,
+      "sources": [
+        {
+          "titre": "bagues de lecture - Moam: Bijoux upcyclés en bois et argent",
+          "url": "https://www.moam-bijoux.fr/collections/bague-de-lecture/",
+          "extrait": "bague de lecture Personnalisée modele fermé. Gravure sur tranche ou face. prénom ou petite phrase. Bague de lecture. Bois ou teinte à définir. Fabrication à la ..."
+        },
+        {
+          "titre": "Bague lecture personnalisée",
+          "url": "https://www.etsy.com/fr/market/bague_lecture_personnalis%C3%A9e",
+          "extrait": "Parcourez notre sélection de bague lecture personnalisée : vous y trouverez les meilleures pièces uniques ou personnalisées de nos boutiques."
+        },
+        {
+          "titre": "Amazon.fr : Bague De Lecture",
+          "url": "https://www.amazon.fr/bague-de-lecture/s?k=bague+de+lecture",
+          "extrait": "Bagues de lecture en bois, résine et plus encore. Accessoires pratiques pour tenir vos pages d'une main, disponibles en différents styles et tailles."
+        }
+      ]
+    },
+    {
+      "requete": "marque page pousse silicone prix",
+      "date": "2026-12-02",
+      "nombre_resultats": 7,
+      "sources": [
+        {
+          "titre": "Marque-page automatique en silicone ...",
+          "url": "https://www.amazon.fr/Marque-page-automatique-marque-pages-intelligents-marqueurs/dp/B0DMPF9JXD",
+          "extrait": "Marque-page Automatique : Suit automatiquement le changement de page, vous permettant de profiter de votre lecture en tout confort et tranquillité."
+        },
+        {
+          "titre": "Marque-page en silicone | Pince à mots",
+          "url": "https://paradisdulecteur.com/products/marque-page-en-silicone-pince-a-mots",
+          "extrait": "Découvrez notre marque-page en silicone, Prix habituel 27,90 € Prix promotionnel 27,90 € Prix habituel 28,90 € - 27,90 € 2 (3 € 3 (3 marque-pages) - 21,90 € En ..."
+        },
+        {
+          "titre": "HELIO FERRETTI Marque-page en silicone banane - Confetti Campus",
+          "url": "https://confetticampus.fr/accessoires-de-bureau/helio-ferretti-marque-page-en-silicone-banane/",
+          "extrait": "Helio Ferretti 9,99€. Dimensions: environ 14,5 x 3,5 cm Matière: silicone souple. Product type Marque-page Usage Segmenter, 5 à 10€"
+        }
+      ]
+    },
+    {
+      "requete": "boite explosion papillons cadeau prix",
+      "date": "2026-12-02",
+      "nombre_resultats": 8,
+      "sources": [
+        {
+          "titre": "Halinuia Boite Surprise Papillon Explosion Box, 14,2 x 14,2 x 12,4 cm, Rose Boite Pop up Surprise Anniversaire, DIY Boîte Cadeau Papillons pour Les Amis et La Famille",
+          "url": "https://www.amazon.fr/Halinuia-Surprise-Explosion-Anniversaire-Papillons/dp/B0DMF2QP25",
+          "extrait": "Boîte Surprise : La boîte surprise explosive DIY contient 8 papillons volants et un guide d'instructions ; la boîte cadeau se démarquera à chaque jour férié ..."
+        },
+        {
+          "titre": "Gift box with exploding butterflies",
+          "url": "https://www.etsy.com/fr/market/gift_box_with_exploding_butterflies",
+          "extrait": "Peut inclure: Une boîte à motifs bleus et jaunes avec un papillon bleu et jaune. Coffret cadeau surprise DIY avec des papillons : créez le vôtre."
+        },
+        {
+          "titre": "Boîte surprise papillon explosion Boîte cadeau Papillons vonts Boîte surprise DIY Boîte cadeau pour Saint Valentin, BOITE CADEAU",
+          "url": "https://www.cdiscount.com/arts-loisirs/papeterie-fournitures-scolaires/bote-surprise-papillon/f-161031501-aadwi72240.html",
+          "extrait": "... explosion Boîte cadeau Papillons vonts Boîte surprise DIY Boîte cadeau pour Saint Valentin, BOITE CADEAU ... Prix de comparaison. 55,66 €. 25,55 € ..."
+        }
+      ]
+    },
+    {
+      "requete": "vase livre acrylique cadeau prix",
+      "date": "2026-12-02",
+      "nombre_resultats": 8,
+      "sources": [
+        {
+          "titre": "Vase En Forme De Livre",
+          "url": "https://www.amazon.fr/vase-forme-de-livre/s?k=vase+en+forme+de+livre",
+          "extrait": "Explorez des vases en forme de livre en céramique et acrylique, dans différents coloris et finitions, idéaux pour étagères, tables basses ou bureaux."
+        },
+        {
+          "titre": "Vase livre en acrylique personnalisé",
+          "url": "https://www.etsy.com/fr/listing/1829948366/vase-livre-en-acrylique-personnalise",
+          "extrait": "Vase livre personnalisé en acrylique, cadeau littéraire pour les amateurs de lecture. Prix réduit 13,27 € 13,27 €. 26,55 € Prix d'origine 26,55 €. CADEAUX."
+        },
+        {
+          "titre": "Vase Livre Acrylique Transparent, Vase en Forme de Livres ...",
+          "url": "https://www.leroymerlin.fr/produits/vase-livre-acrylique-transparent-vase-en-forme-de-livres-vases-tulipes-de-livre-pour-fleurs-decoration-de-table-de-chambre-a-coucher-97659714.html",
+          "extrait": "Comparer à des produits similaires ; SAVAVA. - 38 %. 48,99 € ; Triangle One Shop. - 38 %. 51,99 € ; Ultra One. - 20 %. 33,99 € ; Kingfun Store · - 58 %. 49,78 € ..."
+        }
+      ]
+    },
+    {
+      "requete": "vase pliable papier cadeau prix",
+      "date": "2026-12-02",
+      "nombre_resultats": 7,
+      "sources": [
+        {
+          "titre": "Vase pliable en papier, h28cm, lenny",
+          "url": "https://www.truffaut.com/vase-pliable-en-papier-h28xd20cm.html",
+          "extrait": "PROMO. 2,95 € 5,90 €. dont 0.00€ d'éco-part. + frais de port estimés : 3,90 € ; Vendu par Hashtag-deco · 11 avis sur le vendeur ; Design élégant et pratique ..."
+        },
+        {
+          "titre": "Vase pliable en papier, h28cm - Noir",
+          "url": "https://www.kiabi.com/vase-pliable-en-papier-h28cm-noir_P3175424C3175425",
+          "extrait": "Vase pliable en papier, h28cm - Noir. 0. (0 avis). Prix de vente 2,95 €Prix de référence 5,90 € Prix de référence. Vendu et expédié par Hashtag Deco. Apportez ..."
+        },
+        {
+          "titre": "Folded paper vase",
+          "url": "https://www.etsy.com/fr/market/folded_paper_vase",
+          "extrait": "Modèle à imprimer pour créer un vase à fleurs en papier, coloriez votre propre bouquet, cadeau pour remercier un professeur, activité manuelle pour la fête des ..."
+        }
+      ]
+    },
+    {
+      "requete": "dessous verre fleur retractable prix",
+      "date": "2026-12-02",
+      "nombre_resultats": 7,
+      "sources": [
+        {
+          "titre": "Dessous De Verre Fleur De Cerisier",
+          "url": "https://www.amazon.fr/dessous-de-verre-fleur-cerisier/s?k=dessous+de+verre+fleur+de+cerisier",
+          "extrait": "6 sous-Verres Fleurs de Cerisier, sous-Verres Lavables à Motifs Fleurs de Cerisier pour la Maison, Le Restaurant et Le Café · Silicone."
+        },
+        {
+          "titre": "Dessous de verre fleur",
+          "url": "https://www.etsy.com/fr/market/dessous_de_verre_fleur",
+          "extrait": "Dessous de verre fleur ; (8). Prix réduit 2,69 € 2,69 € ; (3,1 K). Prix réduit 3,35 € 3,35 € ; (54). Prix réduit 3,46 € 3,46 € ; (2,2 K). Prix réduit 6,67 € 6,67 €."
+        },
+        {
+          "titre": "Fleur sous verre",
+          "url": "https://www.cdiscount.com/maison/r-fleur+sous+verre.html",
+          "extrait": "Découvrez nos offres Fleur sous verre : large sélection de produits au meilleur prix ... verre amovible. Prix de comparaison. 115,69 €. 88,99 €. Ajouter ..."
+        }
+      ]
+    },
+    {
+      "requete": "sablier liquide cadeau prix",
+      "date": "2026-12-02",
+      "nombre_resultats": 7,
+      "sources": [
+        {
+          "titre": "Sablier liquide les petites merveilles",
+          "url": "https://www.moulinroty-maboutique.com/sablier-liquide-les-petites-merveilles-moulin-roty.html",
+          "extrait": "Le sablier liquide rose et bleu est facilement préhensible par les petites mains. Il permet aux enfants de s'apaiser de façon ludique. Caractéristiques et ..."
+        },
+        {
+          "titre": "Sablier liquide - Liquid Timer - Bleu",
+          "url": "https://www.pylones.com/fr/deco-maison/1378-cadeau-design-sablier-liquide-liquid-timer-bleu.html",
+          "extrait": "Idéal pour marquer des moments de détente, il offre une durée de 4 à 6 minutes. Sablier liquide - Passe temps. Caractéristiques. Dimensions - 5,4 x 5,4 x 14 ..."
+        },
+        {
+          "titre": "Sablier liquide",
+          "url": "https://www.cdiscount.com/maison/r-sablier+liquide.html",
+          "extrait": "Sablier Liquide Oeuf Volcanique Éruption Sablier Minuteur Créatif Cadeau anniversaire Décoration deMaison Bleu. Prix de comparaison. 51,80 €. 27,99 €. Ajouter."
+        }
+      ]
+    },
+    {
+      "requete": "fleur crochet bouquet prix",
+      "date": "2026-12-02",
+      "nombre_resultats": 7,
+      "sources": [
+        {
+          "titre": "Crochet bouquet : fleurs, roses et tulipes",
+          "url": "https://www.ungrandmarche.fr/boutiques/l/crochet-bouquet",
+          "extrait": "Crochet bouquet : 34 créations de 3 créateurs, dès 2,50 €. Les bouquets au crochet apportent une alternative originale aux compositions florales ..."
+        },
+        {
+          "titre": "des bouquets de fleurs faits main et personnalisables qui durent",
+          "url": "https://www.thebloomcrafter.com/fr",
+          "extrait": "Bouquets au crochet. Bienvenue dans notre collection de bouquets au crochet , où la créativité... · Petit bouquet - Moins de 20 $ · Peluches positives · Créez ..."
+        },
+        {
+          "titre": "Kit Bouquet de fleurs au crochet | ligne-retro",
+          "url": "https://www.ligneretro.com/product-page/kit-bouquet-de-fleur-au-crochet",
+          "extrait": "Kit Bouquet de fleurs au crochet. 32,99 €Prix. Quantité* ... Toutes les occasions sont bonnes pour offrir ou bien s'offrir un joli bouquet de fleur ..."
+        }
+      ]
+    },
+    {
+      "requete": "carte bouquet pop up cadeau prix",
+      "date": "2026-12-02",
+      "nombre_resultats": 7,
+      "sources": [
+        {
+          "titre": "Cartes Pop-Up Fleurs » Commander des cartes fleurs 3D | papercrush",
+          "url": "https://papercrush.fr/collections/pop-up-karten-blumen",
+          "extrait": "Shoppinggutschein Pop-Up Karte. Prix réduit8,90 €. Ajouter au panier. Apercu rapide. Cartes pop-up fleurs."
+        },
+        {
+          "titre": "Carte de vœux avec bouquet 3D pour amie, femme, mamie, marraine et maman (fête des mères, d'anniversaire, bon rétablissement, merci, me manques) : Amazon.fr",
+          "url": "https://www.amazon.fr/PaperCrush%C2%AE-pop-up-Multicolore-Panier-fleurs/dp/B087NVDQ3N",
+          "extrait": "EFFET DE SURPRISE – Lorsque tu ouvres la carte-cadeau, le bouquet de fleurs se déploie pour créer un superbe effet 3D. Idéal pour l'anniversaire des femmes, ..."
+        },
+        {
+          "titre": "Carte pop-up Flowers For You - Papeterie Julie Flamingo",
+          "url": "https://julie-flamingo.com/produit/carte-pop-up-flowers-for-you/",
+          "extrait": "Carte pop-up Flowers For You ; Dimensions · 10 cm x 20 cm (pliée) ; Plage de prix · 2,50 € à 8,00 € ; Merci. Ce site est une parenthèse poétique sur la papeterie, le ..."
+        }
+      ]
+    },
+    {
+      "requete": "bague tournante non personnalisée prix",
+      "date": "2026-12-02",
+      "nombre_resultats": 8,
+      "sources": [
+        {
+          "titre": "Bague tournante - Etsy France",
+          "url": "https://www.etsy.com/fr/market/bague_tournante",
+          "extrait": "Parcourez notre sélection de bague tournante : vous y trouverez les meilleures pièces uniques ou personnalisées de nos bagues boutiques."
+        },
+        {
+          "titre": "Bague Tournante - Un mélange de style et de mouvement",
+          "url": "https://www.subtil-diamant.com/cat-bague-tournante-1412.htm",
+          "extrait": "La bague tournante, comme son nom l'indique, est une bague dont une partie peut tourner sur elle-même. Ce mécanisme ingénieux permet à l'anneau extérieur de ..."
+        },
+        {
+          "titre": "Bague Anti Stress Anneau Tournant",
+          "url": "https://www.amazon.fr/bague-anti-stress-anneau-tournant/s?k=bague+anti+stress+anneau+tournant",
+          "extrait": "Explorez des bagues anti-stress avec anneau tournant en acier inoxydable, argent sterling et alliage, disponibles en tailles réglables pour différents ..."
+        }
+      ]
+    },
+    {
+      "requete": "papillon magique volant carte prix",
+      "date": "2026-12-02",
+      "nombre_resultats": 7,
+      "sources": [
+        {
+          "titre": "Le Papillon Magique: Maison Papillon Magique® | Site officiel de l'inventeur",
+          "url": "https://www.magicflyer.com/",
+          "extrait": "... Papillons magiques toutes catégories. Pack Cartes Papillon. 34 €. 10 cartes + 10 Papillons Magiques® au choix. Acheter. Papillons magiques toutes catégories ..."
+        },
+        {
+          "titre": "Carte Papillon Magique",
+          "url": "https://www.amazon.fr/carte-papillon-magique/s?k=carte+papillon+magique",
+          "extrait": "Lot de 30 Jouets Papillon Magiques, Carte Volante, Carte Papillon Magique Volante, Cadeau Surprise pour Enfants, Cadeau d'anniversaire, Mariage (Couleur ..."
+        },
+        {
+          "titre": "Papillon Magique Impulsion Fuchsia",
+          "url": "https://www.mariage.fr/papillon-magique-fuchsia.html",
+          "extrait": "- Dimensions : 10 cm haut x 8 cm large. - En papier léger, métal et élastique. - A glisser dans vos cartes, faire-part... - Animation surprenante pour la ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:cademauxfolies.fr portefeuille magique",
+      "date": "2026-12-02",
+      "nombre_resultats": 0,
+      "sources": []
+    },
+    {
+      "requete": "site:cadeauxfolies.fr vase livre",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Vase en verre Sac à main",
+          "url": "https://qa.cadeauxfolies.fr/vase-en-verre-sac-a-main",
+          "extrait": "Vase en verre Sac à main · Fabriqué à la main · Verre robuste · Matériau : verre · Dimensions : 19 x 11 x 28 cm · Capacité : env. 2,3 litres · Poids : 800 grammes."
+        }
+      ]
+    },
+    {
+      "requete": "site:lavantgardiste.com marque page fleur",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "L'Avant Gardiste : des cadeaux qui sortent de l'ordinaire",
+          "url": "https://www.lavantgardiste.com/",
+          "extrait": "La marque qui remplace les cadeaux sans émotion. Des idées cadeaux originales, drôles et insolites pour ceux qui refusent d'offrir par défaut."
+        },
+        {
+          "titre": "Vase brique de lait d'avoine en céramique",
+          "url": "https://www.lavantgardiste.com/products/vase-brique-de-lait-d-avoine",
+          "extrait": "Vase brique de lait d'avoine · Design rétro qui égaiera votre intérieur · Ne convient pas à la consommation alimentaire · Lavable à la main · Matériau : Porcelaine ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:natureetdecouvertes.com bague lecture",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Loupes",
+          "url": "https://www.natureetdecouvertes.com/optique-astronomie/loupes",
+          "extrait": "Des loupes pour examiner les détails invisibles à l'œil nu, que ce soit pour la lecture, les loisirs créatifs ou l'observation. ... Bague adaptatrice t2 swarovski ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:pylones.com sablier liquide prix",
+      "date": "2026-12-02",
+      "nombre_resultats": 9,
+      "sources": [
+        {
+          "titre": "Bleu",
+          "url": "https://www.pylones.com/fr/1190-bleu",
+          "extrait": "Bleu. Filtres (40 produits)0. Retour à Bleu. Prix. 0,00 € - 30,00 ... 23464 - Sablier liquide - Passe temps - Bleu 23464 - Sablier liquide - Passe ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:cadeauxfolies.fr cadeau non personnalisé pliable",
+      "date": "2026-12-02",
+      "nombre_resultats": 2,
+      "sources": [
+        {
+          "titre": "Chaise pliante portable",
+          "url": "https://www.cadeauxfolies.fr/chaise-pliante-portable",
+          "extrait": "Idée cadeau pour l'été : chaise pliante portable ✓ Facile à transporter grâce à la poignée ✓ 6 positions réglables ✓ Cadre en acier léger et solide ..."
+        },
+        {
+          "titre": "Idées Cadeaux Anniversaire 18 Ans Fille & Garçon",
+          "url": "https://www.cadeauxfolies.fr/cadeau-18-ans",
+          "extrait": "Pour un jeune majeur curieux et connecté, le Drone caméra HD pliable est une idée qui fait toujours mouche. Ceux qui aiment les moments de partage adoreront les ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:papercrush.fr carte bouquet pop up prix",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Cartes Pop-Up Fleurs » Commander des cartes fleurs 3D",
+          "url": "https://papercrush.fr/collections/pop-up-karten-blumen",
+          "extrait": "Shoppinggutschein Pop-Up Karte. Prix réduit8,90 €. Ajouter au panier. Apercu rapide ... Bouquet luxuriant de marguerites colorées, fleurs de lavande délicates ..."
+        }
+      ]
+    },
+    {
+      "requete": "papercrush trustpilot avis franceverif",
+      "date": "2026-12-02",
+      "nombre_resultats": 9,
+      "sources": [
+        {
+          "titre": "Read Customer Service Reviews of papercrush.de",
+          "url": "https://www.trustpilot.com/review/papercrush.de",
+          "extrait": "papercrush has 5 stars! Check out what 1697 people have written so far, and share your own experience."
+        },
+        {
+          "titre": "Vérifier la fiabilité de sites web e-commerce",
+          "url": "https://franceverif.fr/fr/verifier-site-web",
+          "extrait": "Vérifie la fiabilité des sites e-commerce : Avec plus de 127 critères d'évaluation, commentaires et expériences d'achat certifiés, cet outil dédié permet de ..."
+        },
+        {
+          "titre": "Avis de Pappers",
+          "url": "https://fr.trustpilot.com/review/pappers.fr",
+          "extrait": "Deuxième commande chez Paper Design et toujours autant conquise ! Les impressions sur papier de riz (en format A3) sont dingues et leurs papiers déjà ..."
+        }
+      ]
+    },
+    {
+      "requete": "pylones trustpilot avis franceverif",
+      "date": "2026-12-02",
+      "nombre_resultats": 9,
+      "sources": [
+        {
+          "titre": "Avis de Pylones | Lisez les avis marchands de pylones.com",
+          "url": "https://fr.trustpilot.com/review/pylones.com",
+          "extrait": "Pylones, la marque qui transforme un objet en cadeau ! Coordonnées de contact. France. pylones.com. 4,4. Excellent. TrustScore 4.5 sur 5. 460 avis. 5 étoiles. 4 ..."
+        },
+        {
+          "titre": "Avis Pylones.com - site fiable - basé sur 127 critères",
+          "url": "https://franceverif.fr/fr/site/pylones.com",
+          "extrait": "Est-ce que le site Pylones.com est fiable ? Faites-vous votre avis et consultez la fiche de vérification France Verif avec plus de 127 critères analysés."
+        },
+        {
+          "titre": "Avis de Pylones | Lisez les avis marchands de pylones.com | 8 sur 10",
+          "url": "https://fr-be.trustpilot.com/review/pylones.com?page=8",
+          "extrait": "Êtes-vous d'accord avec la note de 4 étoiles de Pylones ? Découvrez ce que 330 personnes ont écrit jusqu'à présent, et partagez votre propre expérience."
+        }
+      ]
+    },
+    {
+      "requete": "cadeauxfolies.fr trustpilot avis franceverif",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Lisez les avis marchands de cadeauxfolies.fr | 3 sur 17",
+          "url": "https://fr.trustpilot.com/review/cadeauxfolies.fr?page=3",
+          "extrait": "Créé avec l'IA, sur la base d'avis récents. En évaluant 51 avis, la plupart des critiques étaient plutôt satisfaits de leur expérience globale."
+        },
+        {
+          "titre": "Avis Trustpilot - Découvrez le pouvoir des avis clients",
+          "url": "https://fr.trustpilot.com/",
+          "extrait": "Les avis consommateurs nous passionnent. Découvrez les témoignages d'autres acheteurs en ligne. Lisez, écrivez et partagez dès à présent vos avis sur ..."
+        }
+      ]
+    },
+    {
+      "requete": "jaimiejacobs.fr trustpilot avis franceverif",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Jaimie Jacobs Reviews",
+          "url": "https://www.trustpilot.com/review/jaimiejacobswallets.com",
+          "extrait": "Do you agree with Jaimie Jacobs's 4-star rating? Check out what 131 people have written so far, and share your own experience."
+        },
+        {
+          "titre": "Avis Trustpilot - Découvrez le pouvoir des avis clients",
+          "url": "https://fr.trustpilot.com/",
+          "extrait": "Les avis consommateurs nous passionnent. Découvrez les témoignages d'autres acheteurs en ligne. Lisez, écrivez et partagez dès à présent vos avis sur ..."
+        },
+        {
+          "titre": "Société des Avis Garantis Reviews",
+          "url": "https://www.trustpilot.com/review/www.societe-des-avis-garantis.fr",
+          "extrait": "10 Rue du Colisée, Paris, 75008, France. contact@societe-des-avis-garantis.fr · www.societe-des-avis-garantis.fr. 4.8. Excellent. TrustScore 5 out of 5. 567 ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:tiktok.com/discover liquid timer",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Liquid Timer Tutorial",
+          "url": "https://www.tiktok.com/discover/liquid-timer-tutorial",
+          "extrait": "Satisfy Your Senses with a One-Minute Liquid Motion Timer. Discover the calming effects of a liquid motion timer—satisfying and perfect for a ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:tiktok.com/discover popup flower card",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "3d Pop Up Flower Card",
+          "url": "https://www.tiktok.com/discover/3d-pop-up-flower-card",
+          "extrait": "This 3D pop-up Valentine's Day card opens into a stunning flower bouquet that doubles as a keepsake gift. It's a card + flowers in one, making ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:tiktok.com/discover flower coaster",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Crochet Flower Coaster Beginner",
+          "url": "https://www.tiktok.com/discover/crochet-flower-coaster-beginner",
+          "extrait": "Crochet Tulip Coaster Tutorial for Beginners. Learn to make a beautiful tulip coaster step by step! Perfect for beginners. Pattern available on my website."
+        }
+      ]
+    },
+    {
+      "requete": "site:tiktok.com/discover crochet flower bouquet",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Avec Crochet Bouquet Tutorial Five Below",
+          "url": "https://www.tiktok.com/discover/avec-crochet-bouquet-tutorial-five-below",
+          "extrait": "Make a crochet flower bouquet by crocheting individual blooms, shaping each flower with stitches such as chains and picots, then attaching the ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:tiktok.com/discover magic wallet",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Magic Wallet Explained",
+          "url": "https://www.tiktok.com/discover/magic-wallet-explained",
+          "extrait": "The magic wallet, also known as a trickfold wallet, is a wallet that appears to change its contents or design. Videos and tutorials explain the mechanism behind ..."
+        },
+        {
+          "titre": "Magic Wallet How It Works",
+          "url": "https://www.tiktok.com/discover/magic-wallet-how-it-works",
+          "extrait": "This Korean‑style magic wallet uses elastic X‑bands to flip and lock your cash in place while staying ultra‑slim. Modern geometric pattern, ..."
+        },
+        {
+          "titre": "How to Make A Magic Wallet with Foam Paper",
+          "url": "https://www.tiktok.com/discover/how-to-make-a-magic-wallet-with-foam-paper",
+          "extrait": "This DIY craft project uses simple materials like foam paper, glue, and strips of paper to build a wallet that performs a surprising trick."
+        }
+      ]
+    },
+    {
+      "requete": "bague lecture site:natureetdecouvertes.com",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": []
+    },
+    {
+      "requete": "bague lecture site:decitre.fr",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Ma pause lecture chill. Coffret avec un carnet de ...",
+          "url": "https://www.decitre.fr/livres/ma-pause-lecture-chill-9782412110225.html",
+          "extrait": "Ma pause lecture chill. Coffret avec un carnet de lecture, une bague de lecture et un marque-page coeur de AMM. Disponible à partir de 14,95 ..."
+        }
+      ]
+    },
+    {
+      "requete": "marque page magnetique site:rougier-ple.fr",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Marque-pages magnétiques Stitch N°1 - 4 pcs - Cool Pack",
+          "url": "https://www.rougier-ple.fr/70656-marque-pages-magnetiques-stitch-1-4-pcs.html",
+          "extrait": "Lot de 4 marque-pages magnétiques : deux en forme de cœur et deux en forme de languette. Les magnets sont à l'effigie de Stitch et ses couleurs, ..."
+        }
+      ]
+    },
+    {
+      "requete": "boite explosion site:creavea.com",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": []
+    },
+    {
+      "requete": "vase papier pliable site:rougier-ple.fr",
+      "date": "2026-12-02",
+      "nombre_resultats": 1,
+      "sources": [
+        {
+          "titre": "Fête des Pères : notre sélection d'idées-cadeaux",
+          "url": "https://blog.rougier-ple.fr/fete-des-peres/fete-des-peres-selection-idees-cadeaux",
+          "extrait": "Bientôt la fête des Pères ! Découvrez notre sélection d'idées-cadeaux pour faire plaisir à tous les papas créatifs."
+        }
+      ]
+    },
+    {
+      "requete": "dessous verre crochet bouquet boutique",
+      "date": "2026-12-02",
+      "nombre_resultats": 7,
+      "sources": [
+        {
+          "titre": "Motif de dessous de verre rose au crochet - dessous de verre bouquet de fleurs (téléchargement numérique au format PDF)",
+          "url": "https://www.etsy.com/fr/listing/1749683793/motif-de-dessous-de-verre-rose-au",
+          "extrait": "Motif de dessous de verre rose au crochet - dessous de verre bouquet de fleurs (téléchargement numérique au format PDF). Prix réduit 4,23 € 4,23 €. 5,64 € ..."
+        },
+        {
+          "titre": "NOUVEAUTÉ CROCHET : Le dessous de verre “Bouquet de fleurs” 🌼 Envie d'ajouter une touche de poésie et de fraîcheur à ta déco ? Ce dessous de verre au crochet est un petit proje",
+          "url": "https://www.facebook.com/lecrochetdeplumeofficiel/videos/nouveaut%C3%A9-crochet-le-dessous-de-verre-bouquet-de-fleurs-envie-dajouter-une-touch/1018310647110041/",
+          "extrait": "Ce dessous de verre au crochet est un petit projet rapide, accessible et ultra satisfaisant à réaliser Le tutoriel gratuit en vidéo pas à ..."
+        },
+        {
+          "titre": "Lot de 3 bouquets dessous de verre au crochet",
+          "url": "https://www.kawaii-shop.fr/deco-kawaii/lot-3-bouquets-dessous-de-verre-au-crochet/",
+          "extrait": "Lot de 3 bouquets de roses qui se déplient en dessous de verre au crochet : rose, lilas et orange, 15 cm chacun, avec leur pot de 7 cm."
+        }
+      ]
+    },
+    {
+      "requete": "fleur crochet tige site:lavantgardiste.com",
+      "date": "2026-12-02",
+      "nombre_resultats": 1,
+      "sources": [
+        {
+          "titre": "L'Avant Gardiste : des cadeaux qui sortent de l'ordinaire",
+          "url": "https://www.lavantgardiste.com/",
+          "extrait": "La marque qui remplace les cadeaux sans émotion. Des idées cadeaux originales, drôles et insolites pour ceux qui refusent d'offrir par défaut."
+        }
+      ]
+    },
+    {
+      "requete": "vase livre site:lavantgardiste.com",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Vase Céramique Bibliophile - L'Avant Gardiste",
+          "url": "https://www.lavantgardiste.com/products/vase-en-ceramique-bibliophile",
+          "extrait": "Rouge The Writer's Companion : 9,2 x 12 cm. Matériau : Céramique. Livraison et retours. Expédition le jour même pour toute commande passée avant 12 h ( ..."
+        }
+      ]
+    },
+    {
+      "requete": "bague lecture Action Lidl Gifi Decathlon",
+      "date": "2026-12-02",
+      "nombre_resultats": 9,
+      "sources": []
+    },
+    {
+      "requete": "marque page magnetique Action Lidl Gifi Decathlon",
+      "date": "2026-12-02",
+      "nombre_resultats": 9,
+      "sources": [
+        {
+          "titre": "Marque-pages magnétiques solidaires à 2€ pour le CENTRE BIJOU",
+          "url": "https://www.facebook.com/groups/1798827327021674/posts/4608623406042038/",
+          "extrait": "✨ Découvrez nos magnifiques marque-pages magnétiques (format 2x6 cm, soit 12 cm dépliés) : un petit objet pratique, original et solidaire."
+        },
+        {
+          "titre": "Marque Pages Magnétiques Clips de Page Marqueurs de Page Magnétiques Citations Inspirantes Italiennes,pour Groupe C MARQUE-PAGE",
+          "url": "https://www.cdiscount.com/arts-loisirs/papeterie-fournitures-scolaires/marque-pages-magntiques-clips/f-1610308-aadvn58422.html",
+          "extrait": "Quantité Vous obtenez 12 marque-pages magnétiques, 12 impressions différentes., Taille : chaque marque-page mesure environ 6 x 2 cm une fois plié, ..."
+        },
+        {
+          "titre": "Marque-page magnétique AC/DC - Kidero",
+          "url": "https://kidero.com/fr/produit/432872-marque-page-magnetique-ac-dc?ref=category",
+          "extrait": "Marque-page magnétique AC/DC avec logo bien visible. Matériau rigide, fixation sûre entre les pages sans les abîmer. Un cadeau pratique pour les fans."
+        }
+      ]
+    },
+    {
+      "requete": "portefeuille magique Action Lidl Gifi Decathlon",
+      "date": "2026-12-02",
+      "nombre_resultats": 9,
+      "sources": []
+    },
+    {
+      "requete": "boite explosion Action Lidl Gifi Decathlon",
+      "date": "2026-12-02",
+      "nombre_resultats": 9,
+      "sources": [
+        {
+          "titre": "Découvrez 12 idées Boîte à explosion | scrapbooking boîte, boite, boîte à explosion diy, scrapbooking et bien plus encore",
+          "url": "https://es.pinterest.com/christineduchadeau/bo%C3%AEte-%C3%A0-explosion/",
+          "extrait": "De scrapbooking boîte à boite, trouvez ce que vous cherchez sur Pinterest !"
+        }
+      ]
+    },
+    {
+      "requete": "vase pliable papier Action Lidl Gifi Decathlon",
+      "date": "2026-12-02",
+      "nombre_resultats": 9,
+      "sources": [
+        {
+          "titre": "vase",
+          "url": "https://www.gifi.fr/resultat-recherche?q=vase",
+          "extrait": "Aucune information n'est disponible pour cette page."
+        },
+        {
+          "titre": "Kit vase DIY – Dessin",
+          "url": "https://www.action.com/fr-fr/p/3217308/kit-vase-diy/",
+          "extrait": "Décorez votre propre vase en papier maché avec ce kit créatif. Il contient tout ce dont vous avez besoin : un vase, de la colle, un pinceau et du papier."
+        },
+        {
+          "titre": "Coup de cœur❤️ pour ces vases en céramique chez Action 🌺. #action #nouveaute #vases #deco #homedeco",
+          "url": "https://www.facebook.com/groups/153361325178316/posts/2644685742712516/",
+          "extrait": "✨ Création 100% papier cartonné ✨ Voici mon petit vase fait main, entièrement réalisé avec du papier cartonné de chez Action (ancienne ..."
+        }
+      ]
+    },
+    {
+      "requete": "sablier liquide Action Lidl Gifi Decathlon",
+      "date": "2026-12-02",
+      "nombre_resultats": 9,
+      "sources": [
+        {
+          "titre": "Sablier liquide H12,2x6,5cm",
+          "url": "https://www.gifi.fr/maison/table-et-cuisine/preparation-culinaire/minuteur-et-balance-de-cuisine/sablier-liquide-h122x65cm/000000000000621660.html",
+          "extrait": "Caractéristiques du produit. Longueur : 2,5 cm; Largeur : 6,5 cm; Hauteur : 12,2 cm; Matière(s) : acrylique, zinc; Coloris : multicolore ..."
+        },
+        {
+          "titre": "Sablier Liquide : 10 Modèles Pour Décorer Et Se Détendre",
+          "url": "https://sabliers-du-monde.fr/le-top-7-des-sabliers-liquides",
+          "extrait": "1. Le sablier liquide à bulles pour une pause visuelle · 2. Le modèle double pour comparer deux écoulements · 3. La clepsydre moderne pour mesurer ..."
+        },
+        {
+          "titre": "Sablier Liquide Anti Stress",
+          "url": "https://www.amazon.fr/sablier-liquide-anti-stress/s?k=sablier+liquide+anti+stress",
+          "extrait": "THE TWIDDLERS 5 Sabliers Liquide, Sablier à Eau pour Enfants (14cm, 5 Couleurs) - Jouets Sensoriel, Jouets Fidget, TSA, TDAH - Calmant, Apaisant & Relaxant."
+        }
+      ]
+    },
+    {
+      "requete": "carte pop up fleur Action Lidl Gifi Decathlon",
+      "date": "2026-12-02",
+      "nombre_resultats": 8,
+      "sources": [
+        {
+          "titre": "Déco, mobilier, jardin et idées cadeaux à petits prix | GiFi Accueil",
+          "url": "https://www.gifi.fr/",
+          "extrait": "Découvrez chez GiFi de la décoration tendance et une vaste sélection pour équiper votre maison et votre extérieur au bon prix : vaisselle, linge de maison, ..."
+        },
+        {
+          "titre": "Fleurs chez Lidl : voici quand y aller pour dénicher les plus beaux bouquets !",
+          "url": "https://www.facebook.com/deco.fr/posts/fleurs-chez-lidl-voici-quand-y-aller-pour-d%C3%A9nicher-les-plus-beaux-bouquets-/1673080138181260/",
+          "extrait": "Égayez votre maison avec un bouquet de fleurs fraîches que vous pouvez composer vous-même chez Lidl à partir d'aujourd'hui."
+        }
+      ]
+    },
+    {
+      "requete": "dessous verre crochet bouquet Action Lidl Gifi Decathlon",
+      "date": "2026-12-02",
+      "nombre_resultats": 4,
+      "sources": [
+        {
+          "titre": "Sous-verres avec support – Rond, 6 pièces",
+          "url": "https://www.action.com/fr-fr/p/3214043/sous-verres-avec-support/",
+          "extrait": "Protégez votre table des traces avec ce lot de 6 sous-verres solides. Ils sont fournis avec un support pratique pour un rangement facile."
+        },
+        {
+          "titre": "Dessous de verre jute naturel et blanc Ø8,5cm x4",
+          "url": "https://www.gifi.fr/maison/table-et-cuisine/vaisselle-et-accessoires-de-table/verre/dessous-de-verre-jute-naturel-et-blanc-o85cm-x4/000000000000607374.html",
+          "extrait": "Description du produit. Ce lot de 4 dessous de verre en jute de couleur naturelle avec motifs blancs est idéal pour apporter une touche nature à votre service."
+        },
+        {
+          "titre": "Dessous De Verre Action Fleur",
+          "url": "https://www.tiktok.com/discover/dessous-de-verre-action-fleur",
+          "extrait": "[bouquet] [fleurs de saisons] [tulipes] [jonquilles] [vase] [coup de coeur] [bon plan] [pépite] [petit prix] [action] [decoration] [astuce] ..."
+        }
+      ]
+    },
+    {
+      "requete": "fleur crochet Action Lidl Gifi Decathlon",
+      "date": "2026-12-02",
+      "nombre_resultats": 6,
+      "sources": [
+        {
+          "titre": "Kit créatif crochet bouquet de fleurs – Multicolor",
+          "url": "https://www.action.com/fr-fr/p/3209456/kit-creatif-crochet-bouquet-de-fleurs/",
+          "extrait": "Créez votre propre bouquet coloré · Avec des fils de toutes les couleurs, aiguille à crocheter et instructions · Idéal pour une soirée loisirs créatifs conviviale ..."
+        },
+        {
+          "titre": "🧶 Le rayon crochet chez Action vaut vraiment le détour en ce moment. Des kits complets à partir de 2,99 €, et les bouquets de fleurs à 4,99 €. Les kits Hello Kitty à 2,99 € contiennent tout pour croc",
+          "url": "https://www.instagram.com/p/DdhdHkgiPjB/",
+          "extrait": "Les kits bouquets à 4,99 € permettent de faire des fleurs de 45 cm, tournesols, roses, arums, et c'est clairement la grande tendance de cette ..."
+        },
+        {
+          "titre": "Crochet Fleur Action",
+          "url": "https://www.tiktok.com/discover/crochet-fleur-action",
+          "extrait": "Apprenez à crocheter des fleurs faciles avec nos tutos étape par étape. Idéal pour débutants et projets DIY !Découvre plus de vidéos en lien ..."
+        }
+      ]
+    },
+    {
+      "requete": "vase livre acrylique Action Lidl Gifi Decathlon",
+      "date": "2026-12-02",
+      "nombre_resultats": 9,
+      "sources": [
+        {
+          "titre": "Pots et vases",
+          "url": "https://www.action.com/fr-fr/c/habitat/pots-et-vases/",
+          "extrait": "Vase céramique, vase en verre... Dénichez le vase parfait à petit prix chez Action ! | Rendez-vous dans votre magasin Action préféré en France dès ..."
+        },
+        {
+          "titre": "Vase céramique forme livre Sweet Book of Memories blanc et noir ...",
+          "url": "https://www.gifi.fr/meuble-et-deco/decoration/objet-deco/vase-et-deco-florale/vase-ceramique-forme-livre-sweet-book-of-memories-blanc-et-noir-15x4xh20cm/000000000000646061.html",
+          "extrait": "Caractéristiques du produit. Longueur : 15 cm; Largeur : 4 cm; Hauteur : 20 cm; Matière(s) : céramique; Coloris : blanc, noir ..."
+        },
+        {
+          "titre": "Vase Livre Acrylique Transparent, Vase en Forme de Livres ...",
+          "url": "https://www.leroymerlin.fr/produits/vase-livre-acrylique-transparent-vase-en-forme-de-livres-vases-tulipes-de-livre-pour-fleurs-decoration-de-table-de-chambre-a-coucher-97659714.html",
+          "extrait": "Matériel exquis : la vase livre est faite de matériel acrylique de haute qualité, sa surface et ses bords sont doux et sans bavure, durable, robuste, ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:instagram.com/reel \"magic wallet\"",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Magic wallet",
+          "url": "https://www.instagram.com/reel/DgCgSpqAbPS/",
+          "extrait": "Magic Wallet | Slim RFID Wallet Everything you need, without the extra bulk. Compact, elegant, and functional — designed for everyday carry."
+        },
+        {
+          "titre": "do you want this MAGIC wallet too?#magician",
+          "url": "https://www.instagram.com/reel/DcOZdY8yaA6/",
+          "extrait": "do you want this MAGIC wallet too?#magician #magic #POV #wednesdayvibes #highlights #fun #wallet - @brendentrojan on August 19, 2026."
+        },
+        {
+          "titre": "This is the magic behind the magic wallet #handmade # ...",
+          "url": "https://www.instagram.com/reel/DerM6m3NFBO/",
+          "extrait": "Magic wallet: `12 pieces → Elastic → Precision stitching → Testing` `Result: Slim, holds 10 cards, pulls out with 1 finger`"
+        }
+      ]
+    },
+    {
+      "requete": "site:instagram.com/reel \"pop up\" \"flower\" \"shop\"",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Portland @_f.l.o.w.e.r.s.h.o.p_ 🌸🌼🪻🌺 CJ Hendry's “forever ...",
+          "url": "https://www.instagram.com/reel/DfdcCD9TcWs/",
+          "extrait": "🎟️ Entry to the market is free Each stem costs $10 (get the 10th for free if you purchase 9) CJ Hendry Flower Shop pop-up; PDX events, ..."
+        },
+        {
+          "titre": "This popular fabric Flower shop pop-up is in Arizona 💐 ...",
+          "url": "https://www.instagram.com/reel/DfiyXkAtjRQ/",
+          "extrait": "CJ Hendry's everlasting flower pop up shop has bloomed in downtown Phoenix ✨ Come stop by from now through November 17. The shop is open ..."
+        },
+        {
+          "titre": "🌸 A viral flower experience has officially landed in Austin ...",
+          "url": "https://www.instagram.com/reel/DfsWCNsRRKU/",
+          "extrait": "CJ Hendry's flower shop pop-up is only in Austin until November 23, and it's the only Texas stop on her tour. The plush flowers were designed ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:tiktok.com/discover \"magnetic bookmark\" \"publications\"",
+      "date": "2026-12-02",
+      "nombre_resultats": 1,
+      "sources": [
+        {
+          "titre": "Jw Pioneer Gift Ideas Cheap",
+          "url": "https://www.tiktok.com/discover/jw-pioneer-gift-ideas-cheap",
+          "extrait": "Consider a mini notebook, pen, magnetic bookmark ... A compact notebook for service notes, a pen, or a lightweight organizer for publications and tracts can fit ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:tiktok.com/discover \"explosion box\" \"publications\"",
+      "date": "2026-12-02",
+      "nombre_resultats": 4,
+      "sources": [
+        {
+          "titre": "21 top Exploding Money Boxes Diy Ideas ideas in 2026",
+          "url": "https://notes.tiktok.com/discover/exploding%20money%20boxes%20diy%20ideas?region=nz",
+          "extrait": "Creative $8 Amazon Explosion Box Gift Idea. An explosion box is a unique and creative gift that can be customized to suit any recipient, making it an ideal ..."
+        },
+        {
+          "titre": "Faire Un Ruban Sur Enveloppe",
+          "url": "https://www.tiktok.com/discover/faire-un-ruban-sur-enveloppe",
+          "extrait": "À l'intérieur, vous retrouvez la carte de mariage (présenté dans les publications précédentes). ... How to Use Walmart Explosion Box Gift Tutorial."
+        },
+        {
+          "titre": "17 top Atreasurebox Praty ideas in 2026",
+          "url": "https://notes.tiktok.com/discover/atreasurebox%20praty?region=nz",
+          "extrait": "Creating a birthday explosion box is an innovative way to celebrate special occasions. ... With an explosion box, you can enhance the ... Exley Publications OVER ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:tiktok.com/discover \"paper vase\"",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "How to Make A Paper Vase",
+          "url": "https://www.tiktok.com/discover/how-to-make-a-paper-vase",
+          "extrait": "Easy DIY Paper Vase Tutorial. Step-by-step guide to make an easy paper vase for home decor using simple materials. Perfect for beginners and ..."
+        },
+        {
+          "titre": "Cricut Paper Vase Tutorial",
+          "url": "https://www.tiktok.com/discover/cricut-paper-vase-tutorial",
+          "extrait": "Create your own stunning paper vase with our easy tutorial! Perfect for beautiful flower arrangements and special occasions.See more videos about Cricut ..."
+        },
+        {
+          "titre": "Easy Paper Vase",
+          "url": "https://www.tiktok.com/discover/easy-paper-vase",
+          "extrait": "Easy DIY Paper Vase Tutorial. Step-by-step guide to make an easy paper vase for home decor using simple materials. Perfect for beginners and ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:tiktok.com/discover \"book vase\" \"publications\"",
+      "date": "2026-12-02",
+      "nombre_resultats": 4,
+      "sources": [
+        {
+          "titre": "Homegoods Jane Austen Box Set",
+          "url": "https://www.tiktok.com/discover/homegoods-jane-austen-box-set",
+          "extrait": "Tj Maxx Stacked Book Vase Jane Austen · Mid Century Modern Homegoods Finds · Costco Jane Austen Set · Jane Austen Page Publications · Jane Austen Books World ..."
+        },
+        {
+          "titre": "34 top Interior Design Books for Beginners ideas in 2026",
+          "url": "https://notes.tiktok.com/discover/interior%20design%20books%20for%20beginners?region=nz",
+          "extrait": "Readers can unlock endless design possibilities through these beautifully crafted publications ... For instance, I opted for a charming book vase that."
+        },
+        {
+          "titre": "20 top Illustrated Book Set of Architecture ideas in 2026",
+          "url": "https://notes.tiktok.com/discover/illustrated%20book%20set%20of%20architecture?region=au",
+          "extrait": "Readers can unlock endless design possibilities through these beautifully crafted publications ... For instance, I opted for a charming book vase that adds a ..."
+        }
+      ]
+    },
+    {
+      "requete": "Flowrette fleur papier tige rose prix",
+      "date": "2026-12-02",
+      "nombre_resultats": 7,
+      "sources": [
+        {
+          "titre": "Fleurs en papier à la tige faites main",
+          "url": "https://flowrette.com/collections/tige-fleurs-en-papier",
+          "extrait": "Narcisse en papier jaune et blanc. 2 avis. À partir de 11,90 € · Découvrir · Rose Queen en papier fuchsia, fleur artisanale - Flowrette. Rose Queen en papier ..."
+        },
+        {
+          "titre": "Notre poétique collection de fleurs en papier",
+          "url": "https://flowrette.com/collections/fleurs-en-papier",
+          "extrait": "Nos roses en papier incarnent l'élégance et la sophistication. Fabriquées à partir de papiers de soie et de crépon de haute qualité, ces roses en papier sont ..."
+        },
+        {
+          "titre": "Découvrez notre Rose Queen en papier fuchsia",
+          "url": "https://flowrette.com/products/rose-queen-papier-fuchsia",
+          "extrait": "Description. Découvrez la beauté intemporelle de notre Rose Queen en papier fuchsia, une véritable œuvre d'art florale. · Dimension. Hauteur tige + fleur : 27cm ..."
+        }
+      ]
+    },
+    {
+      "requete": "Flowrette trustpilot franceverif avis",
+      "date": "2026-12-02",
+      "nombre_resultats": 9,
+      "sources": [
+        {
+          "titre": "Lisez les avis marchands de flowrette.com",
+          "url": "https://fr.trustpilot.com/review/flowrette.com",
+          "extrait": "Créé avec l'IA, sur la base d'avis récents. En analysant 122 avis, les critiques ont eu une expérience exceptionnelle avec cette entreprise."
+        },
+        {
+          "titre": "Lisez les avis marchands de flowrette.com | 9 sur 59",
+          "url": "https://fr.trustpilot.com/review/flowrette.com?page=9",
+          "extrait": "Créé avec l'IA, sur la base d'avis récents. En évaluant 126 avis, les critiques ont eu une expérience exceptionnelle avec cette entreprise."
+        },
+        {
+          "titre": "Lisez les avis marchands de flowrette.com | 2 sur 59",
+          "url": "https://fr-be.trustpilot.com/review/flowrette.com?page=2",
+          "extrait": "Flowrette.com Avis ; Quality. Les gens signalent des expériences positives avec qualité, affirmant que les produits sont magnifiques,... Voir plus ; Delivery ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:tiktok.com/discover \"paper flower\" \"publications\"",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Arts and crafts ideas w paper",
+          "url": "https://notes.tiktok.com/discover/arts%20and%20crafts%20ideas%20w%20paper?region=au",
+          "extrait": "arts and crafts ideas with paper Flower · arts and crafts with markers and ... These tiny publications can showcase your thoughts, drawings, or stories ..."
+        },
+        {
+          "titre": "42 top Paper Crafts Out of Books ideas in 2026",
+          "url": "https://notes.tiktok.com/discover/paper%20crafts%20out%20of%20books?region=au",
+          "extrait": "Paper Flower Wall Art I love this ideathat uses ... Among the ideas, you can create a DIY Paper Flower ... These tiny publications can showcase your ..."
+        },
+        {
+          "titre": "37 top Square Paper Crafts No Glue ideas in 2026",
+          "url": "https://notes.tiktok.com/discover/square%20paper%20crafts%20no%20glue?region=au",
+          "extrait": "Could you do a diy paper flower? View 3 comments. Gabby2210 followers ... These tiny publications can showcase your thoughts, drawings, or stories ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:instagram.com flowrette fleurs papier reel",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Les fleurs en papier Flowrette : une jolie déco qui ne fane ...",
+          "url": "https://www.instagram.com/reel/Db8e_ZmIGbI/",
+          "extrait": "Les fleurs en papier Flowrette : une jolie déco qui ne fane jamais ✨ Retrouvez l'ensemble de la collection sur Flowrette.com."
+        },
+        {
+          "titre": "Nos délicates fleurs en papier 🌼🌸 À retrouver sur Flowrette.com",
+          "url": "https://www.instagram.com/reel/DdjWPymIA-4/",
+          "extrait": "Pas d'eau, zéro entretien, juste le plaisir de profiter des couleurs et de la beauté de vos fleurs, jour après jour. Découvrez nos bouquets sur flowrette.com"
+        },
+        {
+          "titre": "Parchment paper 🌸 Scissors 🌸 Flowrette pressed flowers 🌸 ...",
+          "url": "https://www.instagram.com/reel/C-0mGo8M-Ck/",
+          "extrait": "Flowrette pressed flowers Large transparent adhesive tape. STEPS: Cut a piece of baking paper, place strips of transparent tape on it, place the pressed ..."
+        }
+      ]
+    },
+    {
+      "requete": "marque page magnetique coeur site:decitre.fr",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Sounds of Life Tome 6 . Avec un marque-page ... - Decitre",
+          "url": "https://www.decitre.fr/livres/sounds-of-life-tome-6-9782382126172.html",
+          "extrait": "Sounds of Life Tome 6 . Avec un marque-page magnétique offert avec ce tome ! de Amu. Disponible à partir de 4,49 €. Livraison rapide chez Decitre."
+        },
+        {
+          "titre": "Aline Kukor : Livres de l'auteur - Page 4",
+          "url": "https://www.decitre.fr/auteur/4185153/undefined?p=4&srsltid=AY6E960LtlqrguqK8AEmYuCVzlxco7VKswulPsdVfjyjrZjT8EEdfJNb",
+          "extrait": "Avec un marque-page magnétique offert avec ce tome. Sounds of Life Tome 6. Avec un marque-page magnétique offert avec ce tome ! Amu. E-book. 4,49 € ..."
+        },
+        {
+          "titre": "Calendrier marque-page Chats. 1 photo avec citation par ...",
+          "url": "https://www.decitre.fr/livres/calendrier-marque-page-chats-9782383821281.html",
+          "extrait": "Calendrier marque-page Chats. 1 photo avec citation par semaine détachable, Edition 2023 de Editions 365. Disponible à partir de 5,99 €."
+        }
+      ]
+    },
+    {
+      "requete": "bague lecture site:fnac.com sans lampe",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Mon kit de lecture, carnet + bague + lampe",
+          "url": "https://www.fnac.com/a21746304/Collectif-Mon-kit-de-lecture",
+          "extrait": "Vous voilà prêts à lire n'importe où, n'importe quand ! Ce coffret contient : - 1 lampe LED. - 1 bague de lecture. - 1 carnet de lecture."
+        },
+        {
+          "titre": "3 avis sur Mon kit de lecture Collectif - Coffret",
+          "url": "https://www.fnac.com/Mon-kit-de-lecture/a21746304/avis",
+          "extrait": "Très satisfait de ce kit de lecture ! Il est à la fois pratique et agréable à utiliser. La lampe est idéale pour lire le soir sans déranger, la bague de lecture ..."
+        },
+        {
+          "titre": "Bague Bering 5691760 Femmes Arctic Symphony Taille 52 - Bijou",
+          "url": "https://www.fnac.com/mp52296896/Bague-Bering-5691760-Femmes-Arctic-Symphony-Taille-52/w-4",
+          "extrait": "Cette magnifique bague est disponible dans la taille 52, offrant un ajustement parfait pour un look élégant et raffiné. Fabriquée avec des matériaux de haute ..."
+        }
+      ]
+    },
+    {
+      "requete": "boite explosion site:rougier-ple.fr",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Boîte à photos surprise",
+          "url": "https://www.rougier-ple.fr/34520-boite-a-photos-surprise.html",
+          "extrait": "Nous avons la solution avec cette superbe boîte à explosion : grâce à son système d'ouverture en cascade, l'effet de surprise est garanti ! Un tutoriel ..."
+        }
+      ]
+    },
+    {
+      "requete": "kawaii-shop.fr avis trustpilot franceverif",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Avis de Kawaii Shop",
+          "url": "https://fr.trustpilot.com/review/kawaii-shop.fr",
+          "extrait": "Êtes-vous d'accord avec la note de 4 étoiles de Kawaii Shop ? Découvrez ce que 2 personnes ont écrit jusqu'à présent, et partagez votre ..."
+        }
+      ]
+    },
+    {
+      "requete": "latelierfrancais.net avis trustpilot franceverif",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Avis Trustpilot - Découvrez le pouvoir des avis clients",
+          "url": "https://fr.trustpilot.com/",
+          "extrait": "Les avis consommateurs nous passionnent. Découvrez les témoignages d'autres acheteurs en ligne. Lisez, écrivez et partagez dès à présent vos avis sur ..."
+        },
+        {
+          "titre": "L'Atelier Français | Concept Store à Vence - Créations ...",
+          "url": "https://latelierfrancais.net/fr/",
+          "extrait": "L'Atelier Français est un Concept Store de produits Made in France, éco-responsables et éthiques, situé à Vence sur la côte d'Azur !"
+        },
+        {
+          "titre": "www.atelierlete.com Reviews | Read Customer Service ...",
+          "url": "https://www.trustpilot.com/review/atelierlete.com",
+          "extrait": "Excellent. TrustScore 4.5 out of 5. 20 reviews. 5-star. 4-star."
+        }
+      ]
+    },
+    {
+      "requete": "site:instagram.com \"papercrush\" \"bouquet\"",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "artificial flowers bouquet tema bnw 🖤🤍✨ looks gorgeous ...",
+          "url": "https://www.instagram.com/p/DDRhXunhhrl/",
+          "extrait": "artificial flowers bouquet tema bnw ✨ looks gorgeous, isn't it? ... papercrush.mdn's profile picture papercrush.mdn. Video by papercrush ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:tiktok.com/discover \"book vase\" \"M publications\"",
+      "date": "2026-12-02",
+      "nombre_resultats": 0,
+      "sources": []
+    },
+    {
+      "requete": "site:tiktok.com/discover \"crochet coaster\" \"M publications\"",
+      "date": "2026-12-02",
+      "nombre_resultats": 0,
+      "sources": []
+    },
+    {
+      "requete": "maty.com Trustpilot franceverif avis",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Avis de MATY | Lisez les avis marchands de maty.com",
+          "url": "https://fr.trustpilot.com/review/maty.com",
+          "extrait": "Êtes-vous d'accord avec la note de 4 étoiles de MATY ? Découvrez ce que 1 220 personnes ont écrit jusqu'à présent, et partagez votre propre expérience."
+        },
+        {
+          "titre": "Avis Maty.com - site fiable - basé sur 127 critères",
+          "url": "https://franceverif.fr/fr/site/maty.com",
+          "extrait": "Est-ce que le site Maty.com est fiable ? Faites-vous votre avis et consultez la fiche de vérification France Verif avec plus de 127 critères analysés."
+        },
+        {
+          "titre": "Tous les avis clients pour maty.com | 6 sur 2457",
+          "url": "https://www.avis-verifies.com/avis-clients/maty.com?p=25i4i",
+          "extrait": "Choix. 699 avis mentionnent le choix, avec 92% d'avis positifs. ... MARIE FRANCE B. ... \"Grand choix, disponibilité des articles et livraison rapide. Coorespond ..."
+        }
+      ]
+    },
+    {
+      "requete": "decitre.fr Trustpilot franceverif avis",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Avis de Decitre | Lisez les avis marchands de www. ...",
+          "url": "https://fr.trustpilot.com/review/www.decitre.fr",
+          "extrait": "J'ai effectué une commande qui a été annulée sans explication. Par contre, l'autorisation de paiement sur Paypal, elle, n'a jamais été annulée."
+        }
+      ]
+    },
+    {
+      "requete": "site:tiktok.com/discover \"bague tournante\"",
+      "date": "2026-12-02",
+      "nombre_resultats": 6,
+      "sources": [
+        {
+          "titre": "Tourner La Bague Sur Les Doigts",
+          "url": "https://www.tiktok.com/discover/tourner-la-bague-sur-les-doigts",
+          "extrait": "Découvrez la bague tournante pour soulager l'anxiété avec style et confort. Un bijou à la fois chic et apaisant !"
+        },
+        {
+          "titre": "Tuto Ops Cosplay",
+          "url": "https://www.tiktok.com/discover/tuto-ops-cosplay",
+          "extrait": "Parfait pour les pièces démontables et le transport. La bague tournante. Idéal pour ouvrir ou fermer un objet (boîtier, mécanisme, artefact…). ⚙️ ..."
+        },
+        {
+          "titre": "Bmw 530d Berlina Serie 5",
+          "url": "https://www.tiktok.com/discover/bmw-530d-berlina-serie-5",
+          "extrait": "Pneus à prévoir, bague tournante volant, phares terne… vendu en l'état. CarPlay / Android auto, radars avant et arrière, allumage automatique phares ..."
+        }
+      ]
+    },
+    {
+      "requete": "bague tournante Action Lidl Gifi Decathlon",
+      "date": "2026-12-02",
+      "nombre_resultats": 9,
+      "sources": [
+        {
+          "titre": "DIRECT ACTION Collection",
+          "url": "https://www.decathlon.fr/brands/direct-action",
+          "extrait": "DIRECT ACTION chez Decathlon : découvrez notre sélection de vêtements et d'équipements haute performance pour tous les sportifs."
+        },
+        {
+          "titre": "Bague rotative AFFIX",
+          "url": "https://www.decathlon.fr/p/mp/bague-rotative-affix/f9fd56a7-6dbe-420a-8080-458fddb4d59e/novar",
+          "extrait": "Anneau de rotor léger CNC de très haute qualité pour les rotors Affix KHE. Specifications: Marque : Affix; Matériau : aluminium 7005; Usiné CNC (tourné) ..."
+        },
+        {
+          "titre": "Action France: petits prix, grands sourires | Action FR",
+          "url": "https://www.action.com/fr-fr/",
+          "extrait": "Plus de 6000 produits dans la décoration, le nettoyage, les sports, les soins, les animaux domestiques et plus ✓ Moins cher que prévu ✓ Toujours à ..."
+        }
+      ]
+    },
+    {
+      "requete": "site:instagram.com/reel \"bague tournante\"",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Découvrez notre bague anti-stress en acier inoxydable",
+          "url": "https://www.instagram.com/reel/DJbPFIGNO3R/",
+          "extrait": "✨ Bague Tournante Anti-Stress Fleur Dorée & Zirconiums – prix : 10€ Description · Bague Anti-Stress Rotative FÉLICIA – Trèfle Porte ..."
+        }
+      ]
+    },
+    {
+      "requete": "rougier-ple.fr franceverif",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Avis de Rougier & Plé Graphigro",
+          "url": "https://fr.trustpilot.com/review/rougier-ple.fr",
+          "extrait": "Livraison en mains propres sympathique, avec un appel téléphonique courtois 2 minutes avant. Malheureusement la palette en porcelaine est en mille morceaux !"
+        },
+        {
+          "titre": "Site marchand Rougier & Plé : 92 % de clients satisfaits",
+          "url": "https://blog.rougier-ple.fr/beaux-arts/site-marchand-rougier-ple-92-pourcent-clients-satisfaits",
+          "extrait": "Rougier & Plé obtient la certification Bizrate : 92 % de clients satisfaits sur son site marchand. Une boutique en ligne fiable et reconnue."
+        },
+        {
+          "titre": "FAQ",
+          "url": "https://www.rougier-ple.fr/module/faqs/display?fc=module",
+          "extrait": "Comment est effectué le remboursement ? Le remboursement est réalisé sur le mode de paiement initial. Pour tout paiement effectué avec une carte cadeau, le ..."
+        }
+      ]
+    },
+    {
+      "requete": "lavantgardiste.com franceverif",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "Avis Lavantgardiste.com - site fiable - basé sur 127 critères",
+          "url": "https://franceverif.fr/fr/site/lavantgardiste.com",
+          "extrait": "lavantgardiste.com. Ce site est évalué comme fiable par les IA de France Verif ... Comment ça marche ? Contact support utilisateurs. support@franceverif.fr."
+        },
+        {
+          "titre": "Avis de L'AVANT GARDISTE",
+          "url": "https://fr.trustpilot.com/review/www.lavantgardiste.com",
+          "extrait": "Coordonnées de contact. France. www.lavantgardiste.com. 4,4. Excellent. TrustScore 4.5 sur 5. 667 avis. 5 étoiles. 4 étoiles. 3 étoiles. 2 étoiles. 1 étoile ..."
+        },
+        {
+          "titre": "L'Avant Gardiste : des cadeaux qui sortent de l'ordinaire",
+          "url": "https://www.lavantgardiste.com/",
+          "extrait": "La marque qui remplace les cadeaux sans émotion. Des idées cadeaux originales, drôles et insolites pour ceux qui refusent d'offrir par défaut."
+        }
+      ]
+    },
+    {
+      "requete": "papercrush.fr mentions legales papercrush GmbH",
+      "date": "2026-12-02",
+      "nombre_resultats": 10,
+      "sources": [
+        {
+          "titre": "papercrush",
+          "url": "https://www.amazon.fr/stores/papercrush/page/C8CFF4E5-F46F-4665-A22E-CB36CE81151A",
+          "extrait": "Cartes pop-up de papercrush. Découvrez des cartes de vœux 3D fabriquées à la main pour toutes les occasions : anniversaire, mariage, anniversaire de ..."
+        },
+        {
+          "titre": "Was ist eine Pop-Up Karte? Definition, Formate, Sortiment",
+          "url": "https://papercrush.fr/pages/was-ist-eine-pop-up-karte",
+          "extrait": "Mentions légales · Protection des données · Conditions générales de vente ... © 2026 papercrush GmbH. S'ouvre dans une nouvelle fenêtre. REVIEWS.io. 4,8 ..."
+        },
+        {
+          "titre": "Offres de cartes pop-up et stock restant | papier écrasé – Page 4",
+          "url": "https://papercrush.fr/collections/reduzierte-karten?page=4",
+          "extrait": "Choisissez 5 papercrushes et ne payez que 29 € – y compris l'expédition à votre domicile (en Allemagne). Cette offre s'applique à toutes les cartes répertoriées ..."
+        }
+      ]
+    }
+  ],
+  "meta_appels": 28,
+  "meta_series": [
+    {
+      "annonces_uniques": 483,
+      "journal": [
+        {
+          "term": "portefeuille magique",
+          "pages": 2,
+          "received": 17,
+          "truncated": false
+        },
+        {
+          "term": "bague lecture",
+          "pages": 2,
+          "received": 22,
+          "truncated": false
+        },
+        {
+          "term": "marque page",
+          "pages": 2,
+          "received": 400,
+          "truncated": true
+        },
+        {
+          "term": "vase livre",
+          "pages": 2,
+          "received": 17,
+          "truncated": false
+        },
+        {
+          "term": "vase pliable",
+          "pages": 1,
+          "received": 0,
+          "truncated": false
+        },
+        {
+          "term": "boite explosion",
+          "pages": 2,
+          "received": 1,
+          "truncated": false
+        },
+        {
+          "term": "papillon magique",
+          "pages": 2,
+          "received": 5,
+          "truncated": false
+        },
+        {
+          "term": "dessous verre fleur",
+          "pages": 2,
+          "received": 8,
+          "truncated": false
+        },
+        {
+          "term": "sablier liquide",
+          "pages": 1,
+          "received": 0,
+          "truncated": false
+        },
+        {
+          "term": "fleur crochet",
+          "pages": 2,
+          "received": 11,
+          "truncated": false
+        },
+        {
+          "term": "carte pop up",
+          "pages": 2,
+          "received": 4,
+          "truncated": false
+        },
+        {
+          "term": "bague tournante",
+          "pages": 1,
+          "received": 0,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "annonces_uniques": 40,
+      "journal": [
+        {
+          "term": "papercrush",
+          "pages": 1,
+          "received": 0,
+          "truncated": false
+        },
+        {
+          "term": "Jaimie Jacobs",
+          "pages": 1,
+          "received": 0,
+          "truncated": false
+        },
+        {
+          "term": "Magic wallet",
+          "pages": 1,
+          "received": 0,
+          "truncated": false
+        },
+        {
+          "term": "carte fleur",
+          "pages": 2,
+          "received": 33,
+          "truncated": false
+        },
+        {
+          "term": "bouquet papier",
+          "pages": 2,
+          "received": 7,
+          "truncated": false
+        }
+      ]
+    }
+  ],
+  "meta_annonces_citees": [
+    {
+      "id": "2799041440467488",
+      "page": "TaGravure ",
+      "debut": "2026-10-01",
+      "url": "https://www.facebook.com/ads/library/?id=2799041440467488",
+      "texte_court": "🎁 Tu cherches un cadeau pour une grande lectrice (ou pour toi 😏) ? Cette bague de lecture en bois, personnalisée avec un prénom ou une citation, fait mouche à chaque fois. Et si tu en prends deux, -40 % sur la 2e  📚✨"
+    },
+    {
+      "id": "1257167719558600",
+      "page": "Lunesouri",
+      "debut": "2026-01-26",
+      "url": "https://www.facebook.com/ads/library/?id=1257167719558600",
+      "texte_court": "Laissez l'amour prendre vie en 3D ! 💌✨ Cette carte pop-up artisanale révèle une scène magique : un couple dansant sous un arbre en forme de cœur. Idéale pour un anniversaire, la Saint-Valentin ou un anniversaire de mariage. Un message personnel se déplie pour en faire un souvenir précieux et plein d'amour. Prêt(e) à surprendre votre moitié ? Cliquez pour dévoiler un moment inoubliable ! 🎁💖 #CadeauRomantique #CartePopUp3D #SurpriseAmoureuse"
+    },
+    {
+      "id": "1314769974107020",
+      "page": "Flowrette.com",
+      "debut": "2026-07-11",
+      "url": "https://www.facebook.com/ads/library/?id=1314769974107020",
+      "texte_court": "Et si vous deveniez votre propre fleuriste ? 🌸\nPendant les soldes, notre bar à fleurs est à prix doux ! C'est le moment idéal pour composer le bouquet de vos rêves. Mélangez les styles : bottes de fleurs séchées, délicates créations en papier ou tiges artificielles bluffantes... laissez parler votre créativité ! ✨\nPlus vous en prenez, plus le prix baisse :\n🌿 À l'unité/botte = -10%\n🌿 Par 3 = -15%\n🌿 Par 5 = -20%\n(Et on vous fait même -10% sur nos jolis vases pour sublimer le tout !). Prêt(e) à fleurir votre maison ? 👇"
+    },
+    {
+      "id": "1932505117407743",
+      "page": "Flowrette.com",
+      "debut": "2026-06-24",
+      "url": "https://www.facebook.com/ads/library/?id=1932505117407743",
+      "texte_court": "Et si vous deveniez votre propre fleuriste ? 🌸\nPendant les soldes, notre bar à fleurs est à prix doux ! C'est le moment idéal pour composer le bouquet de vos rêves. Mélangez les styles : bottes de fleurs séchées, délicates créations en papier ou tiges artificielles bluffantes... laissez parler votre créativité ! ✨\nPlus vous en prenez, plus le prix baisse :\n🌿 À l'unité/botte = -10%\n🌿 Par 3 = -15%\n🌿 Par 5 = -20%\n(Et on vous fait même -10% sur nos jolis vases pour sublimer le tout !). Prêt(e) à fleurir votre maison ? 👇"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.pylones.com/fr/deco-maison/1378-cadeau-design-sablier-liquide-liquid-timer-bleu.html",
+      "date": "2026-12-02",
+      "http": 403,
+      "url_finale": null,
+      "erreur": null
+    },
+    {
+      "url": "https://papercrush.fr/collections/pop-up-karten-blumen",
+      "date": "2026-12-02",
+      "http": 200,
+      "url_finale": "https://papercrush.fr/collections/pop-up-karten-blumen",
+      "erreur": null
+    },
+    {
+      "url": "https://www.jaimiejacobs.fr/collections/magic-wallets-with-coin-pocket",
+      "date": "2026-12-02",
+      "http": 200,
+      "url_finale": "https://www.jaimiejacobs.fr/collections/magic-wallets-with-coin-pocket",
+      "erreur": null
+    },
+    {
+      "url": "https://fr.trustpilot.com/review/pylones.com",
+      "date": "2026-12-02",
+      "http": 200,
+      "url_finale": "https://fr.trustpilot.com/review/pylones.com",
+      "erreur": null
+    },
+    {
+      "url": "https://fr.trustpilot.com/review/papercrush.de",
+      "date": "2026-12-02",
+      "http": 200,
+      "url_finale": "https://fr.trustpilot.com/review/papercrush.de",
+      "erreur": null
+    },
+    {
+      "url": "https://fr.trustpilot.com/review/jaimiejacobs.com",
+      "date": "2026-12-02",
+      "http": 404,
+      "url_finale": null,
+      "erreur": null
+    },
+    {
+      "url": "https://fr.trustpilot.com/review/jaimiejacobswallets.com",
+      "date": "2026-12-02",
+      "http": 200,
+      "url_finale": "https://fr.trustpilot.com/review/jaimiejacobswallets.com",
+      "erreur": null
+    },
+    {
+      "url": "https://fr.trustpilot.com/review/lavantgardiste.com",
+      "date": "2026-12-02",
+      "http": 200,
+      "url_finale": "https://fr.trustpilot.com/review/www.lavantgardiste.com",
+      "erreur": null
+    },
+    {
+      "url": "https://fr.trustpilot.com/review/rougier-ple.fr",
+      "date": "2026-12-02",
+      "http": 200,
+      "url_finale": "https://fr.trustpilot.com/review/rougier-ple.fr",
+      "erreur": null
+    },
+    {
+      "url": "https://fr.trustpilot.com/review/creavea.com",
+      "date": "2026-12-02",
+      "http": 200,
+      "url_finale": "https://fr.trustpilot.com/review/creavea.com",
+      "erreur": null
+    },
+    {
+      "url": "https://www.kawaii-shop.fr/deco-kawaii/lot-3-bouquets-dessous-de-verre-au-crochet/",
+      "date": "2026-12-02",
+      "http": 403,
+      "url_finale": null,
+      "erreur": null
+    },
+    {
+      "url": "https://www.lavantgardiste.com/products/vase-en-ceramique-bibliophile",
+      "date": "2026-12-02",
+      "http": 200,
+      "url_finale": "https://www.lavantgardiste.com/products/vase-en-ceramique-bibliophile",
+      "erreur": null
+    },
+    {
+      "url": "https://www.decitre.fr/livres/ma-pause-lecture-chill-9782412110225.html",
+      "date": "2026-12-02",
+      "http": 403,
+      "url_finale": null,
+      "erreur": null
+    },
+    {
+      "url": "https://latelierfrancais.net/fr/decoration/1171-vase-pliable-en-carton-rond-.html",
+      "date": "2026-12-02",
+      "http": 200,
+      "url_finale": "https://latelierfrancais.net/fr/decoration/1171-vase-pliable-en-carton-rond-.html",
+      "erreur": null
+    },
+    {
+      "url": "https://www.gifi.fr/maison/table-et-cuisine/preparation-culinaire/minuteur-et-balance-de-cuisine/sablier-liquide-h122x65cm/000000000000621660.html",
+      "date": "2026-12-02",
+      "http": 200,
+      "url_finale": "https://www.gifi.fr/maison/table-et-cuisine/preparation-culinaire/minuteur-et-balance-de-cuisine/sablier-liquide-h122x65cm/000000000000621660.html",
+      "erreur": null
+    },
+    {
+      "url": "https://www.gifi.fr/meuble-et-deco/decoration/objet-deco/vase-et-deco-florale/vase-ceramique-forme-livre-sweet-book-of-memories-blanc-et-noir-15x4xh20cm/000000000000646061.html",
+      "date": "2026-12-02",
+      "http": 200,
+      "url_finale": "https://www.gifi.fr/meuble-et-deco/decoration/objet-deco/vase-et-deco-florale/",
+      "erreur": null
+    },
+    {
+      "url": "https://papercrush.fr/products/rosen-pop-up-blumenstrauss",
+      "date": "2026-12-02",
+      "http": 200,
+      "url_finale": "https://papercrush.fr/products/rosen-pop-up-blumenstrauss",
+      "erreur": null
+    },
+    {
+      "url": "https://papercrush.fr/policies/legal-notice",
+      "date": "2026-12-02",
+      "http": 200,
+      "url_finale": "https://papercrush.fr/policies/legal-notice",
+      "erreur": null
+    },
+    {
+      "url": "https://www.jaimiejacobs.fr/policies/legal-notice",
+      "date": "2026-12-02",
+      "http": 200,
+      "url_finale": "https://www.jaimiejacobs.fr/policies/legal-notice",
+      "erreur": null
+    },
+    {
+      "url": "https://fr.trustpilot.com/review/flowrette.com",
+      "date": "2026-12-02",
+      "http": 200,
+      "url_finale": "https://fr.trustpilot.com/review/flowrette.com",
+      "erreur": null
+    },
+    {
+      "url": "https://flowrette.com/products/rose-queen-papier-fuchsia",
+      "date": "2026-12-02",
+      "http": 200,
+      "url_finale": "https://flowrette.com/products/rose-queen-papier-fuchsia",
+      "erreur": null
+    },
+    {
+      "url": "https://www.rougier-ple.fr/34520-boite-a-photos-surprise.html",
+      "date": "2026-12-02",
+      "http": 200,
+      "url_finale": "https://www.rougier-ple.fr/34520-boite-a-photos-surprise.html",
+      "erreur": null
+    },
+    {
+      "url": "https://www.maty.com/Bijoux/0239658/bague-tournante-acier-gris.html",
+      "date": "2026-12-02",
+      "http": 403,
+      "url_finale": null,
+      "erreur": null
+    },
+    {
+      "url": "https://fr.trustpilot.com/review/maty.com",
+      "date": "2026-12-02",
+      "http": 200,
+      "url_finale": "https://fr.trustpilot.com/review/maty.com",
+      "erreur": null
+    },
+    {
+      "url": "https://fr.trustpilot.com/review/decitre.fr",
+      "date": "2026-12-02",
+      "http": 200,
+      "url_finale": "https://fr.trustpilot.com/review/www.decitre.fr",
+      "erreur": null
+    }
+  ],
+  "undercart_appels": 0,
+  "aliexpress_nouvelles_tentatives": 0,
+  "statistiques_sociales_natives_verifiees": false,
+  "references": {
+    "p1": "https://papercrush.fr/products/rosen-pop-up-blumenstrauss",
+    "p2": "https://www.jaimiejacobs.fr/collections/magic-wallets-with-coin-pocket",
+    "p3": "https://latelierfrancais.net/fr/decoration/1171-vase-pliable-en-carton-rond-.html",
+    "p4": "https://www.kawaii-shop.fr/deco-kawaii/lot-3-bouquets-dessous-de-verre-au-crochet/",
+    "p5": "https://www.rougier-ple.fr/34520-boite-a-photos-surprise.html",
+    "p6": "https://www.lavantgardiste.com/products/vase-en-ceramique-bibliophile",
+    "p7": "https://www.pylones.com/fr/deco-maison/1378-cadeau-design-sablier-liquide-liquid-timer-bleu.html",
+    "p8": "https://flowrette.com/products/rose-queen-papier-fuchsia",
+    "p9": "https://www.decitre.fr/livres/ma-pause-lecture-chill-9782412110225.html",
+    "p10": "https://www.maty.com/Bijoux/0239658/bague-tournante-acier-gris.html",
+    "r1": "https://fr.trustpilot.com/review/papercrush.de",
+    "r2": "https://fr.trustpilot.com/review/jaimiejacobswallets.com",
+    "r4": "https://fr.trustpilot.com/review/kawaii-shop.fr",
+    "r5": "https://fr.trustpilot.com/review/rougier-ple.fr",
+    "r6": "https://fr.trustpilot.com/review/lavantgardiste.com",
+    "r7": "https://fr.trustpilot.com/review/pylones.com",
+    "r8": "https://fr.trustpilot.com/review/flowrette.com",
+    "r9": "https://fr.trustpilot.com/review/decitre.fr",
+    "r10": "https://fr.trustpilot.com/review/maty.com",
+    "v1": "https://www.tiktok.com/discover/3d-pop-up-flower-card",
+    "v2": "https://www.tiktok.com/discover/magic-wallet-how-it-works",
+    "v3": "https://www.tiktok.com/discover/how-to-make-a-paper-vase",
+    "v4": "https://www.tiktok.com/discover/crochet-flower-coaster-beginner",
+    "v5": "https://www.tiktok.com/discover/idee-cadeau-boite-explosion",
+    "v6": "https://www.tiktok.com/discover/tuto-pliage-livre-vase",
+    "v7": "https://www.tiktok.com/discover/liquid-timer-tutorial",
+    "v8": "https://www.instagram.com/reel/Db8e_ZmIGbI/",
+    "v9": "https://www.tiktok.com/discover/comment-utiliser-une-bague-de-lecture",
+    "v10": "https://www.tiktok.com/discover/tourner-la-bague-sur-les-doigts",
+    "d1": "https://www.gifi.fr/maison/table-et-cuisine/preparation-culinaire/minuteur-et-balance-de-cuisine/sablier-liquide-h122x65cm/000000000000621660.html",
+    "d2": "https://www.gifi.fr/meuble-et-deco/decoration/objet-deco/vase-et-deco-florale/vase-ceramique-forme-livre-sweet-book-of-memories-blanc-et-noir-15x4xh20cm/000000000000646061.html",
+    "d3": "https://www.action.com/fr-fr/p/3217308/kit-vase-diy/",
+    "d4": "https://www.action.com/fr-fr/p/3214043/sous-verres-avec-support/"
+  }
+}
