@@ -311,3 +311,5 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 - Reste : enregistrer l'aperçu (décision de l'utilisateur), langue principale en français, format « 24,90 € »,
   vraies photos et vidéo après l'échantillon, mesures, livraison, pages légales, e-mail de contact.
 - Tâche 13 de Codex (priorité 7) : relecture juridique de tous les textes de l'aperçu.
+### 03/12/2026 — Codex : cache-espace, défauts et sécurité (tâche 09)
+- `docs/codex/CACHE_ESPACE_09.md` : plaintes datées, notices constructeur, exemples d'airbag central et FAQ ; compatibilité des références A/C non validée, aucune promesse « universel » ou « compatible airbags » ; 35 recherches Serper et 5 appels Arctic Shift, sans achat ni publication commerciale.
