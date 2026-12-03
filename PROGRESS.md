@@ -348,3 +348,6 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   **Rien n'a été généré ni facturé.** À faire par l'utilisateur : recharger le crédit fal.ai (le plus petit montant).
 - Hors de portée de Claude (connexion et paiement de l'utilisateur) : enregistrer l'aperçu Shopify, commander
   l'échantillon A + C.
+
+### 03/12/2026 — Codex : conditions fal.ai et kie.ai (tâche 08)
+- `docs/codex/PAIEMENT_SECONDE_08.md` : recharge, crédits, remboursements, confidentialité séparée des entrées/sorties et limites de non-entraînement ; fal acceptable avec réserves, kie risqué ; 17 avis Trustpilot lus, 31 recherches Serper, 3 recherches web et 2 appels Arctic Shift. Aucun compte, paiement ou génération ; blocage 403 de kie signalé.
