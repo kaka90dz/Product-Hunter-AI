@@ -298,3 +298,16 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   (L121-4, 7°), chiffres invérifiables, cadeaux à valeur gonflée, faux média, fenêtres qui couvrent la page.
 - Proposition : 2 lots (2 voitures) à 39,90 €, reste estimé ≈ 22 € par commande 🔶 ; point faible = délai AliExpress.
 - Tâche 12 de Codex recentrée (complémentaire) : avis négatifs + pages de règles de ces boutiques.
+
+## 03/12/2026 — Aperçu Carnestly : design « vendeur » (`docs/boutique/06_DESIGN_APERCU.md`)
+- Aperçu Shopify créé avec l'accord de l'utilisateur (non enregistré, protégé par mot de passe, rien de publié).
+- Design « Le trou noir » : blanc / noir / un accent orange brûlé, titres Archivo Black, boutons en pilule,
+  bandeau « Service client en français · 14 jours pour changer d'avis ».
+- Accueil = page d'achat : accroche « Fin du trou noir. », bloc d'achat avec choix 1 lot 24,90 € / 2 lots 39,90 €
+  (économie calculée sur nos prix, pas de prix barré), 4 garanties vraies, « Ce qu'il avale. », « En 3 gestes. »,
+  « Sans ou avec. », FAQ des peurs (pas de réponse airbag), dernier appel. Page produit enrichie pareil.
+- Vérifié : captures téléphone et ordinateur ; test d'ajout au panier (2 lots → 39,90 €, panier en français),
+  panier vidé, aucune commande.
+- Reste : enregistrer l'aperçu (décision de l'utilisateur), langue principale en français, format « 24,90 € »,
+  vraies photos et vidéo après l'échantillon, mesures, livraison, pages légales, e-mail de contact.
+- Tâche 13 de Codex (priorité 7) : relecture juridique de tous les textes de l'aperçu.

@@ -15,6 +15,7 @@
 | 10 — Sons libres de droits + relecture juridique des 3 scripts | ⏳ À faire (priorité 3) | — |
 | 11 — Boutique : médiateur, pages légales, DSers, prix Shopify en euros | ⏳ À faire (priorité 5) | — |
 | 12 — Boutiques modèles : avis négatifs + pages de règles | ⏳ À faire (priorité 6) | — |
+| 13 — Relecture juridique des textes de l'aperçu Carnestly | ⏳ À faire (priorité 7) | — |
 
 ## Consigne « Fais les tâches en attente » (prompt universel)
 Quand l'utilisateur écrit seulement « Fais les tâches en attente » (ou mentionne `@codex` avec cette phrase) :
@@ -271,3 +272,24 @@ complémentaire** : ce que Claude ne regarde pas.
 **Livrable.** `docs/codex/BOUTIQUES_AVIS_12.md`, une ligne dans `PROGRESS.md`, branche `codex/boutiques-12`, pull
 request. Serper : 40 requêtes maximum. Ne crée aucun compte, n'achète rien, ne laisse aucun avis. Si une page renvoie
 403/429 ou une vérification anti-robot : note-le et passe à la suivante.
+
+## Tâche 13 — Relecture juridique des textes de l'aperçu Carnestly (03/12/2026, priorité 7)
+
+**Contexte.** Claude a construit l'aperçu de la boutique (design « Le trou noir ») et a écrit **tous les textes
+affichés** dans `docs/boutique/06_DESIGN_APERCU.md` §4 (à lire d'abord). L'aperçu est protégé par mot de passe : tu
+n'as pas besoin de le voir, ne cherche pas son adresse. **Ta part, complémentaire** : Claude a construit, toi tu
+contrôles.
+1. Pour **chaque phrase** du §4 : est-elle une promesse vérifiable ? Classe-la ✅ (vraie quel que soit le fournisseur),
+   🔶 (à confirmer avec l'échantillon ou le fournisseur) ou ❌ (risquée : à reformuler). Pour chaque ❌, propose une
+   phrase de remplacement.
+2. Vérifie sur Légifrance / economie.gouv.fr / DGCCRF (lien + date) : le « 9,90 € d'économie par rapport à 2 × 1 lot »
+   (réduction de prix ou simple prix dégressif ?), « 14 jours pour changer d'avis » (droit de rétractation :
+   point de départ, qui paie le retour, ce qui doit être écrit), « Paiement sécurisé », « Livraison avec numéro de
+   suivi ».
+3. Liste des **informations obligatoires avant l'achat** pour une vente en ligne en France (identité du vendeur,
+   prix TTC, frais et délai de livraison, rétractation, garantie légale de conformité, médiateur…) et dis
+   lesquelles manquent dans le §4 et le §3 du doc 06.
+
+**Livrable.** `docs/codex/RELECTURE_APERCU_13.md`, une ligne dans `PROGRESS.md`, branche `codex/apercu-13`, pull
+request. Serper : 20 requêtes maximum. Ne modifie aucun autre fichier, n'achète rien, ne crée aucun compte.
+
