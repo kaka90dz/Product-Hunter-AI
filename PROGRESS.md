@@ -329,3 +329,11 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 ### 2026-12-03 — Codex : vidéo IA 07 et campagne organique
 
 - [Conditions et étiquetage](docs/codex/OUTILS_VIDEO_07.md), [complément Reddit](docs/codex/REDDIT_AI_UGC.md) et [plan de campagne 100 % IA, uniquement organique](docs/codex/PLAN_ORGANIQUE_100IA.md) à la demande de l’utilisateur : formats, variantes et mesure pour Carnestly, sans faux témoignage ni preuve générée. 68 recherches Serper, 22 appels Arctic Shift ; conditions de paiement/confidentialité Kling et lecture intégrale EUR-Lex incomplètes. Mise à jour Meta du 02/12 documentée. Aucune génération, dépense ou publication.
+
+## 03/12/2026 — Claude : relecture et fusion des PR #5 et #6 de Codex, croisement avec l'aperçu
+- PR #6 (tâche 09) et PR #5 (tâches 04, 06, 07 + plan organique 100 % IA) relues : seulement `docs/codex/` et
+  `PROGRESS.md`, ajouts uniquement, aucun secret ni consigne suspecte → fusionnées (conflit de `PROGRESS.md` résolu
+  en gardant les deux textes).
+- Tâche 09 appliquée à l'aperçu : promesses absolues retirées, pose « sans forcer », boucle de ceinture libre,
+  question airbag prudente ; jamais « universel » ni « compatible airbags » (doc 06 §5).
+- Prochaine tâche Codex : 08 (conditions fal.ai / kie.ai), désormais priorité 1.

@@ -6,12 +6,12 @@
 | 01 — Recherche complémentaire | ✅ Fait | #1 fusionnée |
 | 02 — Recherche indépendante | ✅ Fait | #2 fusionnée par Claude (03/12) |
 | 03 — Produits format Wistful Paws | ✅ Fait | #3 fusionnée |
-| 04 — Sécurité Ootto + skills en français | ⏸ En pause (priorité 4, faible) | — |
+| 04 — Sécurité Ootto + skills en français | ✅ Fait (commencé avant la pause) | #5 fusionnée par Claude (03/12) |
 | 05 — Sécurité collections de skills | ✅ Fait | #4 fusionnée |
-| 06 — Produits vendus avec des vidéos 100 % IA (comptes) | ⏸ En pause (produit choisi le 03/12) | — |
-| 07 — Étiquetage IA + avis « main + objet » | ⏳ À faire (priorité 4) | — |
-| 08 — Conditions de fal.ai et kie.ai (paiement à la seconde) | ⏳ À faire (priorité 2) | — |
-| 09 — Cache-espace : défauts, plaintes, airbag, compatibilité | ⏳ À faire (**priorité 1**) | — |
+| 06 — Produits vendus avec des vidéos 100 % IA (comptes) | ✅ Fait, partiel (arrêté à la pause) | #5 fusionnée par Claude (03/12) |
+| 07 — Étiquetage IA + avis « main + objet » | ✅ Fait (+ plan organique 100 % IA) | #5 fusionnée par Claude (03/12) |
+| 08 — Conditions de fal.ai et kie.ai (paiement à la seconde) | ⏳ À faire (**priorité 1**) | — |
+| 09 — Cache-espace : défauts, plaintes, airbag, compatibilité | ✅ Fait | #6 fusionnée par Claude (03/12) |
 | 10 — Sons libres de droits + relecture juridique des 3 scripts | ⏳ À faire (priorité 3) | — |
 | 11 — Boutique : médiateur, pages légales, DSers, prix Shopify en euros | ⏳ À faire (priorité 5) | — |
 | 12 — Boutiques modèles : avis négatifs + pages de règles | ⏳ À faire (priorité 6) | — |
