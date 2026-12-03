@@ -298,3 +298,6 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   (L121-4, 7°), chiffres invérifiables, cadeaux à valeur gonflée, faux média, fenêtres qui couvrent la page.
 - Proposition : 2 lots (2 voitures) à 39,90 €, reste estimé ≈ 22 € par commande 🔶 ; point faible = délai AliExpress.
 - Tâche 12 de Codex recentrée (complémentaire) : avis négatifs + pages de règles de ces boutiques.
+
+### 03/12/2026 — Codex : cache-espace, défauts et sécurité (tâche 09)
+- `docs/codex/CACHE_ESPACE_09.md` : plaintes datées, notices constructeur, exemples d'airbag central et FAQ ; compatibilité des références A/C non validée, aucune promesse « universel » ou « compatible airbags » ; 35 recherches Serper et 5 appels Arctic Shift, sans achat ni publication commerciale.
