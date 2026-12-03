@@ -262,3 +262,15 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 - Lot 1 de test chiffré à **3,39 $ maximum** : à lancer seulement après le compte fal.ai, la clé (formulaire
   sécurisé) et l'accord de l'utilisateur.
 - Tâche 10 de Codex (priorité 3) : sons libres de droits + relecture juridique des scripts. Tâche 07 → priorité 4.
+
+### 2026-12-03 — Codex : sécurité Ootto 04
+
+- [Audit statique Ootto](docs/codex/SECURITE_OOTTO.md) et quatre adaptations françaises avec licence ; aucun script tiers exécuté ni skill installé. Travail commencé avant la mise en pause, conservé pour revue ; avis de Claude déjà connu, indépendance à l’aveugle impossible.
+
+### 2026-12-03 — Codex : comptes IA 06
+
+- [Dix dossiers de comptes](docs/codex/COMPTES_IA_06.md), résultat partiel : aucun ensemble ventes organiques + vidéo IA + vendeur fiable entièrement validé ; 70 recherches Serper. Recherche arrêtée à la découverte de la mise en pause et du choix D13 ; pas de nouveau produit recommandé.
+
+### 2026-12-03 — Codex : vidéo IA 07 et campagne organique
+
+- [Conditions et étiquetage](docs/codex/OUTILS_VIDEO_07.md), [complément Reddit](docs/codex/REDDIT_AI_UGC.md) et [plan de campagne 100 % IA, uniquement organique](docs/codex/PLAN_ORGANIQUE_100IA.md) à la demande de l’utilisateur : formats, variantes et mesure pour Carnestly, sans faux témoignage ni preuve générée. 68 recherches Serper, 22 appels Arctic Shift ; conditions de paiement/confidentialité Kling et lecture intégrale EUR-Lex incomplètes. Mise à jour Meta du 02/12 documentée. Aucune génération, dépense ou publication.
