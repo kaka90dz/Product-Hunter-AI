@@ -71,19 +71,22 @@ accidents », pas de chiffre de sécurité sans source.
 **Images de départ** (modèle d'image « nano-banana/edit » sur fal.ai, 0,0398 $ l'image ✅) :
 - **I1 — le trou** : *Top-down close-up photo taken with a smartphone, inside a modern compact car: the narrow gap
   between the black fabric driver seat and the black plastic center console. A smartphone rests on the edge of the
-  console, next to the gap. Natural daylight from the side window, slight grain, no logos, no text, no brand.*
+  console, next to the gap. Natural daylight from the side window, slight grain, no logos, no text, no brand.
+  Vertical 9:16 format.*
+- **I1b — le trou vide** (pour la main, V2) : même consigne que I1, en remplaçant la phrase du téléphone par *Nothing
+  rests on the console.*
 - **I2 — le produit en place** (2 images données : I1 + photo du fournisseur) : *Insert the black seat gap filler
   from image 2 into the gap of image 1. Keep its exact shape, size, stitching and color. The seat belt buckle stays
-  visible and accessible. No logos, no text.*
+  visible and accessible. No logos, no text. Vertical 9:16 format.*
 - **I3 — le conducteur** : *Smartphone photo from the passenger seat of a modern compact car: a driver's hands in a
   burgundy sweater with a black watch on the steering wheel, road blurred through the windshield, black center
-  console, no face visible, no logos, no text.*
+  console, no face visible, no logos, no text. Vertical 9:16 format.*
 
 **Vidéos** (image → vidéo, 5 s, sans son généré : les bruitages sont ajoutés au montage) :
 - **V1 (script 1, plans 1–4)**, depuis I1 : *The smartphone slowly slides off the edge of the console and falls into
   the gap between the seat and the console, disappearing. Static camera, handheld feel, natural light.* (puis la même
   consigne avec « car keys », « a single french fry », « a paper parking ticket »).
-- **V2 (script 1, plan 5)**, depuis I1 sans téléphone : *A hand in a burgundy sweater pushes into the narrow gap up to
+- **V2 (script 1, plan 5)**, depuis I1b : *A hand in a burgundy sweater pushes into the narrow gap up to
   the wrist, fingers wiggling, searching. Static camera, parked car.*
 - **V3 (script 3, plans 1–2)**, depuis I3 : *The phone slides off the console into the gap; the driver's right hand
   leaves the steering wheel and moves down toward the gap.*
