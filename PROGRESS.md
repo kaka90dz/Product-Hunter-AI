@@ -148,3 +148,7 @@ local, test OK). Surtout des consignes Markdown + beaucoup de publicité pour oo
 recherche), comment-responder (messages privés via service tiers). 8 skills utiles copiés dans `.claude/skills/`.
 Reel Analyzer = modèle d'analyse ; il faut le fichier vidéo (Instagram bloqué et téléchargement automatique non
 autorisé) → l'utilisateur envoie des enregistrements d'écran, découpe en images avec ffmpeg.
+
+### 2026-12-02 — Codex : recherche produit 03
+
+- [Recherche format Wistful Paws](docs/codex/RECHERCHE_CODEX_03.md) : dix familles comparées et notées, preuves datées et idées de gestes réels ; bouquet pop-up et portefeuille à élastiques à approfondir, aucun lancement validé. 80 requêtes Serper, 28 appels Meta, aucun Undercart ; viralité chiffrée, fournisseur et marge non établis, blocages consignés dans le journal de preuves.
