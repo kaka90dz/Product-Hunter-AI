@@ -195,3 +195,13 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 - Correction : la formule gratuite de Kling interdit l'usage commercial → `docs/VIDEOS_IA_ORGANIQUE.md` corrigé.
 - Tâche 07 de Codex réécrite pour être complémentaire : conditions d'utilisation, étiquetage IA, avis « main + objet »,
   mode d'emploi pas à pas.
+### 2026-12-02 — Codex : recherche produit 02
+
+- [Rapport indépendant](docs/codex/RECHERCHE_CODEX_02.md) et [journal de preuves](docs/codex/PREUVES_CODEX_02.json) : collecte Meta, réputation, prix et discount ; dix dossiers notés, aucun produit validé pour lancement. AliExpress inaccessible, Arctic Shift bloqué (403), coûts et commentaires complets manquants ; 67 appels Serper, aucun Undercart, aucun contournement.
+
+### 03/12/2026 — Claude : fusion des pull requests de Codex autorisée
+- Accord de l'utilisateur (D11, règle ajoutée dans `CLAUDE.md`) : Claude fusionne les PR de Codex qui ne touchent
+  que `docs/codex/` et `PROGRESS.md`.
+- **PR #2 (`codex/recherche-02`) fusionnée** après contrôle : 3 fichiers (`docs/codex/RECHERCHE_CODEX_02.md`,
+  `docs/codex/PREUVES_CODEX_02.json`, 4 lignes ajoutées à `PROGRESS.md`), aucun secret. Contenu déjà croisé le
+  02/12 (cache-éponge Edone : générique 1,49–3,59 €, B&M 3,29 € → non retenu).

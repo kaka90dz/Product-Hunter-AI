@@ -1,0 +1,819 @@
+{
+  "collecte_UTC": "2026-12-02",
+  "branche_depart": "e5f94e3",
+  "meta": {
+    "version": "v21.0",
+    "hote": "graph.facebook.com",
+    "parametres": {
+      "ad_active_status": "ACTIVE",
+      "ad_delivery_date_max": "2026-11-02",
+      "ad_reached_countries": [
+        "FR"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "ad_type": "ALL",
+      "limit": 200
+    },
+    "filtre_local_debut_au_plus_tard": "2026-09-03",
+    "appels_incluant_deux_essais": 83,
+    "annonces_uniques_collecte_principale": 8061,
+    "annonces_anciennes_avant_retrait": 2111,
+    "annonces_anciennes_mentionnant_compte_desactive_retires": 50,
+    "annonces_anciennes_restantes": 2061,
+    "pages_distinctes_restantes": 571,
+    "requetes_et_limites": [
+      {
+        "term": "sans percer",
+        "pages": 2,
+        "received": 199,
+        "truncated": false
+      },
+      {
+        "term": "sans outil",
+        "pages": 4,
+        "received": 800,
+        "truncated": true
+      },
+      {
+        "term": "gain de place",
+        "pages": 3,
+        "received": 378,
+        "truncated": false
+      },
+      {
+        "term": "réparer",
+        "pages": 4,
+        "received": 800,
+        "truncated": true
+      },
+      {
+        "term": "nettoyage facile",
+        "pages": 4,
+        "received": 653,
+        "truncated": true
+      },
+      {
+        "term": "couture facile",
+        "pages": 2,
+        "received": 77,
+        "truncated": false
+      },
+      {
+        "term": "jardin facile",
+        "pages": 3,
+        "received": 328,
+        "truncated": false
+      },
+      {
+        "term": "voyage pratique",
+        "pages": 4,
+        "received": 403,
+        "truncated": false
+      },
+      {
+        "term": "broderie",
+        "pages": 3,
+        "received": 290,
+        "truncated": false
+      },
+      {
+        "term": "crochet débutant",
+        "pages": 2,
+        "received": 10,
+        "truncated": false
+      },
+      {
+        "term": "anti fuite",
+        "pages": 2,
+        "received": 175,
+        "truncated": false
+      },
+      {
+        "term": "brosse nettoyage",
+        "pages": 4,
+        "received": 713,
+        "truncated": true
+      },
+      {
+        "term": "rangement malin",
+        "pages": 2,
+        "received": 51,
+        "truncated": false
+      },
+      {
+        "term": "papier peint",
+        "pages": 3,
+        "received": 266,
+        "truncated": false
+      },
+      {
+        "term": "joint silicone",
+        "pages": 2,
+        "received": 26,
+        "truncated": false
+      },
+      {
+        "term": "anti glisse",
+        "pages": 4,
+        "received": 775,
+        "truncated": true
+      },
+      {
+        "term": "éponge",
+        "pages": 4,
+        "received": 800,
+        "truncated": true
+      },
+      {
+        "term": "cuisine facile",
+        "pages": 4,
+        "received": 718,
+        "truncated": true
+      },
+      {
+        "term": "loisirs créatifs",
+        "pages": 3,
+        "received": 233,
+        "truncated": false
+      },
+      {
+        "term": "bois puzzle",
+        "pages": 2,
+        "received": 74,
+        "truncated": false
+      },
+      {
+        "term": "peinture par numéros",
+        "pages": 2,
+        "received": 400,
+        "truncated": true
+      },
+      {
+        "term": "punch needle",
+        "pages": 2,
+        "received": 5,
+        "truncated": false
+      },
+      {
+        "term": "kit crochet",
+        "pages": 2,
+        "received": 28,
+        "truncated": false
+      },
+      {
+        "term": "tissage",
+        "pages": 2,
+        "received": 361,
+        "truncated": true
+      },
+      {
+        "term": "cuir couture",
+        "pages": 2,
+        "received": 43,
+        "truncated": false
+      },
+      {
+        "term": "classeur cartes",
+        "pages": 2,
+        "received": 19,
+        "truncated": false
+      },
+      {
+        "term": "cache éponge",
+        "pages": 2,
+        "received": 54,
+        "truncated": false
+      },
+      {
+        "term": "détache",
+        "pages": 2,
+        "received": 185,
+        "truncated": false
+      },
+      {
+        "term": "puzzle adulte",
+        "pages": 2,
+        "received": 3,
+        "truncated": false
+      },
+      {
+        "term": "brosse joints",
+        "pages": 2,
+        "received": 61,
+        "truncated": false
+      }
+    ],
+    "preuves_selectionnees": [
+      {
+        "id": "1816123509741518",
+        "page_id": "104395438900339",
+        "annonceur": "Pro Kases",
+        "date_debut": "2026-08-06",
+        "portee_UE_de_cette_annonce": 32363,
+        "source": "https://www.facebook.com/ads/library/?id=1816123509741518",
+        "requetes": [
+          "couture facile",
+          "classeur cartes"
+        ],
+        "nombre_annonces_anciennes_de_cette_page_dans_la_collecte": 2,
+        "statut": "exclu ; ne pas utiliser comme preuve de vendeur fiable"
+      },
+      {
+        "id": "1802831957440013",
+        "page_id": "226641567392047",
+        "annonceur": "H2O at Home France",
+        "date_debut": "2026-08-26",
+        "portee_UE_de_cette_annonce": 19048,
+        "source": "https://www.facebook.com/ads/library/?id=1802831957440013",
+        "requetes": [
+          "éponge"
+        ],
+        "nombre_annonces_anciennes_de_cette_page_dans_la_collecte": 17
+      },
+      {
+        "id": "1380562153982567",
+        "page_id": "101424125587674",
+        "annonceur": "edone.paris",
+        "date_debut": "2026-07-27",
+        "portee_UE_de_cette_annonce": 12270,
+        "source": "https://www.facebook.com/ads/library/?id=1380562153982567",
+        "requetes": [
+          "éponge",
+          "cuisine facile",
+          "cache éponge"
+        ],
+        "nombre_annonces_anciennes_de_cette_page_dans_la_collecte": 3
+      },
+      {
+        "id": "1615976226607729",
+        "page_id": "144079632355406",
+        "annonceur": "La Petite Épicerie",
+        "date_debut": "2026-08-29",
+        "portee_UE_de_cette_annonce": 1770,
+        "source": "https://www.facebook.com/ads/library/?id=1615976226607729",
+        "requetes": [
+          "tissage"
+        ],
+        "nombre_annonces_anciennes_de_cette_page_dans_la_collecte": 4
+      },
+      {
+        "id": "2958134907872308",
+        "page_id": "144079632355406",
+        "annonceur": "La Petite Épicerie",
+        "date_debut": "2026-08-28",
+        "portee_UE_de_cette_annonce": 4271,
+        "source": "https://www.facebook.com/ads/library/?id=2958134907872308",
+        "requetes": [
+          "kit crochet"
+        ],
+        "nombre_annonces_anciennes_de_cette_page_dans_la_collecte": 4
+      },
+      {
+        "id": "793313026743395",
+        "page_id": "297338600412640",
+        "annonceur": "Sperenza",
+        "date_debut": "2025-10-14",
+        "portee_UE_de_cette_annonce": 531201,
+        "source": "https://www.facebook.com/ads/library/?id=793313026743395",
+        "requetes": [
+          "loisirs créatifs"
+        ],
+        "nombre_annonces_anciennes_de_cette_page_dans_la_collecte": 1
+      },
+      {
+        "id": "1965090054190872",
+        "page_id": "389449674434747",
+        "annonceur": "Deco Cuir",
+        "date_debut": "2026-07-16",
+        "portee_UE_de_cette_annonce": 50597,
+        "source": "https://www.facebook.com/ads/library/?id=1965090054190872",
+        "requetes": [
+          "cuir couture"
+        ],
+        "nombre_annonces_anciennes_de_cette_page_dans_la_collecte": 5
+      },
+      {
+        "id": "492483187291410",
+        "page_id": "193403384131658",
+        "annonceur": "10doigts",
+        "date_debut": "2025-01-28",
+        "portee_UE_de_cette_annonce": 94293,
+        "source": "https://www.facebook.com/ads/library/?id=492483187291410",
+        "requetes": [
+          "loisirs créatifs"
+        ],
+        "nombre_annonces_anciennes_de_cette_page_dans_la_collecte": 2
+      }
+    ]
+  },
+  "serper": {
+    "appels_total": 67,
+    "plafond": 300,
+    "essai_initial_non_archive": 1,
+    "requetes": [
+      {
+        "date": "2026-12-02",
+        "requete": "Dailynestbarn avis Trustpilot",
+        "nombre_resultats": 9
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "Framky avis produits Trustpilot",
+        "nombre_resultats": 9
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "Njurez avis boutique",
+        "nombre_resultats": 9
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "miro-france.com avis Trustpilot",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "tindra-design.com avis Trustpilot",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "lunex-officiel.com avis",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "cookimix.shop avis Trustpilot",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "biaotic.com avis Trustpilot",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "Unwind Studio avis Trustpilot canevas prix",
+        "nombre_resultats": 9
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "diamond-painting.fr avis Trustpilot",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "H2O at Home avis Trustpilot",
+        "nombre_resultats": 8
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "lepetitdormeur.fr avis Trustpilot",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "dunelace.com avis Trustpilot",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "koo-roo.com avis Trustpilot",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "monflotty.com avis Trustpilot",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "edone.paris avis Trustpilot",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "loisirs créatifs kit débutant boutique fiable avis",
+        "nombre_resultats": 5
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "gulufun.com avis Trustpilot",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "pickforu.store avis Trustpilot",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "sperenza.com avis vérifiés Trustpilot",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "h2oathome.com avis vérifiés",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "la-petite-epicerie.fr Trustpilot avis",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "prokases.com avis Trustpilot",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "diy-booknookkit.com avis Trustpilot",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "decocuir.com avis vérifiés",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "10doigts.fr avis vérifiés",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:la-petite-epicerie.fr kit crochet banane prix",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:decocuir.com kit porte monnaie cuir prix",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:prokases.com classeur toploader prix",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:edone.paris cache éponge prix",
+        "nombre_resultats": 9
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:sperenza.com set 6 crochets aluminium Pony",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:reddit.com toploader binder ringless",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:reddit.com crochet beginner kit instructions",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:reddit.com leather diy kit beginner",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:reddit.com sponge holder adhesive falls",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:action.com/fr-fr classeur cartes pochettes",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:action.com/fr-fr kit crochet",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:action.com/fr-fr cuir couture kit",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:action.com/fr-fr porte éponge",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:lidl.fr crochet kit",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:gifi.fr porte éponge",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:la-petite-epicerie.fr punch needle kit",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:10doigts.fr métier tisser",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:decocuir.com abat carre",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:h2oathome.com duopad prix",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:sperenza.com set crochets pochette 6 aluminium",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:lidl.fr classeur cartes collection",
+        "nombre_resultats": 0
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:gifi.fr classeur cartes collection",
+        "nombre_resultats": 6
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:decathlon.fr classeur cartes",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:lidl.fr métier tisser punch needle",
+        "nombre_resultats": 0
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:action.com/fr-fr punch needle",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:gifi.fr kit tissage",
+        "nombre_resultats": 8
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:decathlon.fr kit crochet",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "kit Tropical Juice Action Lidl Gifi Decathlon",
+        "nombre_resultats": 9
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "kit porte monnaie cuir Action Lidl Gifi Decathlon",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "abat carre cuir Action Lidl Gifi Decathlon",
+        "nombre_resultats": 8
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "crochets aluminium pochette Action Lidl Gifi Decathlon",
+        "nombre_resultats": 7
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "metier tisser perles Action Lidl Gifi Decathlon",
+        "nombre_resultats": 8
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "éponge microfibre double face Action Lidl Gifi Decathlon",
+        "nombre_resultats": 9
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "cache éponge adhésif Action Lidl Gifi Decathlon",
+        "nombre_resultats": 9
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "punch needle Action Lidl Gifi Decathlon",
+        "nombre_resultats": 2
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "prokases.com franceverif avis",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "h2oathome.com franceverif avis",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "edone.paris franceverif avis",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "vaultx.com avis Trustpilot franceverif",
+        "nombre_resultats": 10
+      },
+      {
+        "date": "2026-12-02",
+        "requete": "site:eu.vaultx.com 16 pocket XXL binder",
+        "nombre_resultats": 10
+      }
+    ]
+  },
+  "blocages": [
+    {
+      "source": "Arctic Shift",
+      "http": 403,
+      "nombre_appels": 1,
+      "action": "arret sans nouvelle tentative"
+    },
+    {
+      "source": "AliExpress",
+      "nombre_navigations": 1,
+      "http": null,
+      "erreur": "Error de navigation Playwright ; cause exacte non disponible",
+      "action": "arret sans nouvelle tentative"
+    },
+    {
+      "source": "Action acces HTTP direct",
+      "http": 403,
+      "url": "https://www.action.com/fr-fr/p/3202114/crochets/",
+      "action": "arret ; seules les observations anterieures du moteur sont utilisables"
+    },
+    {
+      "source": "Sperenza site marchand",
+      "http": null,
+      "erreur": "HTTPError ; code non conserve",
+      "action": "arret ; pas de prix de la reference exacte confirme"
+    }
+  ],
+  "undercart": {
+    "appels": 0
+  },
+  "limites": [
+    "Echantillon non exhaustif ; neuf requetes Meta tronquees par le plafond local.",
+    "ACTIVE est le filtre demande, pas une preuve de diffusion continue ni de rentabilite.",
+    "La portee indiquee concerne l UE ; elle ne mesure ni les acheteurs, ni les ventes, ni la seule audience francaise.",
+    "Aucun commentaire Reddit complet, devis fournisseur ou delai de livraison valide."
+  ],
+  "sources_rapport": [
+    {
+      "repere": "E",
+      "titre": "Cache-éponge Edone",
+      "url": "https://edone.paris/products/le-cache-eponge",
+      "date": "2026-12-02"
+    },
+    {
+      "repere": "H",
+      "titre": "Duopad H2O",
+      "url": "https://h2oathome.com/fr/shop/p/duopad",
+      "date": "2026-12-02"
+    },
+    {
+      "repere": "T",
+      "titre": "Kit Tropical Juice",
+      "url": "https://la-petite-epicerie.fr/products/kit-canette-pshiiit-tropical-juice",
+      "date": "2026-12-02"
+    },
+    {
+      "repere": "B",
+      "titre": "Kit crochet Banane",
+      "url": "https://la-petite-epicerie.fr/products/kit-crochet-pendentif-sac-banane",
+      "date": "2026-12-02"
+    },
+    {
+      "repere": "A",
+      "titre": "Abat-carre économique",
+      "url": "https://www.decocuir.com/products/abat-carre-droit-5-en-1-economique",
+      "date": "2026-12-02"
+    },
+    {
+      "repere": "P",
+      "titre": "Porte-monnaie grain de café",
+      "url": "https://www.decocuir.com/products/kit-petit-porte-monnaie-grain-de-cafe",
+      "date": "2026-12-02"
+    },
+    {
+      "repere": "N",
+      "titre": "Kit housse punch needle",
+      "url": "https://la-petite-epicerie.fr/products/kit-mkmi-ma-housse-de-coussin-en-punch-needle",
+      "date": "2026-12-02"
+    },
+    {
+      "repere": "M",
+      "titre": "Métier à tisser les perles",
+      "url": "https://www.10doigts.fr/metier-a-tisser-les-perles-gp220.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "repere": "X",
+      "titre": "Classeur XXL Vault X",
+      "url": "https://eu.vaultx.com/products/16-pocket-exo-tec-zip-binder",
+      "date": "2026-12-02"
+    },
+    {
+      "repere": "RE",
+      "titre": "Réputation Edone",
+      "url": "https://fr.trustpilot.com/review/edone.paris",
+      "date": "2026-12-02"
+    },
+    {
+      "repere": "RH",
+      "titre": "Réputation H2O",
+      "url": "https://fr.trustpilot.com/review/h2oathome.com",
+      "date": "2026-12-02"
+    },
+    {
+      "repere": "RL",
+      "titre": "Réputation La Petite Épicerie",
+      "url": "https://fr.trustpilot.com/review/www.la-petite-epicerie.fr",
+      "date": "2026-12-02"
+    },
+    {
+      "repere": "RD",
+      "titre": "Réputation Deco Cuir",
+      "url": "https://www.avis-verifies.com/avis-clients/decocuir.com",
+      "date": "2026-12-02"
+    },
+    {
+      "repere": "RS",
+      "titre": "Réputation Sperenza",
+      "url": "https://www.avis-verifies.com/avis-clients/sperenza.com",
+      "date": "2026-12-02"
+    },
+    {
+      "repere": "RM",
+      "titre": "Réputation 10doigts",
+      "url": "https://fr.trustpilot.com/review/10doigts.fr",
+      "date": "2026-12-02"
+    },
+    {
+      "repere": "RX",
+      "titre": "Réputation vaultx.com",
+      "url": "https://fr.trustpilot.com/review/vaultx.com",
+      "date": "2026-12-02"
+    },
+    {
+      "repere": "D1",
+      "titre": "Action kit crochet snack, résultat indexé",
+      "url": "https://www.action.com/fr-fr/p/3218380/kit-crochet-snack/",
+      "date": "2026-12-02"
+    },
+    {
+      "repere": "D2",
+      "titre": "Action punch needle, catégorie indexée",
+      "url": "https://www.action.com/fr-fr/c/hobby/bricolage/?page=5",
+      "date": "2026-12-02"
+    },
+    {
+      "repere": "D3",
+      "titre": "Action crochets, page bloquée après résultat indexé",
+      "url": "https://www.action.com/fr-fr/p/3202114/crochets/",
+      "date": "2026-12-02"
+    },
+    {
+      "repere": "D4",
+      "titre": "Gifi éponges microfibres",
+      "url": "https://www.gifi.fr/maison/rangement-et-entretien/nettoyage-et-entretien/eponge-brosse-et-chiffon/eponge-microfibre-x4-multicolore-9x16cm/000000000000613422.html",
+      "date": "2026-12-02"
+    },
+    {
+      "repere": "FP",
+      "titre": "Alerte FranceVerif ProKases, résultat indexé",
+      "url": "https://franceverif.fr/fr/site/prokases.com",
+      "date": "2026-12-02"
+    }
+  ],
+  "conclusions": {
+    "produits_valides": 0,
+    "ProKases": "exclu : alerte FranceVerif contradictoire avec Trustpilot",
+    "Vault_X": "hors selection : prix, format, lien de domaines non confirme",
+    "reddit_commentaires_complets": false,
+    "couts_fournisseurs_verifies": false
+  }
+}

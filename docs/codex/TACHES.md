@@ -4,7 +4,7 @@
 | Tâche | Statut | Pull request |
 |---|---|---|
 | 01 — Recherche complémentaire | ✅ Fait | #1 fusionnée |
-| 02 — Recherche indépendante | ✅ Fait | #2 (à fusionner) |
+| 02 — Recherche indépendante | ✅ Fait | #2 fusionnée par Claude (03/12) |
 | 03 — Produits format Wistful Paws | ✅ Fait | #3 fusionnée |
 | 04 — Sécurité Ootto + skills en français | ⏳ À faire | — |
 | 05 — Sécurité collections de skills | ✅ Fait | #4 fusionnée |
