@@ -77,6 +77,25 @@ autorité, étiquette IA). Boutique Carnestly, 24,90 € le lot. Échantillon co
 `docs/FOURNISSEUR_CACHE_ESPACE.md`, commandées par l'utilisateur lui-même. Le chiffon reste en réserve (vidéo réelle
 obligatoire).
 
+**D14 — Publication directe de la boutique (04/12/2026).** Demande de l'utilisateur : « Publie tout directement. Et
+quand je te demande d'améliorer et de publier, ça veut dire qu'il faut que tu publies tout directement. » Donc, quand
+la demande dit « améliore et publie » (ou « publie »), Claude publie le thème Carnestly lui-même, sans redemander,
+après : vérification que la boutique connectée est **Carnestly** (jamais BLOOPI), captures ordinateur + téléphone,
+enregistrement de la version. Ne couvre **pas** les changements de données de la boutique (prix, tarifs de livraison,
+codes de réduction, produits) ni les promesses non validées : ceux-là restent à demander. Premier thème publié le 04/12.
+
+**D15 — « Approuve à ma place » sur la boutique Carnestly (04/12/2026).** Demande de l'utilisateur : « C'était à
+ton tour de modifier dans les paramètres […] et mettre la livraison gratuite. […] Moi, je veux que tu approuves tout à
+ma place. » Donc Claude **agit directement** sur Carnestly et **rend compte après**, sans redemander : thème (textes,
+design, publication), pages, réglages du thème, et réglages de la boutique qui **appliquent une décision déjà prise**
+par l'utilisateur (ex. livraison gratuite en France, faite le 04/12 : tarif 0 € « Livraison offerte (avec suivi) »,
+Express 10,99 €). Avant chaque action : vérifier que la boutique connectée est **Carnestly**.
+Restent à demander (accord explicite) : toute dépense (achat, abonnement, appli payante, outil IA payant, commande) ;
+un changement de prix ou un code de réduction ; une suppression difficile à annuler (produit, page, données) ; toute
+autre boutique, **jamais BLOOPI** ; l'envoi de données personnelles à un service extérieur. Les règles de fond ne
+bougent pas : aucune fausse promesse, aucun faux avis, rien d'inventé. Côté application, c'est l'utilisateur qui
+choisit le mode **Auto** (menu à côté de la zone de saisie) pour ne plus avoir à approuver chaque action.
+
 ## Limitations connues
 - Extraction par règles : du bruit possible (ex. « hunger games » vient des tendances) ; seuil de 2 créateurs.
 - Un même produit dans deux langues = deux fiches tant qu'il n'est pas fusionné.

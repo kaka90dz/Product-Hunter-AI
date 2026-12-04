@@ -382,5 +382,54 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 - Refusé : faux comptes à rebours, fausse rareté, faux avis, prix barrés inventés (doc 07 §6).
 - Codex : tâche 13 passée en priorité 4 avec la relecture juridique des nouvelles promos ; tâche 14 (images) inchangée.
 
+## 04/12/2026 — Connexion Shopify : diagnostic
+- Le connecteur Shopify de claude.ai n'a pas de connexion à lui (« sans authentification ») : le déconnecter puis le
+  reconnecter réussit tout de suite, sans lien. Ce n'est pas là qu'on choisit la boutique.
+- Outil « changer de boutique » appelé le 04/12 : « Aucune boutique n'est connectée ; le prochain appel demandera à
+  l'utilisateur d'autoriser une boutique ». Il n'y a donc **pas de mauvaise boutique** branchée (BLOOPI non touchée).
+- Cette autorisation de boutique ne peut pas s'ouvrir depuis une conversation Claude Code dans le cloud (refus
+  « needs you to sign in again », même dans une conversation neuve, vérifié le 04/12). Piste : l'ouvrir depuis une
+  conversation claude.ai classique (bouton d'autorisation Shopify), choisir Carnestly, puis réessayer ici.
+
+## 04/12/2026 — Maquette appliquée sur Shopify (Carnestly), enregistrée sans publier
+- Connecteur vérifié sur **Carnestly** (pas BLOOPI). Produit : 8 photos, 4 couleurs × 2 offres = 8 variantes.
+- Thème : accueil = page d'achat complète (galerie, couleurs, lots, barre collante, photo qui vole au panier, bandeaux
+  qui défilent, sections animées, mesures, couleurs, FAQ) ; page produit : 4 bénéfices. Captures ordinateur + téléphone.
+- « Livraison offerte » **cachée** : la livraison coûte 7,99 € aujourd'hui (gratuite dès 65 €). Un réglage du thème
+  l'affichera quand la livraison sera vraiment gratuite. −10 % et ajout dans le panier : pas mis (non validés).
+- En attente de l'utilisateur : « oui » pour publier, livraison gratuite oui/non, langue/format prix, fuseau, e-mail.
+  Détail : `docs/boutique/07_AMELIORATION_BOUTIQUE.md` §7.
+- **Publié le 04/12/2026** sur l'accord de l'utilisateur (« publie tout directement ») : la nouvelle boutique est en
+  ligne. Règle notée (DECISIONS D14, CLAUDE.md) : « améliore et publie » = publier directement. Livraison gratuite :
+  pas encore décidée (tarif Standard France toujours à 7,99 €, « Livraison offerte » reste cachée).
+
+## 04/12/2026 — Titres clairs, livraison offerte, règle « approuve à ma place », audit Codex
+- **Livraison gratuite France** réglée dans Shopify : « Livraison offerte (avec suivi) » 0 €, Express 10,99 €
+  (ancien Standard 7,99 € supprimé). Page « Livraison et retours » corrigée (Belgique non configurée = non promise).
+- **Skills installés** (vérifiés, licence MIT) : `.claude/skills/copywriting` et `.claude/skills/cro`, source
+  coreyhaines31/marketingskills ; détail dans `.claude/skills/SOURCES.md`. Rien de pertinent trouvé sur Reddit.
+- **Titres réécrits** (fini « Fin du trou noir. ») + « Livraison offerte » affichée partout ; captures ordinateur +
+  téléphone ; **publié**. Détail et tableau avant/après : `docs/boutique/07_AMELIORATION_BOUTIQUE.md` §8.
+- **D15** : Claude agit directement sur Carnestly et rend compte après (sauf dépense, prix/réduction, suppression
+  difficile à annuler, autre boutique — jamais BLOOPI). Pour l'application : mode Auto choisi par l'utilisateur.
+- **Codex tâche 15** (priorité 1) : audit indépendant de la boutique en ligne avec les mêmes skills ; s'il a le MCP
+  Shopify, il travaille sur une copie non publiée du thème (règles ajoutées dans `AGENTS.md`).
+
+
+### 04/12/2026 — Codex : audit boutique (tâche 15, accès bloqué)
+- `docs/codex/boutique/AUDIT_15.md` : `store_info` répond BLOOPI, pas Carnestly ; arrêt immédiat conformément à AGENTS.md. Aucun thème ni page consulté ou modifié, aucune copie créée ; audit à reprendre après connexion de Carnestly.
+
+### 04/12/2026 — Codex : audit boutique 15, repris sur Carnestly
+- `docs/codex/boutique/AUDIT_15.md` : revue par section, promesses classées, remplacements et dix priorités ; copie non publiée « Codex – audit 15 » (`214151954770`), textes enregistrés et captures téléphone/ordinateur inspectées. Description produit, délai et modalités de retour à compléter par Claude ; panier rempli et paiement non testés. Aucun changement de données partagées ni publication.
+
+## 04/12/2026 — Claude : audit Codex 15 croisé, boutique corrigée et publiée
+- Lu `docs/codex/boutique/AUDIT_15.md` (PR #10 et #11, fusionnées par l'utilisateur ; Codex s'était d'abord arrêté sur
+  BLOOPI, bon réflexe). Repris : livraison « en France », « 14 jours après réception », phrases absolues retirées,
+  consignes de sécurité à la pose, phrase de compatibilité au-dessus du bouton, fiche produit sans « parfois en
+  roulant », panier vide. Pas repris : les « vérifiez… » répétés partout. Bandeau téléphone sur une ligne, barre
+  d'achat collante plus tôt. Captures ordinateur + téléphone, **publié**. Détail : doc 07 §9.
+- Reste : délai de livraison réel (échantillon), langue principale de la boutique en français (utilisateur, admin).
+
+
 ### 04/12/2026 — Codex : images boutique (tâche 14, en attente des références)
 - ❓ Photos de référence du produit non jointes à cette conversation ; tâche arrêtée conformément à `docs/codex/TACHES.md` (tâche 14). Outil de génération disponible, mais aucune image générée. Reprise après réception des photos montrant la forme, la fente, l’ouverture pour la boucle et les couleurs demandées ; tâche non terminée.
