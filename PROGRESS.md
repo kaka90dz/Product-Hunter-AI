@@ -418,3 +418,6 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 
 ### 04/12/2026 — Codex : audit boutique (tâche 15, accès bloqué)
 - `docs/codex/boutique/AUDIT_15.md` : `store_info` répond BLOOPI, pas Carnestly ; arrêt immédiat conformément à AGENTS.md. Aucun thème ni page consulté ou modifié, aucune copie créée ; audit à reprendre après connexion de Carnestly.
+
+### 04/12/2026 — Codex : audit boutique 15, repris sur Carnestly
+- `docs/codex/boutique/AUDIT_15.md` : revue par section, promesses classées, remplacements et dix priorités ; copie non publiée « Codex – audit 15 » (`214151954770`), textes enregistrés et captures téléphone/ordinateur inspectées. Description produit, délai et modalités de retour à compléter par Claude ; panier rempli et paiement non testés. Aucun changement de données partagées ni publication.
