@@ -415,3 +415,6 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 - **Codex tâche 15** (priorité 1) : audit indépendant de la boutique en ligne avec les mêmes skills ; s'il a le MCP
   Shopify, il travaille sur une copie non publiée du thème (règles ajoutées dans `AGENTS.md`).
 
+
+### 04/12/2026 — Codex : audit boutique (tâche 15, accès bloqué)
+- `docs/codex/boutique/AUDIT_15.md` : `store_info` répond BLOOPI, pas Carnestly ; arrêt immédiat conformément à AGENTS.md. Aucun thème ni page consulté ou modifié, aucune copie créée ; audit à reprendre après connexion de Carnestly.
