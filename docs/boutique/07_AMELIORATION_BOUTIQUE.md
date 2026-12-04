@@ -7,8 +7,7 @@ boutiques » ; il a fourni 9 captures de la fiche AliExpress du produit.
 ## 1. Où en est-on
 - **Maquette complète faite** (page privée de l'utilisateur sur claude.ai) : https://claude.ai/artifact/Xjmsg7b9unhgnyMnUTWXQz
   Code : `docs/boutique/maquette/carnestly.html` (les photos ne sont **pas** dans GitHub, voir §3).
-- **Appliquée sur Shopify le 04/12/2026** (boutique Carnestly, thème « New Theme ») : **enregistrée, pas encore
-  publiée**. Les visiteurs ne la verront qu'après le « oui » de l'utilisateur (§7).
+- **Appliquée et publiée sur Shopify le 04/12/2026** (boutique Carnestly, thème « New Theme ») : en ligne (§7).
 - Vérifié le 04/12/2026 dans un navigateur robot (390 px et 1 440 px) : aucune erreur, pas de défilement de côté,
   choix couleur + lot → prix et photo mis à jour, barre d'achat collante qui apparaît après le bouton.
 
@@ -126,6 +125,6 @@ Connecteur vérifié sur **Carnestly** (m51f-bt0qpf-vk.myshopify.com, pas BLOOPI
 | Délai « livré entre le … et le … » | ❓ | **pas mis** |
 | Photos | 🔶 photos du fabricant | signalé sous la galerie |
 
-**Reste à faire par l'utilisateur** : dire « oui » pour publier ; décider la livraison gratuite (tarif Standard
+**Reste à faire par l'utilisateur** : décider la livraison gratuite (tarif Standard
 France à 0 €) ; langue principale en français et format « 24,90 € » (aujourd'hui « €24,90 ») ; fuseau horaire
 Europe/Paris ; adresse e-mail de contact ; confirmer les 4 couleurs chez le fournisseur.
