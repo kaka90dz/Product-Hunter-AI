@@ -111,6 +111,8 @@ Connecteur vérifié sur **Carnestly** (m51f-bt0qpf-vk.myshopify.com, pas BLOOPI
   - sections qui montent en douceur au défilement ; tout s'arrête si l'appareil demande « moins d'animations ».
 - Vérifié : captures ordinateur (1 440 px) et téléphone (390 px) de l'accueil et de la page produit ; sur la page
   produit, les bénéfices passent à 4 et le choix Couleur + Offre fonctionne.
+- Test du bon article (04/12) : « Café » + « 2 lots » → l'article envoyé au panier est bien Café / 2 lots (39,90 €,
+  soit 9,98 € par siège) ✅. Test fait avec une modification temporaire, annulée ensuite. Commande non testée.
 
 **Promesses gardées honnêtes**
 | Point | Situation réelle | Ce que fait le thème |
