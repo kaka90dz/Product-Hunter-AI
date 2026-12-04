@@ -17,7 +17,7 @@
 | 12 — Boutiques modèles : avis négatifs + pages de règles | ⏳ À faire (priorité 6) | — |
 | 13 — Relecture juridique des textes de l'aperçu Carnestly (+ promos de la v2) | ⏳ À faire (priorité 4) | — |
 | 14 — Images IA de la boutique (fidèles au produit) | ⏳ À faire (priorité 2) | — |
-| 15 — Audit de la boutique en ligne (textes + conversion), avec les mêmes skills que Claude | ⏳ À faire (priorité 1) | — |
+| 15 — Audit de la boutique en ligne (textes + conversion), avec les mêmes skills que Claude | ✅ Fait (1er essai bloqué sur BLOOPI, puis repris sur Carnestly) ; croisé et appliqué en partie par Claude (doc 07 §9) | #10 et #11 fusionnées (par l'utilisateur) |
 
 ## Consigne « Fais les tâches en attente » (prompt universel)
 Quand l'utilisateur écrit seulement « Fais les tâches en attente » (ou mentionne `@codex` avec cette phrase) :

@@ -159,3 +159,41 @@ téléphone vérifiées, version enregistrée et **publiée le 04/12/2026** (dé
 
 **Deuxième avis.** Audit indépendant confié à Codex (tâche 15, `docs/codex/TACHES.md`).
 
+## 9. Croisement avec l'audit de Codex (tâche 15) et publication (04/12/2026)
+
+Source : `docs/codex/boutique/AUDIT_15.md`. Codex a écrit ses propositions sur une copie non publiée du thème
+(« Codex – audit 15 », `214151954770`). Claude a relu chaque proposition et appliqué le **meilleur des deux** sur le
+thème en ligne, puis publié.
+
+**Repris de Codex (exactitude et sécurité)**
+| Point | Avant | Après |
+|---|---|---|
+| Livraison | « Livraison offerte » | « Livraison offerte en France » (pastilles, bandeau, titre final) ; « Livraison standard offerte en France, avec suivi » (garanties), car l'Express reste payant |
+| Rétractation | « 14 jours pour changer d'avis » | « 14 jours après réception pour changer d'avis » |
+| Phrases absolues | « Tout ce qui glisse finit dedans », « L'espace est comblé », « les deux espaces sont bouchés », « Comble l'espace » | « les petits objets glissent facilement », « Une pièce rigide occupe l'espace », « Se place entre le siège avant et la console » |
+| Sécurité | étape 3 « C'est posé. » | « Vérifiez que le siège coulisse et que la boucle reste libre. Si le cache gêne, retirez-le. » ; étape 1 « Voiture garée… » |
+| Fiche produit (donnée Shopify) | « Vous le cherchez à tâtons, **parfois en roulant** » ; « Fini le téléphone… qui tombent » | « garez-vous d'abord : ne les cherchez jamais en roulant » ; description factuelle (contenu, mesures du fabricant, pose prudente) |
+| Compatibilité | seulement en bas de page | une phrase **au moment de choisir**, juste au-dessus du bouton : « Pièce de 40 × 7 cm (mesures du fabricant) : vérifiez la place… » |
+| FAQ | « toutes les étapes sont sur la page » ; délai non répondu | retour : « écrivez-nous : nous vous donnons l'adresse de retour » ; délai : « indiqué ici après notre première commande test » (honnête : inconnu aujourd'hui ❓) |
+| Note photos | promesse de futures photos | « Photos du fabricant. » |
+| Panier vide | phrase générique | « Choisissez votre couleur et votre offre pour ajouter le cache-espace. » |
+| Téléphone | bandeau du haut sur 5 lignes quand l'appareil demande moins d'animations | 2 promesses, une ligne ; la barre d'achat collante apparaît aussi **avant** d'arriver au bouton (dès qu'on a fait défiler la galerie) |
+
+Page produit aussi : accroche « Comble l'espace où tombent… » → « Deux caches rigides à glisser entre les sièges
+avant et la console, là où tombent le téléphone, les clés et les frites. » ; « (9,90 € d'économie) » → « … par rapport à
+2 lots achetés séparément » ; garantie « Livraison standard offerte en France, avec suivi ». Offre 1 lot : « Un côté
+conducteur, un côté passager ». Version du thème `b88d1b8`, captures ordinateur + téléphone, **publiée le 04/12**.
+
+**Pas repris (et pourquoi)** : Codex ajoutait « vérifiez… » dans presque chaque bloc (titres « Comment placer le
+cache-espace », « Ce qui dépend de votre voiture », etc.). Une seule mise en garde claire au moment du choix + la FAQ
+suffisent ; répéter dix fois la même réserve rend la page floue, ce que l'utilisateur ne veut pas (skill copywriting :
+clarté, pas de remplissage). Titres concrets gardés : « Posé en 3 gestes, sans outil. », « Avant et après la pose. ».
+
+**Reste ouvert (Codex, priorités 1, 4, 6)** :
+- ❓ Délai de livraison réel : à mesurer avec la commande d'échantillon (utilisateur), puis l'écrire sur le site.
+- Langue principale de la boutique = **anglais** (vérifié le 04/12 : `shopLocales` → `en` seule) : d'où « Buy it now »,
+  « Privacy policy », « €24,90 » et un paiement en anglais. À changer par l'utilisateur dans l'administration
+  (Paramètres > Langues : français par défaut). Pas modifiable par l'outil de Claude.
+- Identité du vendeur, conditions de vente, modalités de retour complètes : tâches Codex 11 et 13.
+- La copie « Codex – audit 15 » reste non publiée (elle peut être supprimée plus tard par l'utilisateur).
+

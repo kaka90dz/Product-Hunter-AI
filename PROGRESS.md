@@ -421,3 +421,12 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 
 ### 04/12/2026 — Codex : audit boutique 15, repris sur Carnestly
 - `docs/codex/boutique/AUDIT_15.md` : revue par section, promesses classées, remplacements et dix priorités ; copie non publiée « Codex – audit 15 » (`214151954770`), textes enregistrés et captures téléphone/ordinateur inspectées. Description produit, délai et modalités de retour à compléter par Claude ; panier rempli et paiement non testés. Aucun changement de données partagées ni publication.
+
+## 04/12/2026 — Claude : audit Codex 15 croisé, boutique corrigée et publiée
+- Lu `docs/codex/boutique/AUDIT_15.md` (PR #10 et #11, fusionnées par l'utilisateur ; Codex s'était d'abord arrêté sur
+  BLOOPI, bon réflexe). Repris : livraison « en France », « 14 jours après réception », phrases absolues retirées,
+  consignes de sécurité à la pose, phrase de compatibilité au-dessus du bouton, fiche produit sans « parfois en
+  roulant », panier vide. Pas repris : les « vérifiez… » répétés partout. Bandeau téléphone sur une ligne, barre
+  d'achat collante plus tôt. Captures ordinateur + téléphone, **publié**. Détail : doc 07 §9.
+- Reste : délai de livraison réel (échantillon), langue principale de la boutique en français (utilisateur, admin).
+
