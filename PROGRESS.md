@@ -373,3 +373,6 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   nouvelle conversation après reconnexion avec le compte qui possède Carnestly (jamais BLOOPI).
 - Codex : améliorer la boutique lui-même = non (pas d'accès Shopify, ne voit pas le rendu) ; images = oui →
   tâche 14 (priorité 2), l'utilisateur joint les photos à sa demande.
+
+### 04/12/2026 — Codex : images boutique (tâche 14, en attente des références)
+- ❓ Photos de référence du produit non jointes à cette conversation ; tâche arrêtée conformément à `docs/codex/TACHES.md` (tâche 14). Outil de génération disponible, mais aucune image générée. Reprise après réception des photos montrant la forme, la fente, l’ouverture pour la boucle et les couleurs demandées ; tâche non terminée.
