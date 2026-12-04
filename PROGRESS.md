@@ -430,3 +430,6 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   d'achat collante plus tôt. Captures ordinateur + téléphone, **publié**. Détail : doc 07 §9.
 - Reste : délai de livraison réel (échantillon), langue principale de la boutique en français (utilisateur, admin).
 
+
+### 04/12/2026 — Codex : images boutique (tâche 14, en attente des références)
+- ❓ Photos de référence du produit non jointes à cette conversation ; tâche arrêtée conformément à `docs/codex/TACHES.md` (tâche 14). Outil de génération disponible, mais aucune image générée. Reprise après réception des photos montrant la forme, la fente, l’ouverture pour la boucle et les couleurs demandées ; tâche non terminée.
