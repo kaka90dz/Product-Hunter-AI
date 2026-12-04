@@ -15,7 +15,7 @@
 | 10 — Sons libres de droits + relecture juridique des 3 scripts | ⏳ À faire (priorité 3) | — |
 | 11 — Boutique : médiateur, pages légales, DSers, prix Shopify en euros | ⏳ À faire (priorité 5) | — |
 | 12 — Boutiques modèles : avis négatifs + pages de règles | ⏳ À faire (priorité 6) | — |
-| 13 — Relecture juridique des textes de l'aperçu Carnestly | ⏳ À faire (priorité 7) | — |
+| 13 — Relecture juridique des textes de l'aperçu Carnestly (+ promos de la v2) | ⏳ À faire (priorité 4) | — |
 | 14 — Images IA de la boutique (fidèles au produit) | ⏳ À faire (priorité 2) | — |
 
 ## Consigne « Fais les tâches en attente » (prompt universel)
@@ -274,7 +274,7 @@ complémentaire** : ce que Claude ne regarde pas.
 request. Serper : 40 requêtes maximum. Ne crée aucun compte, n'achète rien, ne laisse aucun avis. Si une page renvoie
 403/429 ou une vérification anti-robot : note-le et passe à la suivante.
 
-## Tâche 13 — Relecture juridique des textes de l'aperçu Carnestly (03/12/2026, priorité 7)
+## Tâche 13 — Relecture juridique des textes de l'aperçu Carnestly (03/12/2026, priorité 4 depuis le 04/12)
 
 **Contexte.** Claude a construit l'aperçu de la boutique (design « Le trou noir ») et a écrit **tous les textes
 affichés** dans `docs/boutique/06_DESIGN_APERCU.md` §4 (à lire d'abord). L'aperçu est protégé par mot de passe : tu
@@ -290,6 +290,11 @@ contrôles.
 3. Liste des **informations obligatoires avant l'achat** pour une vente en ligne en France (identité du vendeur,
    prix TTC, frais et délai de livraison, rétractation, garantie légale de conformité, médiateur…) et dis
    lesquelles manquent dans le §4 et le §3 du doc 06.
+
+**Ajout du 04/12/2026 (promos de la version 2).** Lis aussi `docs/boutique/07_AMELIORATION_BOUTIQUE.md` §6.
+4. Vérifie (Légifrance / economie.gouv.fr / CNIL, lien + date) : « Le 2e lot à 15 € » (prix dégressif : règles
+   d'affichage), « Livraison offerte » (conditions à écrire), le code −10 % contre l'e-mail (texte d'accord et
+   désinscription exigés par la CNIL, réduction sur le prix réel), l'affichage des logos de paiement.
 
 **Livrable.** `docs/codex/RELECTURE_APERCU_13.md`, une ligne dans `PROGRESS.md`, branche `codex/apercu-13`, pull
 request. Serper : 20 requêtes maximum. Ne modifie aucun autre fichier, n'achète rien, ne crée aucun compte.

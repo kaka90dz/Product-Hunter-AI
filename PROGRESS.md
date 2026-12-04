@@ -374,5 +374,13 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 - Codex : améliorer la boutique lui-même = non (pas d'accès Shopify, ne voit pas le rendu) ; images = oui →
   tâche 14 (priorité 2), l'utilisateur joint les photos à sa demande.
 
+## 04/12/2026 — Maquette v2 : animations et promos (sans tricherie)
+- Demande : « plus attractive, animations, promos, tout ce que font les boutiques virales ».
+- Ajouté et testé (téléphone + ordinateur, aucune erreur) : bouton qui respire avec reflet, photo qui vole au
+  panier, panier latéral avec « Le 2e lot à 15 € », sections qui apparaissent au défilement, compteurs, zoom photo ;
+  promos vraies : livraison offerte (doc 01), 2e lot à 15 € (calcul exact), −10 % contre l'e-mail (**à valider**).
+- Refusé : faux comptes à rebours, fausse rareté, faux avis, prix barrés inventés (doc 07 §6).
+- Codex : tâche 13 passée en priorité 4 avec la relecture juridique des nouvelles promos ; tâche 14 (images) inchangée.
+
 ### 04/12/2026 — Codex : images boutique (tâche 14, en attente des références)
 - ❓ Photos de référence du produit non jointes à cette conversation ; tâche arrêtée conformément à `docs/codex/TACHES.md` (tâche 14). Outil de génération disponible, mais aucune image générée. Reprise après réception des photos montrant la forme, la fente, l’ouverture pour la boucle et les couleurs demandées ; tâche non terminée.

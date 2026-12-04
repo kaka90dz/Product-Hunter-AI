@@ -67,3 +67,31 @@ fenêtre surgissante, « universel », « compatible airbags », toute promesse 
 5. Captures téléphone + ordinateur, test d'ajout au panier (sans commande), puis enregistrement.
 6. Restent du doc 06 : langue principale en français, format « 24,90 € », vraies photos et vidéo après
    l'échantillon, délai réel, pages légales, adresse de contact.
+
+## 6. Version 2 (04/12/2026) : animations et promos « comme les boutiques virales », en restant légal
+Demande de l'utilisateur : « Rends la boutique plus attractive avec des animations et des promos, tous les trucs
+que les boutiques virales font ». Testé dans un navigateur robot (téléphone + ordinateur) : aucune erreur.
+
+**Animations ajoutées** : bouton d'achat qui « respire » avec un reflet qui passe ; badge « Meilleur prix par lot »
+qui bouge ; bénéfices qui apparaissent un par un ; pastilles promo qui « sautent » à l'arrivée ; zoom de la photo au
+survol ; cartes qui se soulèvent ; sections qui montent en douceur pendant le défilement ; chiffres des mesures qui
+comptent (0 → 40 cm) ; **la photo vole jusqu'au panier**, le compteur rebondit, puis le **panier glisse depuis la
+droite**. Tout s'arrête si le téléphone demande « moins d'animations » (réglage d'accessibilité).
+
+**Promos ajoutées (toutes vraies)**
+| Promo | Pourquoi c'est permis | Statut |
+|---|---|---|
+| **Livraison offerte** (bandeau, bloc d'achat, panier) | décidée dans le doc 01 (« 24,90 € TTC — livraison offerte ») ; 13/13 boutiques du doc 05 | ✅ décidé |
+| **« Le 2e lot à 15 € »** | 39,90 € − 24,90 € = 15,00 € exactement : nos propres prix, pas un prix barré inventé | ✅ calcul exact |
+| **Panier : « Le 2e lot à 15 € »** proposé quand le panier contient 1 lot (bouton « Ajouter ») | vente additionnelle vraie | ✅ |
+| **−10 % sur la 1re commande contre l'e-mail** : onglet sur le côté + fenêtre une seule fois après 25 s (pas à l'arrivée) | vraie réduction sur notre prix réel ; texte d'accord pour les e-mails + désinscription | 🔶 **à valider par l'utilisateur** (reste estimé ≈ 11,30 € au lieu de 13,40 € pour 1 lot) ; code `BIENVENUE10` à créer dans Shopify |
+| Logos de paiement (CB, Visa, Mastercard, Apple Pay, Google Pay) | | 🔶 à confirmer quand le paiement Shopify sera activé |
+| Ligne « Commandez aujourd'hui, livré entre le … et le … » | prête dans le code, **cachée** tant que le délai n'est pas mesuré | ❓ délai à mesurer (commande test) |
+
+**Volontairement non copié** (illégal en France ou contre nos règles) : compte à rebours qui recommence, « plus que
+3 en stock », « 27 personnes regardent ce produit », faux avis et fausses notes, prix barré inventé, roue de la
+fortune truquée, « vu à la télé ». Articles L112-1-1 et L121-4 du Code de la consommation (doc 05 §4).
+
+**Idées à décider par l'utilisateur (non ajoutées)** : garantie « satisfait ou remboursé » 30 jours au lieu des 14
+jours légaux (11/13 boutiques) ; offre 3 lots ; carrousel de vidéos verticales façon TikTok (dès que les vidéos IA
+existent, avec la mention « Images virtuelles · générées par IA »).
