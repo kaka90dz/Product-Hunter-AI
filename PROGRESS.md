@@ -361,3 +361,15 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 - L'utilisateur trouve la boutique « trop simple » et envisage le thème payant FullStack (24,90 €/mois après 14 jours
   d'essai ; Trustpilot 4,8/5, 176 avis, 04/12/2026). Décision et paiement = l'utilisateur. Rappel : sans vraies
   photos ni vidéos, n'importe quel thème paraît vide ; c'est le levier principal.
+
+## 04/12/2026 — Pas de thème payant : nouvelle page d'achat avec les vraies photos
+- L'utilisateur renonce au thème payant ; Claude refait lui-même le design, à partir des 16 boutiques du doc 05 et
+  des 9 captures AliExpress fournies (découpées, interface retirée).
+- Maquette complète et vérifiée (téléphone + ordinateur, aucune erreur) : galerie de 8 photos, 4 couleurs, lots,
+  barre d'achat collante, « Une pièce, trois rôles », mesures, couleurs, comparaison, FAQ. Page privée :
+  https://claude.ai/artifact/Xjmsg7b9unhgnyMnUTWXQz ; plan et niveaux de preuve : `docs/boutique/07_AMELIORATION_BOUTIQUE.md`.
+- Dépôt GitHub **public** → photos du fournisseur gardées hors de Git (dossier local `data/` + page privée).
+- Pas appliquée sur Shopify : connecteur sans accès depuis l'enregistrement de la boutique ; à faire dans une
+  nouvelle conversation après reconnexion avec le compte qui possède Carnestly (jamais BLOOPI).
+- Codex : améliorer la boutique lui-même = non (pas d'accès Shopify, ne voit pas le rendu) ; images = oui →
+  tâche 14 (priorité 2), l'utilisateur joint les photos à sa demande.

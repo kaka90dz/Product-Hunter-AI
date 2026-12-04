@@ -16,6 +16,7 @@
 | 11 — Boutique : médiateur, pages légales, DSers, prix Shopify en euros | ⏳ À faire (priorité 5) | — |
 | 12 — Boutiques modèles : avis négatifs + pages de règles | ⏳ À faire (priorité 6) | — |
 | 13 — Relecture juridique des textes de l'aperçu Carnestly | ⏳ À faire (priorité 7) | — |
+| 14 — Images IA de la boutique (fidèles au produit) | ⏳ À faire (priorité 2) | — |
 
 ## Consigne « Fais les tâches en attente » (prompt universel)
 Quand l'utilisateur écrit seulement « Fais les tâches en attente » (ou mentionne `@codex` avec cette phrase) :
@@ -293,3 +294,35 @@ contrôles.
 **Livrable.** `docs/codex/RELECTURE_APERCU_13.md`, une ligne dans `PROGRESS.md`, branche `codex/apercu-13`, pull
 request. Serper : 20 requêtes maximum. Ne modifie aucun autre fichier, n'achète rien, ne crée aucun compte.
 
+## Tâche 14 — Images IA de la boutique, fidèles au produit (04/12/2026, priorité 2)
+
+**Contexte.** Claude a refait la page d'achat avec les photos du fabricant (`docs/boutique/07_AMELIORATION_BOUTIQUE.md`,
+à lire d'abord, et `docs/boutique/maquette/carnestly.html`). Il manque des images **à nous** : une photo « café » sur
+fond blanc, des images d'ambiance, une grande image pour ordinateur. **Ta part, complémentaire** : Claude fait le
+code et la boutique, toi tu fais les images avec ton outil de génération d'images (inclus dans l'abonnement ChatGPT).
+Les photos de référence du produit **ne sont pas dans le dépôt** (dépôt public) : l'utilisateur les joint à ta
+demande. Sans photo jointe, arrête-toi et écris-le dans `PROGRESS.md`.
+
+**Le produit (ne rien inventer).** Lot de 2 pièces rigides moulées, environ 40 × 7 cm selon le fabricant, une longue
+fente sur le dessus (on peut y glisser un téléphone), une ouverture en boucle à l'arrière par où passe la boucle de
+ceinture. Couleurs : noir, café, beige, rouge. La forme, les proportions, la fente et l'ouverture doivent être
+**identiques** aux photos jointes.
+
+**À produire** (JPEG ou WebP, moins de 1,5 Mo chacune, nom qui finit par `_IA`) :
+1. Les 4 couleurs côte à côte, fond blanc, vue de dessus (format carré) ; puis la **couleur café seule** sur fond
+   blanc, même angle que les photos noir / beige / rouge.
+2. Une image d'ambiance : intérieur de voiture moderne **sans marque visible**, cache-espace noir posé côté
+   conducteur, boucle de ceinture dans l'ouverture (carré et 4:5).
+3. Une grande image pour ordinateur (16:9) : même scène, plus large, espace vide à gauche pour le texte.
+4. Une image « problème » : téléphone tombé dans l'espace entre siège et console, **sans** le produit (carré).
+
+**Règles.** Aucun texte, logo, marque de voiture ni visage dans l'image (mains autorisées). Aucune image qui montre
+une **performance** (« ça tient tout », avant / après qui sert de preuve) : la preuve viendra de vraies vidéos. Rien
+dans une zone d'airbag, aucune scène d'accident ni de danger. Chaque image sera affichée avec la mention
+« Images virtuelles · générées par IA ». Si une image déforme le produit, ne la garde pas.
+
+**Livrable.** Les images dans `docs/codex/images/14/` + `docs/codex/images/14/LISEZMOI.md` (pour chaque image :
+fichier, outil et modèle utilisés, date, invite exacte, ce qui diffère du vrai produit) ; une ligne dans
+`PROGRESS.md` ; branche `codex/images-14`, pull request. Si ton outil d'images n'est pas disponible dans ta session,
+écris-le dans `PROGRESS.md` et arrête-toi. N'envoie aucune image sur un autre site, n'achète rien, ne crée aucun compte,
+ne modifie aucun autre fichier.

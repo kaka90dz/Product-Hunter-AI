@@ -1,0 +1,409 @@
+<title>Maquette Carnestly</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE boutique d'un seul produit : vendeuse, directe, honnête (aucun faux avis, aucune fausse urgence)
+   IDEA la page d'achat d'une marque d'accessoire auto, autour du « trou noir » entre le siège et la console
+   PICTURE la vraie photo du produit posé (téléphone dans la fente, boucle dans l'ouverture), en grand, en galerie
+   COLOUR blanc, noir habitacle #111113, gris clair #F1F1F3, orange brûlé #C2410C pour l'achat
+   TYPE Archivo Black (titres) + Archivo (texte, 17 px)
+   LAYOUT ordinateur : galerie collante à gauche, bloc d'achat à droite ; téléphone : photo, titre, prix, choix, bouton */
+:root{color-scheme:light;--bg:#fff;--ink:#111113;--soft:#F1F1F3;--line:#E2E2E7;--muted:#55555D;--acc:#C2410C;--acc-dark:#9A3412;--acc-soft:#FFF1E8;--ok:#15803D;--night:#111113;--night2:#1C1C20}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+img{display:block}
+h1,h2,h3{font-family:"Archivo Black",Archivo,system-ui,sans-serif;font-weight:400;letter-spacing:-.02em;line-height:1.04;margin:0}
+h2{font-size:clamp(32px,4.4vw,50px)}
+h3{font-size:21px;line-height:1.15}
+p{margin:0}
+a{color:inherit}
+.wrap{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.inner{max-width:1240px;margin-inline:auto}
+.band{padding-block:clamp(48px,7vw,96px)}
+.mock{margin:0;background:#FDE68A;color:#3F2A00;font-size:13px;text-align:center;padding:7px 16px}
+.annonce{background:var(--ink);color:#fff;font-size:14px;font-weight:600;overflow:hidden;white-space:nowrap}
+.defile{display:inline-flex;gap:48px;padding:10px 24px;animation:defile 38s linear infinite}
+.defile span::before{content:"✓";color:#FDBA74;margin-right:8px}
+@keyframes defile{to{transform:translateX(-50%)}}
+.tete{border-bottom:1px solid var(--line)}
+.tete .inner{display:flex;align-items:center;gap:24px;min-height:68px}
+.logo{font-family:"Archivo Black",sans-serif;font-size:24px;letter-spacing:-.03em;text-decoration:none}
+.logo b{color:var(--acc);font-weight:400}
+.tete nav{display:flex;gap:22px;margin-left:auto;font-weight:600;font-size:15px}
+.tete nav a{text-decoration:none}
+.tete nav a:hover{color:var(--acc)}
+.panier{position:relative;width:44px;height:44px;border:0;background:none;color:var(--ink);cursor:pointer;margin-left:4px}
+.panier svg{width:26px;height:26px}
+.panier span{position:absolute;top:2px;right:0;min-width:20px;height:20px;border-radius:10px;background:var(--acc);color:#fff;font-size:12px;font-weight:700;line-height:20px;text-align:center}
+.achat{padding-block:24px 64px}
+.achat-grid{display:grid;gap:28px}
+.galerie{position:relative}
+.vue{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:18px;aspect-ratio:1;background:var(--soft);scrollbar-width:none;outline-offset:3px}
+.vue::-webkit-scrollbar{display:none}
+.vue figure{flex:0 0 100%;scroll-snap-align:start;margin:0}
+.vue img{width:100%;height:100%;object-fit:cover}
+.compte{position:absolute;top:14px;left:14px;background:rgba(17,17,19,.78);color:#fff;font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px}
+.fl{position:absolute;top:calc(50% - 60px);width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:22px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.fl.g{left:12px}.fl.d{right:12px}
+.vignettes{display:flex;gap:8px;overflow-x:auto;margin-top:10px;padding-bottom:4px}
+.vignettes button{flex:0 0 66px;height:66px;padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;background:var(--soft);cursor:pointer}
+.vignettes button[aria-current=true]{border-color:var(--ink)}
+.vignettes img{width:100%;height:100%;object-fit:cover}
+.note-photo{font-size:13px;color:var(--muted);margin-top:6px}
+.sur{font-size:15px;font-weight:700;color:var(--acc)}
+.infos h1{font-size:clamp(40px,5.4vw,62px);margin:6px 0 12px}
+.sous{font-size:18px;color:var(--muted);max-width:34em}
+.prix{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin:18px 0 4px}
+.prix b{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:34px;white-space:nowrap}
+.prix span{color:var(--muted);font-size:16px}
+.coches{list-style:none;padding:0;margin:16px 0 22px;display:grid;gap:9px}
+.coches li{display:flex;gap:10px;align-items:flex-start}
+.coches li::before{content:"";flex:0 0 22px;height:22px;margin-top:2px;border-radius:50%;background:var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/15px no-repeat}
+fieldset{border:0;padding:0;margin:0 0 18px}
+legend{font-weight:700;font-size:16px;margin-bottom:10px;padding:0}
+legend b{font-weight:500;color:var(--muted)}
+.sw{display:flex;gap:12px;flex-wrap:wrap}
+.sw label{cursor:pointer;display:grid;justify-items:center;gap:4px;font-size:13px;color:var(--muted)}
+.sw input{position:absolute;opacity:0;pointer-events:none}
+.sw i{width:42px;height:42px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px var(--line)}
+.sw input:checked+i{box-shadow:0 0 0 2px var(--ink)}
+.sw input:focus-visible+i{outline:2px solid var(--acc);outline-offset:3px}
+.offres{display:grid;gap:10px}
+.offre{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;padding:15px 16px;border:2px solid var(--line);border-radius:14px;cursor:pointer;background:#fff}
+.offre:has(input:checked){border-color:var(--ink);background:var(--acc-soft)}
+.offre input{width:20px;height:20px;accent-color:var(--ink);margin:0}
+.offre b{display:block;font-size:17px}
+.offre small{display:block;color:var(--muted);font-size:14px}
+.o-p{text-align:right;font-weight:700;font-size:18px;white-space:nowrap}
+.offre .eco{color:var(--ok);font-weight:600;margin-top:2px}
+.badge{position:absolute;top:-11px;right:14px;background:var(--acc);color:#fff;font-size:12px;font-weight:700;padding:2px 10px;border-radius:99px}
+.ajout{width:100%;min-height:60px;border:0;border-radius:99px;background:var(--acc);color:#fff;font:700 19px Archivo,sans-serif;cursor:pointer;margin-top:4px}
+.ajout:hover{background:var(--acc-dark)}
+.ajout:focus-visible,.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.garanties{list-style:none;padding:0;margin:18px 0 8px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px;font-size:15px;font-weight:600}
+.garanties li{display:flex;gap:10px;align-items:center}
+.garanties svg{flex:0 0 26px;height:26px;stroke:var(--ink)}
+.acc{border-top:1px solid var(--line)}
+.acc:last-of-type{border-bottom:1px solid var(--line)}
+.acc summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;padding:16px 0;font-weight:700}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::after{content:"+";font-size:24px;font-weight:400;line-height:1}
+.acc[open] summary::after{content:"–"}
+.acc>div{padding-bottom:18px;color:var(--muted)}
+.acc dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 18px;margin:0}
+.acc dt{font-weight:600;color:var(--ink)}
+.acc dd{margin:0}
+.bande-defile{background:var(--acc);color:#fff;font-family:"Archivo Black",sans-serif;font-size:clamp(20px,2.6vw,30px);overflow:hidden;white-space:nowrap}
+.bande-defile .defile{gap:40px;padding:16px 20px;animation-duration:46s}
+.bande-defile .defile span::before{content:"●";color:#FED7AA;font-size:.5em;vertical-align:middle;margin-right:40px}
+.nuit{background:var(--night);color:#fff}
+.nuit .muted{color:#B9B9C2}
+.duo{display:grid;gap:36px;align-items:center}
+.texte{display:grid;gap:18px;font-size:18px}
+.situ{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:10px}
+.situ li{display:flex;gap:12px;align-items:center;background:var(--night2);border-radius:12px;padding:12px 16px;font-weight:600}
+.situ li i{font-style:normal;color:#FDBA74;font-family:"Archivo Black",sans-serif}
+.fig{position:relative;min-height:320px;border-radius:20px;background:radial-gradient(120% 90% at 50% 100%,#24242a,#111113 70%);overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.chute{animation:chute 5.5s ease-in infinite}
+.chute.b{animation-delay:1.8s}.chute.c{animation-delay:3.6s}
+@keyframes chute{0%{transform:translate(0,-40px) rotate(0);opacity:0}15%{opacity:1}80%{opacity:1}100%{transform:translate(0,170px) rotate(28deg);opacity:0}}
+.titre-sec{display:grid;gap:10px;margin-bottom:34px;max-width:46em}
+.titre-sec p{font-size:18px;color:var(--muted)}
+.roles{display:grid;gap:20px}
+.role{display:grid;background:var(--soft);border-radius:18px;overflow:hidden}
+.role img{width:100%;aspect-ratio:1;object-fit:cover}
+.role div{padding:20px 22px 24px;display:grid;gap:8px}
+.role p{color:var(--muted)}
+.gris{background:var(--soft)}
+.etapes{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.etapes li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;align-items:start;background:#fff;border-radius:16px;padding:20px}
+.etapes b{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--ink);color:#fff;font-family:"Archivo Black",sans-serif;font-weight:400;font-size:24px}
+.etapes p{color:var(--muted)}
+.video{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/5;background:#000}
+.video img{width:100%;height:100%;object-fit:cover;opacity:.55}
+.video div{position:absolute;inset:auto 0 0;padding:20px;color:#fff;font-weight:600;display:grid;gap:10px;justify-items:start}
+.video span{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:#fff;color:var(--ink);font-size:22px}
+.mesures{display:grid;gap:32px;align-items:center}
+.mesures img{width:100%;border-radius:18px;border:1px solid var(--line)}
+.chiffres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0}
+.chiffres div{background:var(--soft);border-radius:14px;padding:16px}
+.chiffres b{display:block;font-family:"Archivo Black",sans-serif;font-weight:400;font-size:30px;white-space:nowrap}
+.chiffres span{font-size:14px;color:var(--muted)}
+.conseil{border-left:4px solid var(--acc);padding:4px 0 4px 16px;color:var(--muted)}
+.teintes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.teinte{display:grid;gap:10px;border:1px solid var(--line);border-radius:16px;padding:10px 10px 14px;background:#fff;cursor:pointer;font:inherit;text-align:left;color:inherit}
+.teinte:hover{border-color:var(--ink)}
+.teinte img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px}
+.teinte span{display:flex;justify-content:space-between;align-items:center;font-weight:700;padding-inline:4px}
+.teinte em{font-style:normal;font-weight:600;font-size:14px;color:var(--acc)}
+.compare{display:grid;gap:16px}
+.col{border-radius:18px;padding:26px}
+.col h3{margin-bottom:14px}
+.col ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.col li{display:flex;gap:12px;align-items:flex-start}
+.col li::before{flex:0 0 26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:14px}
+.sans{background:var(--soft)}
+.sans li::before{content:"✕";background:#D4D4DA;color:#3F3F46}
+.avec{background:var(--ink);color:#fff}
+.avec li::before{content:"✓";background:var(--acc);color:#fff}
+.faq{max-width:860px}
+.faq .acc summary{font-size:18px;padding:20px 0;gap:16px}
+.fin{text-align:center}
+.fin .inner{display:grid;justify-items:center;gap:18px}
+.fin h2{font-size:clamp(38px,6vw,72px)}
+.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:18px 30px;border-radius:99px}
+.btn:hover{background:var(--acc-dark)}
+.pied{background:#0A0A0C;color:#C9C9D1;font-size:15px;padding-block:44px calc(44px + 76px)}
+.pied .inner{display:grid;gap:24px}
+.pied nav{display:flex;flex-wrap:wrap;gap:10px 24px}
+.pied .logo{color:#fff}
+.collant{position:fixed;left:0;right:0;bottom:0;z-index:5;background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.08);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;gap:12px;transform:translateY(calc(100% + 60px));visibility:hidden;transition:transform .25s,visibility .25s}
+.collant.on{transform:none;visibility:visible}
+.collant img{width:48px;height:48px;border-radius:8px;object-fit:cover}
+.collant div{flex:1;line-height:1.25}
+.collant b{display:block;font-size:15px}
+.collant span{font-size:14px;color:var(--muted)}
+.collant button{border:0;border-radius:99px;background:var(--acc);color:#fff;font:700 16px Archivo,sans-serif;padding:14px 20px;cursor:pointer;white-space:nowrap}
+.toast{position:fixed;left:50%;top:18px;z-index:6;transform:translate(-50%,-150%);background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-weight:600;font-size:15px;transition:transform .25s;max-width:calc(100% - 32px)}
+.toast.on{transform:translate(-50%,0)}
+@media(max-width:640px){.tete nav{display:none}.panier{margin-left:auto}.fl{display:none}}
+@media(min-width:600px){.teintes{grid-template-columns:repeat(4,minmax(0,1fr))}.compare{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:600px) and (max-width:899px){.role{grid-template-columns:220px minmax(0,1fr);align-items:center}}
+@media(min-width:900px){.achat-grid{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:56px}.galerie{position:sticky;top:16px;align-self:start}.duo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}.fig{min-height:460px}.roles{grid-template-columns:repeat(3,minmax(0,1fr))}.pose{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:start}.mesures{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}.collant{left:auto;right:24px;bottom:24px;border-radius:18px;border:1px solid var(--line);width:440px}.pied{padding-bottom:44px}}
+@media(max-width:899px){.pose .video{margin-top:16px;aspect-ratio:16/11}}
+@media(prefers-reduced-motion:reduce){.defile,.chute{animation:none}.chute{opacity:1;transform:translate(0,40px)}html{scroll-behavior:auto}}
+</style>
+
+<p class="mock">Maquette de la boutique Carnestly · rien n'est en vente sur cette page · photos du fabricant</p>
+<div class="annonce" aria-label="Nos engagements"><div class="defile"><span>Service client en français</span><span>14 jours pour changer d'avis</span><span>Paiement sécurisé</span><span>Livraison avec numéro de suivi</span><span>Service client en français</span><span>14 jours pour changer d'avis</span><span>Paiement sécurisé</span><span>Livraison avec numéro de suivi</span></div></div>
+<header class="tete wrap"><div class="inner">
+  <a class="logo" href="#top">CARNESTLY<b>.</b></a>
+  <nav aria-label="Menu"><a href="#pose">La pose</a><a href="#mesures">Mesures</a><a href="#couleurs">Couleurs</a><a href="#faq">Questions</a></nav>
+  <button class="panier" type="button" aria-label="Panier"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span id="nb">0</span></button>
+</div></header>
+
+<main id="top">
+<section class="achat wrap"><div class="inner achat-grid">
+  <div class="galerie">
+    <div class="vue" id="vue" tabindex="0" aria-label="Photos du produit, flèches gauche et droite pour changer"></div>
+    <span class="compte" id="compte">1 / 8</span>
+    <button class="fl g" type="button" id="prec" aria-label="Photo précédente">‹</button>
+    <button class="fl d" type="button" id="suiv" aria-label="Photo suivante">›</button>
+    <div class="vignettes" id="vign"></div>
+    <p class="note-photo">Photos du fabricant. Nos propres photos et la vidéo de pose arrivent après le test de l'échantillon.</p>
+  </div>
+  <div class="infos">
+    <p class="sur">Cache-espace de siège auto · lot de 2</p>
+    <h1>Fin du trou noir.</h1>
+    <p class="sous">Téléphone, clés, frites : on comble l'espace où ils tombent, entre le siège et la console.</p>
+    <p class="prix"><b id="prix">24,90 €</b><span id="detail">soit 12,45 € par siège</span></p>
+    <ul class="coches">
+      <li>Comble l'espace entre le siège avant et la console</li>
+      <li>Une fente pour ranger le téléphone</li>
+      <li>Une ouverture pour la boucle de ceinture</li>
+      <li>Se glisse à la main, sans forcer : aucun outil, aucune colle</li>
+    </ul>
+    <fieldset class="sw" id="sw"><legend>Couleur : <b id="nomc">Noir</b></legend></fieldset>
+    <fieldset class="offres"><legend>Quantité</legend>
+      <label class="offre"><input type="radio" name="offre" value="1" checked><span><b>1 lot · 2 pièces</b><small>Pour une voiture</small></span><span class="o-p">24,90 €</span></label>
+      <label class="offre"><span class="badge">Meilleur prix par lot</span><input type="radio" name="offre" value="2"><span><b>2 lots · 4 pièces</b><small>Pour deux voitures · 19,95 € le lot</small><small class="eco">9,90 € d'économie par rapport à 2 × 1 lot</small></span><span class="o-p">39,90 €</span></label>
+    </fieldset>
+    <button class="ajout" type="button" id="ajout">Ajouter au panier · <span id="prixb">24,90 €</span></button>
+    <ul class="garanties">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Paiement sécurisé</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.5-5.8"/><path d="M4 4v5h5"/></svg>14 jours pour changer d'avis</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8"/></svg>Service client en français</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h12v10H2zM14 9h4l3 3v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Livraison avec numéro de suivi</li>
+    </ul>
+    <details class="acc"><summary>Caractéristiques</summary><div><dl>
+      <dt>Contenu</dt><dd>2 pièces : côté conducteur et côté passager</dd>
+      <dt>Dimensions</dt><dd>40 × 7 cm (mesures du fabricant)</dd>
+      <dt>Couleurs</dt><dd>Noir, café, beige, rouge</dd>
+      <dt>Pose</dt><dd>À la main, sans outil ni colle</dd>
+    </dl></div></details>
+    <details class="acc"><summary>Livraison et retours</summary><div>Chaque commande part avec un numéro de suivi. Le délai réel, mesuré sur notre propre commande test, est indiqué sur la page Livraison et retours. Vous avez 14 jours après réception pour changer d'avis.</div></details>
+  </div>
+</div></section>
+
+<div class="bande-defile" aria-hidden="true"><div class="defile"><span>Le téléphone</span><span>Les clés</span><span>Les frites</span><span>Le ticket de parking</span><span>Les pièces</span><span>Le stylo</span><span>Le téléphone</span><span>Les clés</span><span>Les frites</span><span>Le ticket de parking</span><span>Les pièces</span><span>Le stylo</span></div></div>
+
+<section class="nuit band wrap"><div class="inner duo">
+  <div class="texte">
+    <h2>Ce qu'il avale.</h2>
+    <p class="muted">Entre le siège avant et la console, il reste un espace étroit. Tout ce qui glisse finit dedans. Pour le récupérer, il faut s'arrêter, reculer le siège et y plonger la main.</p>
+    <ul class="situ">
+      <li><i>1</i>Le téléphone, au moment où il sonne.</li>
+      <li><i>2</i>Les clés, juste avant de partir.</li>
+      <li><i>3</i>Les frites du drive.</li>
+      <li><i>4</i>Le ticket, devant la barrière du parking.</li>
+      <li><i>5</i>Les pièces, les stylos, les bouchons.</li>
+    </ul>
+  </div>
+  <div class="fig" role="img" aria-label="Dessin : un téléphone, des clés et des frites tombent dans l'espace noir entre le siège et la console">
+    <svg viewBox="0 0 480 400" preserveAspectRatio="xMidYMax slice">
+      <defs>
+        <linearGradient id="siege" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4A4A52"/><stop offset="1" stop-color="#26262C"/></linearGradient>
+        <linearGradient id="console" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A3A42"/><stop offset="1" stop-color="#1E1E23"/></linearGradient>
+        <linearGradient id="trou" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050506"/><stop offset="1" stop-color="#000"/></linearGradient>
+      </defs>
+      <rect x="196" y="190" width="92" height="210" fill="url(#trou)"/>
+      <g class="chute"><g transform="translate(214 120) rotate(-14)"><rect width="48" height="92" rx="9" fill="#1A1A1F" stroke="#8A8A94" stroke-width="2.5"/><rect x="5" y="8" width="38" height="70" rx="4" fill="#2F3B52"/></g></g>
+      <g class="chute b"><g transform="translate(236 150)"><circle r="13" fill="none" stroke="#C9C9D1" stroke-width="5"/><path d="M10 6l30 14m-10-5l-4 9m12-3l-4 8" stroke="#C9C9D1" stroke-width="5" stroke-linecap="round"/></g></g>
+      <g class="chute c"><g transform="translate(222 140)"><rect width="9" height="44" rx="3" fill="#F2B33D" transform="rotate(-20)"/><rect x="16" width="9" height="40" rx="3" fill="#E9A42A" transform="rotate(12)"/><rect x="30" y="6" width="9" height="42" rx="3" fill="#F5C258" transform="rotate(-6)"/></g></g>
+      <path d="M0 170 C60 150 150 150 200 176 C214 184 214 200 212 222 L206 400 L0 400 Z" fill="url(#siege)"/>
+      <path d="M16 196 C70 178 150 178 192 198" fill="none" stroke="#6B6B75" stroke-width="2" stroke-dasharray="6 6"/>
+      <path d="M272 214 C274 196 288 188 306 186 L480 176 L480 400 L280 400 Z" fill="url(#console)"/>
+      <path d="M306 186 L480 176" stroke="#55555F" stroke-width="3"/>
+      <ellipse cx="392" cy="222" rx="42" ry="14" fill="#0C0C0F" stroke="#4A4A54" stroke-width="2"/>
+    </svg>
+  </div>
+</div></section>
+
+<section class="band wrap"><div class="inner">
+  <div class="titre-sec"><h2>Une pièce, trois rôles.</h2><p>Une pièce rigide qui se glisse le long de la console, avec une fente de rangement et une ouverture pour la boucle de ceinture.</p></div>
+  <div class="roles">
+    <article class="role"><img src="photos/04.jpg" alt="Cache-espace noir posé le long de la console, à côté du porte-gobelet" loading="lazy"><div><h3>Il comble l'espace</h3><p>Il se glisse entre le siège et la console. L'espace où tout tombait est occupé.</p></div></article>
+    <article class="role"><img src="photos/02.jpg" alt="Téléphone rangé dans la fente du cache-espace" loading="lazy"><div><h3>Le téléphone a sa place</h3><p>La longue fente du dessus accueille le téléphone au lieu de le laisser glisser.</p></div></article>
+    <article class="role"><img src="photos/03.jpg" alt="Boucle de ceinture passée dans l'ouverture du cache-espace" loading="lazy"><div><h3>La boucle reste accessible</h3><p>La boucle de ceinture passe dans l'ouverture prévue. Vérifiez toujours qu'elle reste libre.</p></div></article>
+  </div>
+</div></section>
+
+<section class="gris band wrap" id="pose"><div class="inner pose">
+  <div>
+    <div class="titre-sec"><h2>En 3 gestes.</h2><p>Aucun outil, aucune colle. Il se retire de la même façon.</p></div>
+    <ol class="etapes">
+      <li><b>1</b><div><h3>Reculez le siège</h3><p>Pour dégager l'espace le long de la console.</p></div></li>
+      <li><b>2</b><div><h3>Glissez le cache</h3><p>À la main, sans forcer, en passant la boucle de ceinture dans l'ouverture.</p></div></li>
+      <li><b>3</b><div><h3>Remettez le siège</h3><p>Vérifiez que la boucle de ceinture reste libre et accessible. C'est posé.</p></div></li>
+    </ol>
+  </div>
+  <div class="video"><img src="photos/04.jpg" alt="" loading="lazy"><div><span aria-hidden="true">▶</span>Ici : la vraie vidéo de pose, tournée avec notre échantillon.</div></div>
+</div></section>
+
+<section class="band wrap" id="mesures"><div class="inner mesures">
+  <img src="photos/05.jpg" alt="Deux cache-espaces noirs avec leurs mesures : 40 cm de long, 7 cm de large" loading="lazy">
+  <div>
+    <h2>Les mesures.</h2>
+    <div class="chiffres">
+      <div><b>40 cm</b><span>de long</span></div>
+      <div><b>7 cm</b><span>de large</span></div>
+      <div><b>2</b><span>pièces par lot</span></div>
+      <div><b>4</b><span>couleurs</span></div>
+    </div>
+    <p class="conseil">Mesures du fabricant. Avant de commander, regardez l'espace entre votre siège et la console, siège avancé et reculé. Nos propres mesures (épaisseur, écart conseillé) seront ajoutées après le test de l'échantillon.</p>
+  </div>
+</div></section>
+
+<section class="gris band wrap" id="couleurs"><div class="inner">
+  <div class="titre-sec"><h2>Quatre couleurs.</h2><p>Choisissez celle qui se fond dans votre intérieur. Les teintes peuvent varier légèrement selon l'écran.</p></div>
+  <div class="teintes" id="teintes"></div>
+</div></section>
+
+<section class="band wrap"><div class="inner">
+  <div class="titre-sec"><h2>Sans ou avec.</h2></div>
+  <div class="compare">
+    <div class="col sans"><h3>Sans</h3><ul><li>Les objets tombent dans l'espace</li><li>Il faut reculer le siège pour les récupérer</li><li>Miettes et poussière s'y accumulent</li></ul></div>
+    <div class="col avec"><h3>Avec Carnestly</h3><ul><li>L'espace est comblé</li><li>Le téléphone a sa fente</li><li>Il se retire à la main quand vous voulez</li></ul></div>
+  </div>
+</div></section>
+
+<section class="gris band wrap" id="faq"><div class="inner faq">
+  <div class="titre-sec"><h2>Vos questions.</h2></div>
+  <details class="acc"><summary>Est-ce qu'il ira dans ma voiture ?</summary><div>Cela dépend de l'espace entre votre siège et la console, de la forme de la console, de la boucle de ceinture et des équipements de sécurité. Regardez les mesures ci-dessus avant de commander. Nos mesures exactes seront ajoutées après nos propres tests.</div></details>
+  <details class="acc"><summary>Pourquoi un lot de 2 ?</summary><div>Une pièce pour le côté conducteur, une pour le côté passager.</div></details>
+  <details class="acc"><summary>Comment le poser ?</summary><div>À la main, sans outil ni colle. Reculez le siège, glissez le cache sans forcer en passant la boucle de ceinture dans l'ouverture, remettez le siège et vérifiez que la boucle reste libre.</div></details>
+  <details class="acc"><summary>Et si mon siège a un airbag ?</summary><div>Ne placez rien dans une zone d'airbag : regardez la notice de votre véhicule. En cas de doute sur l'emplacement ou la compatibilité, n'installez pas le produit et demandez confirmation au constructeur.</div></details>
+  <details class="acc"><summary>Quelles couleurs existent ?</summary><div>Noir, café, beige et rouge. Les teintes peuvent varier légèrement selon l'écran.</div></details>
+  <details class="acc"><summary>Quand vais-je le recevoir ?</summary><div>Chaque commande a un numéro de suivi. Le délai réel est indiqué sur la page Livraison et retours.</div></details>
+  <details class="acc"><summary>Et s'il ne me convient pas ?</summary><div>Vous avez 14 jours après réception pour changer d'avis. Tout est expliqué sur la page Livraison et retours.</div></details>
+  <details class="acc"><summary>Comment vous joindre ?</summary><div>Par e-mail, en français, depuis la page Contact.</div></details>
+</div></section>
+
+<section class="nuit band wrap fin" id="fin"><div class="inner">
+  <h2>Le trou noir, c'est fini.</h2>
+  <p class="muted">Deux pièces, trois gestes, et l'espace est comblé.</p>
+  <a class="btn" href="#top">Choisir ma couleur · 24,90 €</a>
+</div></section>
+</main>
+
+<footer class="pied wrap"><div class="inner">
+  <a class="logo" href="#top">CARNESTLY<b>.</b></a>
+  <nav aria-label="Informations"><a href="#faq">Livraison et retours</a><a href="#faq">Conditions de vente</a><a href="#faq">Mentions légales</a><a href="#faq">Confidentialité</a><a href="#faq">Formulaire de rétractation</a><a href="#faq">Contact</a></nav>
+  <p>© 2026 Carnestly · Photos : fabricant · Maquette, liens inactifs</p>
+</div></footer>
+
+<div class="collant" id="collant" aria-hidden="true">
+  <img id="cimg" src="photos/10.jpg" alt="">
+  <div><b>Cache-espace · lot de 2</b><span id="cinfo">Noir · 24,90 €</span></div>
+  <button type="button" id="cbtn" tabindex="-1">Ajouter</button>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+  const $ = s => document.querySelector(s);
+  const photos = [
+    {f:'02', c:'noir', a:"Cache-espace noir posé, téléphone dans la fente, boucle de ceinture dans l'ouverture"},
+    {f:'04', c:'noir', a:"Cache-espace posé le long de la console, à côté du porte-gobelet"},
+    {f:'03', c:'noir', a:"Gros plan : la boucle de ceinture passe dans l'ouverture"},
+    {f:'05', c:'noir', a:"Mesures du fabricant : 40 cm de long, 7 cm de large"},
+    {f:'10', c:'noir', a:"Lot de 2 cache-espaces, couleur noir"},
+    {f:'09', c:'cafe', a:"Lot de 2 cache-espaces, couleur café, tenus à la main"},
+    {f:'08', c:'beige', a:"Lot de 2 cache-espaces, couleur beige"},
+    {f:'07', c:'rouge', a:"Lot de 2 cache-espaces, couleur rouge"}
+  ];
+  const teintes = [
+    {id:'noir', nom:'Noir', hex:'#1B1B1E', f:'10'},
+    {id:'cafe', nom:'Café', hex:'#6B4A36', f:'09'},
+    {id:'beige', nom:'Beige', hex:'#D9C3A0', f:'08'},
+    {id:'rouge', nom:'Rouge', hex:'#7A2027', f:'07'}
+  ];
+  const offres = {'1':{p:'24,90 €', d:'soit 12,45 € par siège'}, '2':{p:'39,90 €', d:'soit 19,95 € le lot de 2 pièces'}};
+  const vue = $('#vue'), vign = $('#vign');
+  vue.innerHTML = photos.map(p => `<figure><img src="photos/${p.f}.jpg" alt="${p.a}" ${p.f==='02'?'':'loading="lazy"'}></figure>`).join('');
+  vign.innerHTML = photos.map((p,i) => `<button type="button" data-i="${i}" aria-label="Photo ${i+1}"><img src="photos/${p.f}.jpg" alt=""></button>`).join('');
+  $('#sw').insertAdjacentHTML('beforeend', teintes.map((t,i) => `<label><input type="radio" name="couleur" value="${t.id}" ${i?'':'checked'}><i style="background:${t.hex}"></i>${t.nom}</label>`).join(''));
+  $('#teintes').innerHTML = teintes.map(t => `<button class="teinte" type="button" data-c="${t.id}"><img src="photos/${t.f}.jpg" alt="Lot de 2, couleur ${t.nom.toLowerCase()}" loading="lazy"><span>${t.nom}<em>Choisir</em></span></button>`).join('');
+  let cur = 0, couleur = 'noir', offre = '1', nb = 0;
+  const go = i => { i = Math.max(0, Math.min(photos.length-1, i)); vue.scrollTo({left: i*vue.clientWidth, behavior:'smooth'}); };
+  const mark = () => {
+    $('#compte').textContent = `${cur+1} / ${photos.length}`;
+    [...vign.children].forEach((b,i) => b.setAttribute('aria-current', i===cur));
+  };
+  vue.addEventListener('scroll', () => { const i = Math.round(vue.scrollLeft / vue.clientWidth); if (i !== cur) { cur = i; mark(); } }, {passive:true});
+  vign.addEventListener('click', e => { const b = e.target.closest('button'); if (b) go(+b.dataset.i); });
+  $('#prec').onclick = () => go(cur-1);
+  $('#suiv').onclick = () => go(cur+1);
+  vue.addEventListener('keydown', e => { if (e.key==='ArrowRight') { e.preventDefault(); go(cur+1); } if (e.key==='ArrowLeft') { e.preventDefault(); go(cur-1); } });
+  const maj = () => {
+    const t = teintes.find(x => x.id===couleur), o = offres[offre];
+    $('#nomc').textContent = t.nom;
+    $('#prix').textContent = o.p; $('#detail').textContent = o.d; $('#prixb').textContent = o.p;
+    $('#cimg').src = `photos/${t.f}.jpg`;
+    $('#cinfo').textContent = `${t.nom} · ${offre==='1'?'1 lot':'2 lots'} · ${o.p}`;
+  };
+  const choisir = c => {
+    couleur = c;
+    const r = document.querySelector(`input[name=couleur][value=${c}]`); if (r) r.checked = true;
+    const i = photos.findIndex(p => p.f === teintes.find(x => x.id===c).f); go(i); maj();
+  };
+  $('#sw').addEventListener('change', e => choisir(e.target.value));
+  document.querySelectorAll('input[name=offre]').forEach(r => r.addEventListener('change', () => { offre = r.value; maj(); }));
+  $('#teintes').addEventListener('click', e => { const b = e.target.closest('.teinte'); if (!b) return; choisir(b.dataset.c); $('#top').scrollIntoView({behavior:'smooth'}); });
+  let tId;
+  const ajouter = () => {
+    nb += offre==='1' ? 1 : 2; $('#nb').textContent = nb;
+    const t = $('#toast'); t.textContent = 'Ajouté au panier. Maquette : aucun achat réel.'; t.classList.add('on');
+    clearTimeout(tId); tId = setTimeout(() => t.classList.remove('on'), 2600);
+  };
+  $('#ajout').onclick = ajouter; $('#cbtn').onclick = ajouter;
+  const bar = $('#collant'); let voitBouton = true, voitFin = false;
+  const maj2 = () => { const on = !voitBouton && !voitFin && $('#ajout').getBoundingClientRect().top < 0; bar.classList.toggle('on', on); bar.setAttribute('aria-hidden', !on); $('#cbtn').tabIndex = on ? 0 : -1; };
+  const obs = new IntersectionObserver(es => { es.forEach(e => { if (e.target.id==='ajout') voitBouton = e.isIntersecting; else voitFin = e.isIntersecting; }); maj2(); });
+  obs.observe($('#ajout')); obs.observe($('#fin'));
+  mark(); maj();
+}
+</script>
