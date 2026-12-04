@@ -381,3 +381,12 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   promos vraies : livraison offerte (doc 01), 2e lot à 15 € (calcul exact), −10 % contre l'e-mail (**à valider**).
 - Refusé : faux comptes à rebours, fausse rareté, faux avis, prix barrés inventés (doc 07 §6).
 - Codex : tâche 13 passée en priorité 4 avec la relecture juridique des nouvelles promos ; tâche 14 (images) inchangée.
+
+## 04/12/2026 — Connexion Shopify : diagnostic
+- Le connecteur Shopify de claude.ai n'a pas de connexion à lui (« sans authentification ») : le déconnecter puis le
+  reconnecter réussit tout de suite, sans lien. Ce n'est pas là qu'on choisit la boutique.
+- Outil « changer de boutique » appelé le 04/12 : « Aucune boutique n'est connectée ; le prochain appel demandera à
+  l'utilisateur d'autoriser une boutique ». Il n'y a donc **pas de mauvaise boutique** branchée (BLOOPI non touchée).
+- Cette autorisation de boutique ne peut pas s'ouvrir depuis une conversation Claude Code dans le cloud (refus
+  « needs you to sign in again », même dans une conversation neuve, vérifié le 04/12). Piste : l'ouvrir depuis une
+  conversation claude.ai classique (bouton d'autorisation Shopify), choisir Carnestly, puis réessayer ici.
