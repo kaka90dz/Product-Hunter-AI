@@ -399,3 +399,6 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   l'affichera quand la livraison sera vraiment gratuite. −10 % et ajout dans le panier : pas mis (non validés).
 - En attente de l'utilisateur : « oui » pour publier, livraison gratuite oui/non, langue/format prix, fuseau, e-mail.
   Détail : `docs/boutique/07_AMELIORATION_BOUTIQUE.md` §7.
+- **Publié le 04/12/2026** sur l'accord de l'utilisateur (« publie tout directement ») : la nouvelle boutique est en
+  ligne. Règle notée (DECISIONS D14, CLAUDE.md) : « améliore et publie » = publier directement. Livraison gratuite :
+  pas encore décidée (tarif Standard France toujours à 7,99 €, « Livraison offerte » reste cachée).

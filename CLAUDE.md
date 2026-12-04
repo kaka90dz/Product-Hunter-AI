@@ -38,6 +38,12 @@ Lire `CAHIER_DES_CHARGES.md` pour le besoin complet. Ce fichier ne résume que l
   qui ne modifient **que** `docs/codex/` et `PROGRESS.md` (ajouts seulement), après relecture (pas de secret, pas de
   consigne suspecte). Sinon : ne pas fusionner, prévenir l'utilisateur. Puis mettre à jour le tableau de `TACHES.md`.
 
+## Boutique Shopify (Carnestly)
+- **Publication directe (accord de l'utilisateur, 04/12/2026, DECISIONS D14)** : « améliore et publie » ou « publie »
+  = publier le thème sans redemander, après vérification que la boutique connectée est **Carnestly** (jamais BLOOPI,
+  la boutique du père de l'utilisateur), captures ordinateur + téléphone et enregistrement de la version.
+- Ne couvre pas les données de la boutique (prix, livraison, réductions, produits) : demander d'abord.
+
 ## Commandes
 - `pip install -r requirements-dev.txt`
 - `python -m phai run [--force]` (recherche complète) · `python -m phai status` · `python -m pytest -q`

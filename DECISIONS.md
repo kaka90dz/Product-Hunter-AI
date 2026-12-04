@@ -77,6 +77,13 @@ autorité, étiquette IA). Boutique Carnestly, 24,90 € le lot. Échantillon co
 `docs/FOURNISSEUR_CACHE_ESPACE.md`, commandées par l'utilisateur lui-même. Le chiffon reste en réserve (vidéo réelle
 obligatoire).
 
+**D14 — Publication directe de la boutique (04/12/2026).** Demande de l'utilisateur : « Publie tout directement. Et
+quand je te demande d'améliorer et de publier, ça veut dire qu'il faut que tu publies tout directement. » Donc, quand
+la demande dit « améliore et publie » (ou « publie »), Claude publie le thème Carnestly lui-même, sans redemander,
+après : vérification que la boutique connectée est **Carnestly** (jamais BLOOPI), captures ordinateur + téléphone,
+enregistrement de la version. Ne couvre **pas** les changements de données de la boutique (prix, tarifs de livraison,
+codes de réduction, produits) ni les promesses non validées : ceux-là restent à demander. Premier thème publié le 04/12.
+
 ## Limitations connues
 - Extraction par règles : du bruit possible (ex. « hunger games » vient des tendances) ; seuil de 2 créateurs.
 - Un même produit dans deux langues = deux fiches tant qu'il n'est pas fusionné.
