@@ -402,3 +402,16 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 - **Publié le 04/12/2026** sur l'accord de l'utilisateur (« publie tout directement ») : la nouvelle boutique est en
   ligne. Règle notée (DECISIONS D14, CLAUDE.md) : « améliore et publie » = publier directement. Livraison gratuite :
   pas encore décidée (tarif Standard France toujours à 7,99 €, « Livraison offerte » reste cachée).
+
+## 04/12/2026 — Titres clairs, livraison offerte, règle « approuve à ma place », audit Codex
+- **Livraison gratuite France** réglée dans Shopify : « Livraison offerte (avec suivi) » 0 €, Express 10,99 €
+  (ancien Standard 7,99 € supprimé). Page « Livraison et retours » corrigée (Belgique non configurée = non promise).
+- **Skills installés** (vérifiés, licence MIT) : `.claude/skills/copywriting` et `.claude/skills/cro`, source
+  coreyhaines31/marketingskills ; détail dans `.claude/skills/SOURCES.md`. Rien de pertinent trouvé sur Reddit.
+- **Titres réécrits** (fini « Fin du trou noir. ») + « Livraison offerte » affichée partout ; captures ordinateur +
+  téléphone ; **publié**. Détail et tableau avant/après : `docs/boutique/07_AMELIORATION_BOUTIQUE.md` §8.
+- **D15** : Claude agit directement sur Carnestly et rend compte après (sauf dépense, prix/réduction, suppression
+  difficile à annuler, autre boutique — jamais BLOOPI). Pour l'application : mode Auto choisi par l'utilisateur.
+- **Codex tâche 15** (priorité 1) : audit indépendant de la boutique en ligne avec les mêmes skills ; s'il a le MCP
+  Shopify, il travaille sur une copie non publiée du thème (règles ajoutées dans `AGENTS.md`).
+

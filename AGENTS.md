@@ -55,3 +55,14 @@ Quotas gratuits partagés avec Claude : économiser (pas de boucles inutiles), n
   `docs/codex/TACHES.md` (crédits d'utilisation limités), avec sa branche et sa pull request.
 - Chaque pull request ne doit modifier **que** `docs/codex/` et la fin de `PROGRESS.md` : Claude vérifie ce point
   avant toute fusion.
+
+## Boutique Shopify (si tu as le MCP Shopify)
+- La seule boutique du projet est **Carnestly**. Avant toute action : `store_info` doit répondre « Carnestly ». La
+  boutique **BLOOPI** appartient au père de l'utilisateur : n'y touche **jamais**, même en lecture pour un test ;
+  si elle est connectée, arrête-toi et écris-le.
+- C'est Claude qui modifie et publie le thème en ligne. Toi : lecture, et modifications **seulement sur une copie
+  non publiée** du thème (nom indiqué dans la tâche). Jamais de publication, jamais de changement de produit, prix,
+  livraison, réduction ou page, sauf si une tâche de `docs/codex/TACHES.md` le dit noir sur blanc.
+- Textes de la boutique : mêmes skills que Claude (`.claude/skills/copywriting/`, `.claude/skills/cro/`) ; les règles
+  de ce fichier passent avant celles des skills.
+

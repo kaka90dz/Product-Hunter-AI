@@ -17,6 +17,7 @@
 | 12 — Boutiques modèles : avis négatifs + pages de règles | ⏳ À faire (priorité 6) | — |
 | 13 — Relecture juridique des textes de l'aperçu Carnestly (+ promos de la v2) | ⏳ À faire (priorité 4) | — |
 | 14 — Images IA de la boutique (fidèles au produit) | ⏳ À faire (priorité 2) | — |
+| 15 — Audit de la boutique en ligne (textes + conversion), avec les mêmes skills que Claude | ⏳ À faire (priorité 1) | — |
 
 ## Consigne « Fais les tâches en attente » (prompt universel)
 Quand l'utilisateur écrit seulement « Fais les tâches en attente » (ou mentionne `@codex` avec cette phrase) :
@@ -331,3 +332,41 @@ fichier, outil et modèle utilisés, date, invite exacte, ce qui diffère du vra
 `PROGRESS.md` ; branche `codex/images-14`, pull request. Si ton outil d'images n'est pas disponible dans ta session,
 écris-le dans `PROGRESS.md` et arrête-toi. N'envoie aucune image sur un autre site, n'achète rien, ne crée aucun compte,
 ne modifie aucun autre fichier.
+
+## Tâche 15 — Audit de la boutique en ligne : textes et conversion (04/12/2026, priorité 1)
+
+**Contexte.** La boutique Carnestly est **publiée** (thème refait par Claude le 04/12). L'utilisateur a trouvé le
+titre « Fin du trou noir. » vague et peu vendeur ; Claude l'a remplacé le 04/12 par des titres concrets (« Bouchez
+l'espace entre le siège et la console. », etc.) en suivant deux skills installés dans le dépôt :
+`.claude/skills/copywriting/` et `.claude/skills/cro/` (source et vérification : `.claude/skills/SOURCES.md`).
+L'utilisateur veut **ton avis indépendant** : qu'est-ce qui reste vague, peu clair ou peu convaincant ? **Ta part,
+complémentaire** : Claude a écrit et publié, toi tu relis comme un client pressé et comme un expert en conversion.
+Lis d'abord `docs/boutique/07_AMELIORATION_BOUTIQUE.md` §7 et §8, puis les deux `SKILL.md` (et
+`copywriting/references/ai-tells.md`).
+
+**Ce que tu regardes.** La page d'accueil (= page d'achat), la page produit, le panier, la page « Livraison et
+retours », sur téléphone (390 px) en priorité puis ordinateur. Accès : la boutique en ligne (l'utilisateur te donne
+le lien) ou le MCP Shopify s'il t'a été donné (voir les règles ci-dessous). Ne cherche pas d'autre accès.
+
+**À produire.**
+1. Pour chaque section, dans l'ordre de la page : le texte actuel, ce qu'un client comprend en 3 secondes, et un
+   verdict **garder / changer**. Pour chaque « changer » : **la phrase exacte de remplacement** en français, et
+   pourquoi (règle du skill citée).
+2. Chaque promesse classée ✅ vérifiable / 🔶 à confirmer (échantillon, fournisseur) / ❌ à retirer. Rappel des
+   interdits : faux avis, faux prix barrés, compte à rebours, fausse rareté, fausse autorité, promesse de sécurité,
+   « universel », « compatible airbags ».
+3. Les **10 changements** à faire en premier, classés par effet attendu sur les ventes (méthode du skill `cro`),
+   avec ce qu'il faut pour chacun (texte, photo, réglage, preuve). Signale aussi ce qui gêne sur téléphone.
+
+**Si tu as le MCP Shopify.** Avant toute action : `store_info` doit répondre **Carnestly**. Si c'est une autre
+boutique (en particulier **BLOOPI**, la boutique du père de l'utilisateur) : arrête-toi tout de suite et écris-le.
+Tu peux lire le thème et les pages. Pour modifier, travaille **uniquement sur une copie non publiée** du thème en
+ligne, nommée « Codex – audit 15 » : applique-y tes propositions de texte, fais des captures téléphone + ordinateur,
+et note l'identifiant de la copie dans ton livrable. Claude relira et publiera. **Ne publie pas**, ne modifie pas le
+thème en ligne, ni les produits, prix, tarifs de livraison, codes de réduction ou pages de la boutique.
+
+**Livrable.** `docs/codex/boutique/AUDIT_15.md` (+ captures éventuelles dans `docs/codex/boutique/captures_15/`,
+moins de 1 Mo chacune), une ligne dans `PROGRESS.md`, branche `codex/audit-boutique-15`, pull request. Recherche
+web : 5 requêtes Serper maximum (pas obligatoire). N'achète rien, ne crée aucun compte, ne modifie aucun autre
+fichier du dépôt.
+

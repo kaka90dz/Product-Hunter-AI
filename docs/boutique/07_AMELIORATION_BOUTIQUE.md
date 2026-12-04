@@ -116,7 +116,7 @@ Connecteur vérifié sur **Carnestly** (m51f-bt0qpf-vk.myshopify.com, pas BLOOPI
 **Promesses gardées honnêtes**
 | Point | Situation réelle | Ce que fait le thème |
 |---|---|---|
-| Livraison offerte | ❌ **faux aujourd'hui** : tarifs Shopify France = Standard 7,99 € (gratuit dès 65 €), Express 10,99 € | texte **caché** derrière un réglage de thème « Afficher « Livraison offerte » » (Personnaliser > Paramètres du thème > Carnestly), décoché ; à cocher seulement après passage du tarif Standard à 0 € (accord de l'utilisateur) |
+| Livraison offerte | ✅ **vraie depuis le 04/12** (voir §8) ; avant : tarifs Shopify France = Standard 7,99 € (gratuit dès 65 €), Express 10,99 € | texte **caché** derrière un réglage de thème « Afficher « Livraison offerte » » (Personnaliser > Paramètres du thème > Carnestly), décoché ; à cocher seulement après passage du tarif Standard à 0 € (accord de l'utilisateur) |
 | Le 2e lot à 15 € | ✅ 39,90 − 24,90 = 15,00 € | calculé depuis les vrais prix (s'adapte si un prix change) |
 | 9,90 € d'économie | ✅ 2 × 24,90 − 39,90 | calculé |
 | Logos de paiement | ✅ ceux activés dans la boutique (Visa, Mastercard, Amex, PayPal, Diners, Discover le 04/12) | lus dans Shopify, pas écrits à la main |
@@ -128,3 +128,34 @@ Connecteur vérifié sur **Carnestly** (m51f-bt0qpf-vk.myshopify.com, pas BLOOPI
 **Reste à faire par l'utilisateur** : décider la livraison gratuite (tarif Standard
 France à 0 €) ; langue principale en français et format « 24,90 € » (aujourd'hui « €24,90 ») ; fuseau horaire
 Europe/Paris ; adresse e-mail de contact ; confirmer les 4 couleurs chez le fournisseur.
+
+## 8. Textes clairs et livraison offerte (04/12/2026, publié)
+
+**Pourquoi.** L'utilisateur : « la fin du trou noir, c'est pas beau […] je veux pas de phrases qui veulent rien
+dire ». Les titres ont été réécrits avec deux skills vérifiés et installés dans le dépôt (`.claude/skills/copywriting`
+et `.claude/skills/cro`, source : `.claude/skills/SOURCES.md`) : un titre dit **ce que fait le produit** ou **la
+question du client**, sans formule vague ; chaque promesse est vérifiable.
+
+| Section | Avant | Après |
+|---|---|---|
+| Titre d'achat | Fin du trou noir. | Bouchez l'espace entre le siège et la console. |
+| Sous-titre | (formule générale) | Deux caches se glissent à la main, côté conducteur et côté passager. Le téléphone, les clés et les frites restent hors du trou. |
+| Problème | Ce qu'il avale. | Votre téléphone est encore tombé sous le siège ? |
+| Rôles | Une pièce, trois rôles. | Ce que fait chaque cache. |
+| Pose | En 3 gestes. | Posé en 3 gestes, sans outil. |
+| Mesures | Les mesures. | Vérifiez la place avant de commander. |
+| Couleurs | Quatre couleurs. | Choisissez la couleur de votre intérieur. |
+| Comparaison | Sans ou avec. / Sans | Avant et après la pose. / Sans cache-espace |
+| FAQ | Vos questions. | Questions avant de commander. |
+| Dernier appel | Le trou noir, c'est fini. | 24,90 € le lot de 2, livraison offerte. (prix lu dans Shopify) |
+| Bouton final | Choisir ma couleur · 24,90 € | Choisir ma couleur (le prix est déjà dans le titre) |
+
+**Livraison offerte : maintenant vraie** ✅. Réglage Shopify (Paramètres > Expédition et livraison, zone France) :
+tarif « Livraison offerte (avec suivi) » à 0 €, Express 10,99 € ; l'ancien tarif Standard 7,99 € est supprimé. La
+page « Livraison et retours » et la réponse FAQ le disent ; la Belgique n'est pas configurée (pas promise). Le
+réglage du thème « Afficher « Livraison offerte » » est coché : bandeau, pastilles, garanties et dernier appel
+l'affichent. Titres un peu plus petits (plus lisibles, 4 lignes au plus sur téléphone). Captures ordinateur +
+téléphone vérifiées, version enregistrée et **publiée le 04/12/2026** (décisions D14 et D15).
+
+**Deuxième avis.** Audit indépendant confié à Codex (tâche 15, `docs/codex/TACHES.md`).
+
