@@ -440,3 +440,8 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   langue principale encore `en`, fuseau America/New_York, e-mail provisoire, format « €24,90 » (à faire par
   l'utilisateur dans l'administration).
 
+## 04/12/2026 — Règle D16 : une seule pièce par image
+- L'utilisateur a vu Codex générer des images avec deux pièces : refusé. Règle notée (DECISIONS D16, CLAUDE.md, tâche
+  Codex 14) : une seule pièce à l'écran dans toutes les images et vidéos ; le lot de 2 se dit dans le texte. Les
+  photos de couleur du fabricant (paires) seront remplacées par les images de Codex une fois validées.
+

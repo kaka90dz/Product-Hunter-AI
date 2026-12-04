@@ -324,12 +324,14 @@ ceinture. Couleurs : noir, café, beige, rouge. La forme, les proportions, la fe
 **identiques** aux photos jointes.
 
 **À produire** (JPEG ou WebP, moins de 1,5 Mo chacune, nom qui finit par `_IA`) :
-1. Les 4 couleurs côte à côte, fond blanc, vue de dessus (format carré) ; puis la **couleur café seule** sur fond
+1. Les 4 couleurs côte à côte, **une seule pièce par couleur**, fond blanc, vue de dessus (format carré) ; puis la **couleur café seule** sur fond
    blanc, même angle que les photos noir / beige / rouge.
 2. Une image d'ambiance : intérieur de voiture moderne **sans marque visible**, cache-espace noir posé côté
    conducteur, boucle de ceinture dans l'ouverture (carré et 4:5).
 3. Une grande image pour ordinateur (16:9) : même scène, plus large, espace vide à gauche pour le texte.
 4. Une image « problème » : téléphone tombé dans l'espace entre siège et console, **sans** le produit (carré).
+
+**Une seule pièce par image (demande de l'utilisateur, 04/12/2026, DECISIONS D16).** « Certes, on va le vendre en lot de 2. Mais dans les photos, il faut que ça soit à chaque fois une seule unité. […] Ils vont poser un seul, mais nous, on va le vendre par lot de 2. » Chaque image montre **un seul** cache-espace, jamais deux ; pour les 4 couleurs : **une seule pièce par couleur**. Le « lot de 2 » se dit dans les textes de la boutique, pas dans l'image. Une image qui montre deux pièces n'est pas gardée.
 
 **Règles.** Aucun texte, logo, marque de voiture ni visage dans l'image (mains autorisées). Aucune image qui montre
 une **performance** (« ça tient tout », avant / après qui sert de preuve) : la preuve viendra de vraies vidéos. Rien

@@ -46,6 +46,7 @@ Lire `CAHIER_DES_CHARGES.md` pour le besoin complet. Ce fichier ne résume que l
   réglages, réglages de boutique qui appliquent une décision déjà prise comme la livraison gratuite), puis rendre
   compte. Demander d'abord seulement : dépense, prix ou code de réduction, suppression difficile à annuler, autre
   boutique (jamais BLOOPI), données personnelles vers un service extérieur.
+- Visuels (photos, images IA, vidéos) : **un seul cache-espace à l'écran** (D16) ; le lot de 2 se dit dans le texte.
 - Textes de la boutique : appliquer `.claude/skills/copywriting` et `.claude/skills/cro` (titres clairs et précis, pas
   de formule vague, chaque promesse vérifiable). Les règles du projet passent avant celles des skills.
 

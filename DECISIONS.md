@@ -96,6 +96,11 @@ autre boutique, **jamais BLOOPI** ; l'envoi de données personnelles à un servi
 bougent pas : aucune fausse promesse, aucun faux avis, rien d'inventé. Côté application, c'est l'utilisateur qui
 choisit le mode **Auto** (menu à côté de la zone de saisie) pour ne plus avoir à approuver chaque action.
 
+**D16 — Une seule pièce par image (04/12/2026).** Demande de l'utilisateur : « Certes, on va le vendre en lot de 2. Mais dans les photos, il faut que ça soit à chaque fois une seule unité. […] Ils vont poser un seul, mais nous, on va le vendre par lot de 2. » Donc
+toutes les images et vidéos (photos de boutique, images IA, vidéos IA, démos filmées) montrent **un seul**
+cache-espace à la fois ; une image des couleurs montre une seule pièce par couleur. Le lot de 2 est dit par le texte
+(titre, offre, prix). Les photos du fabricant qui montrent une paire restent en attendant leur remplacement.
+
 ## Limitations connues
 - Extraction par règles : du bruit possible (ex. « hunger games » vient des tendances) ; seuil de 2 créateurs.
 - Un même produit dans deux langues = deux fiches tant qu'il n'est pas fusionné.
