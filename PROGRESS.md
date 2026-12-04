@@ -433,3 +433,10 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 
 ### 04/12/2026 — Codex : images boutique (tâche 14, en attente des références)
 - ❓ Photos de référence du produit non jointes à cette conversation ; tâche arrêtée conformément à `docs/codex/TACHES.md` (tâche 14). Outil de génération disponible, mais aucune image générée. Reprise après réception des photos montrant la forme, la fente, l’ouverture pour la boucle et les couleurs demandées ; tâche non terminée.
+
+## 04/12/2026 — Claude : relecture de la PR Codex #9 (tâche 14)
+- Codex s'est arrêté (photos de référence non jointes) : conforme à la consigne. Tâche 14 mise à jour : les 8 photos
+  sont publiques sur la fiche produit (lien JSON indiqué), à télécharger hors du dépôt. Réglages boutique vérifiés :
+  langue principale encore `en`, fuseau America/New_York, e-mail provisoire, format « €24,90 » (à faire par
+  l'utilisateur dans l'administration).
+

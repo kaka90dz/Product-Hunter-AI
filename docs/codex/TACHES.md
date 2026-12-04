@@ -16,7 +16,7 @@
 | 11 — Boutique : médiateur, pages légales, DSers, prix Shopify en euros | ⏳ À faire (priorité 5) | — |
 | 12 — Boutiques modèles : avis négatifs + pages de règles | ⏳ À faire (priorité 6) | — |
 | 13 — Relecture juridique des textes de l'aperçu Carnestly (+ promos de la v2) | ⏳ À faire (priorité 4) | — |
-| 14 — Images IA de la boutique (fidèles au produit) | ⏳ À faire (priorité 2) | — |
+| 14 — Images IA de la boutique (fidèles au produit) | ⏳ À refaire (priorité 2) : 1er essai arrêté (photos non jointes) ; les photos sont maintenant indiquées dans la tâche | #9 fusionnée (blocage noté) |
 | 15 — Audit de la boutique en ligne (textes + conversion), avec les mêmes skills que Claude | ✅ Fait (1er essai bloqué sur BLOOPI, puis repris sur Carnestly) ; croisé et appliqué en partie par Claude (doc 07 §9) | #10 et #11 fusionnées (par l'utilisateur) |
 
 ## Consigne « Fais les tâches en attente » (prompt universel)
@@ -308,6 +308,15 @@ fond blanc, des images d'ambiance, une grande image pour ordinateur. **Ta part, 
 code et la boutique, toi tu fais les images avec ton outil de génération d'images (inclus dans l'abonnement ChatGPT).
 Les photos de référence du produit **ne sont pas dans le dépôt** (dépôt public) : l'utilisateur les joint à ta
 demande. Sans photo jointe, arrête-toi et écris-le dans `PROGRESS.md`.
+
+**Mise à jour du 04/12/2026 (après ton 1er essai, PR #9).** Plus besoin que l'utilisateur joigne les photos : les
+8 photos de référence sont **publiques** sur la fiche produit de la boutique (vérifié par Claude le 04/12). Liste et
+adresses : https://m51f-bt0qpf-vk.myshopify.com/products/cache-espace-siege-auto.json (champ `images`, 1 179 × 1 179 px :
+01 pose téléphone + boucle, 02 pose console, 03 boucle de ceinture, 04 mesures, 05 noir, 06 café, 07 beige,
+08 rouge). Télécharge-les dans un dossier **hors du dépôt** (ex. `/tmp/ref14/`) : ne les ajoute **jamais** au dépôt
+(public) et ne les envoie sur aucun autre site que ton outil d'images. Si ton outil ne peut pas utiliser un fichier
+local comme référence, ou si l'adresse est bloquée par le réseau de ton environnement, écris-le dans `PROGRESS.md`
+et arrête-toi.
 
 **Le produit (ne rien inventer).** Lot de 2 pièces rigides moulées, environ 40 × 7 cm selon le fabricant, une longue
 fente sur le dessus (on peut y glisser un téléphone), une ouverture en boucle à l'arrière par où passe la boucle de
