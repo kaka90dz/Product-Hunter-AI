@@ -351,3 +351,6 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 
 ### 03/12/2026 — Codex : conditions fal.ai et kie.ai (tâche 08)
 - `docs/codex/PAIEMENT_SECONDE_08.md` : recharge, crédits, remboursements, confidentialité séparée des entrées/sorties et limites de non-entraînement ; fal acceptable avec réserves, kie risqué ; 17 avis Trustpilot lus, 31 recherches Serper, 3 recherches web et 2 appels Arctic Shift. Aucun compte, paiement ou génération ; blocage 403 de kie signalé.
+
+### 04/12/2026 — Codex : sons et relecture des scripts (tâche 10)
+- `docs/codex/SONS_ET_RELECTURE_10.md` : licences Meta/TikTok/CapCut/Pixabay/Mixkit et corrections ciblées des trois scripts, notamment la promesse de sécurité implicite ; 36 recherches Serper, sources datées et accès incomplets signalés. Aucun son téléchargé, compte créé ou contenu publié ; tâche 08 déjà fusionnée en PR nº 7 malgré le tableau non actualisé.
