@@ -390,3 +390,12 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 - Cette autorisation de boutique ne peut pas s'ouvrir depuis une conversation Claude Code dans le cloud (refus
   « needs you to sign in again », même dans une conversation neuve, vérifié le 04/12). Piste : l'ouvrir depuis une
   conversation claude.ai classique (bouton d'autorisation Shopify), choisir Carnestly, puis réessayer ici.
+
+## 04/12/2026 — Maquette appliquée sur Shopify (Carnestly), enregistrée sans publier
+- Connecteur vérifié sur **Carnestly** (pas BLOOPI). Produit : 8 photos, 4 couleurs × 2 offres = 8 variantes.
+- Thème : accueil = page d'achat complète (galerie, couleurs, lots, barre collante, photo qui vole au panier, bandeaux
+  qui défilent, sections animées, mesures, couleurs, FAQ) ; page produit : 4 bénéfices. Captures ordinateur + téléphone.
+- « Livraison offerte » **cachée** : la livraison coûte 7,99 € aujourd'hui (gratuite dès 65 €). Un réglage du thème
+  l'affichera quand la livraison sera vraiment gratuite. −10 % et ajout dans le panier : pas mis (non validés).
+- En attente de l'utilisateur : « oui » pour publier, livraison gratuite oui/non, langue/format prix, fuseau, e-mail.
+  Détail : `docs/boutique/07_AMELIORATION_BOUTIQUE.md` §7.

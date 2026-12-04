@@ -7,9 +7,8 @@ boutiques » ; il a fourni 9 captures de la fiche AliExpress du produit.
 ## 1. Où en est-on
 - **Maquette complète faite** (page privée de l'utilisateur sur claude.ai) : https://claude.ai/artifact/Xjmsg7b9unhgnyMnUTWXQz
   Code : `docs/boutique/maquette/carnestly.html` (les photos ne sont **pas** dans GitHub, voir §3).
-- **Pas encore appliquée sur Shopify** : la boutique a été enregistrée sur un compte Shopify, et le connecteur de
-  cette conversation n'a plus le droit d'y accéder (« needs you to sign in again »). À faire dans une **nouvelle
-  conversation**, après reconnexion du connecteur Shopify avec le compte qui possède Carnestly (§5).
+- **Appliquée sur Shopify le 04/12/2026** (boutique Carnestly, thème « New Theme ») : **enregistrée, pas encore
+  publiée**. Les visiteurs ne la verront qu'après le « oui » de l'utilisateur (§7).
 - Vérifié le 04/12/2026 dans un navigateur robot (390 px et 1 440 px) : aucune erreur, pas de défilement de côté,
   choix couleur + lot → prix et photo mis à jour, barre d'achat collante qui apparaît après le bouton.
 
@@ -95,3 +94,36 @@ fortune truquée, « vu à la télé ». Articles L112-1-1 et L121-4 du Code de 
 **Idées à décider par l'utilisateur (non ajoutées)** : garantie « satisfait ou remboursé » 30 jours au lieu des 14
 jours légaux (11/13 boutiques) ; offre 3 lots ; carrousel de vidéos verticales façon TikTok (dès que les vidéos IA
 existent, avec la mention « Images virtuelles · générées par IA »).
+
+## 7. Application sur Shopify (04/12/2026)
+Connecteur vérifié sur **Carnestly** (m51f-bt0qpf-vk.myshopify.com, pas BLOOPI). Fait :
+- **Produit** : 8 photos envoyées (4 de pose + 4 couleurs), options **Couleur** (Noir, Café, Beige, Rouge) ×
+  **Offre** (1 lot – 2 pièces 24,90 € / 2 lots – 4 pièces 39,90 €) = 8 variantes, une photo par couleur.
+- **Thème** (version enregistrée « Carnestly : page d'achat avec couleurs, galerie, barre collante et animations ») :
+  - accueil = page d'achat : galerie 8 photos (flèches, vignettes, compteur 1/8), titre « Fin du trou noir. », prix +
+    prix par siège, 4 bénéfices, pastilles de couleur (photos du produit), cartes de lot avec badge « Meilleur prix
+    par lot », bouton d'achat qui respire avec un reflet, logos de paiement réels de la boutique, garanties,
+    « Caractéristiques » et « Livraison et retours » ;
+  - barre d'achat collante (apparaît sous le bouton, se cache au dernier appel) ; photo qui vole vers le panier ;
+  - bandeau noir qui défile (en haut de toutes les pages) ; bandeau des objets avalés + dessin des objets qui tombent ;
+  - « Une pièce, trois rôles. », « En 3 gestes. », « Les mesures. » (chiffres qui comptent), « Quatre couleurs. »
+    (chaque carte choisit la couleur en haut), « Sans ou avec. », FAQ (question couleurs ajoutée), dernier appel ;
+  - sections qui montent en douceur au défilement ; tout s'arrête si l'appareil demande « moins d'animations ».
+- Vérifié : captures ordinateur (1 440 px) et téléphone (390 px) de l'accueil et de la page produit ; sur la page
+  produit, les bénéfices passent à 4 et le choix Couleur + Offre fonctionne.
+
+**Promesses gardées honnêtes**
+| Point | Situation réelle | Ce que fait le thème |
+|---|---|---|
+| Livraison offerte | ❌ **faux aujourd'hui** : tarifs Shopify France = Standard 7,99 € (gratuit dès 65 €), Express 10,99 € | texte **caché** derrière un réglage de thème « Afficher « Livraison offerte » » (Personnaliser > Paramètres du thème > Carnestly), décoché ; à cocher seulement après passage du tarif Standard à 0 € (accord de l'utilisateur) |
+| Le 2e lot à 15 € | ✅ 39,90 − 24,90 = 15,00 € | calculé depuis les vrais prix (s'adapte si un prix change) |
+| 9,90 € d'économie | ✅ 2 × 24,90 − 39,90 | calculé |
+| Logos de paiement | ✅ ceux activés dans la boutique (Visa, Mastercard, Amex, PayPal, Diners, Discover le 04/12) | lus dans Shopify, pas écrits à la main |
+| −10 % contre l'e-mail | 🔶 non validé | **pas mis** |
+| Panier : « Ajouter le 2e lot » | 🔶 | **pas mis** (le panier latéral du thème reste celui d'origine) |
+| Délai « livré entre le … et le … » | ❓ | **pas mis** |
+| Photos | 🔶 photos du fabricant | signalé sous la galerie |
+
+**Reste à faire par l'utilisateur** : dire « oui » pour publier ; décider la livraison gratuite (tarif Standard
+France à 0 €) ; langue principale en français et format « 24,90 € » (aujourd'hui « €24,90 ») ; fuseau horaire
+Europe/Paris ; adresse e-mail de contact ; confirmer les 4 couleurs chez le fournisseur.
