@@ -175,14 +175,82 @@ legend b{font-weight:500;color:var(--muted)}
 @media(min-width:900px){.achat-grid{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:56px}.galerie{position:sticky;top:16px;align-self:start}.duo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}.fig{min-height:460px}.roles{grid-template-columns:repeat(3,minmax(0,1fr))}.pose{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:start}.mesures{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}.collant{left:auto;right:24px;bottom:24px;border-radius:18px;border:1px solid var(--line);width:440px}.pied{padding-bottom:44px}}
 @media(max-width:899px){.pose .video{margin-top:16px;aspect-ratio:16/11}}
 @media(prefers-reduced-motion:reduce){.defile,.chute{animation:none}.chute{opacity:1;transform:translate(0,40px)}html{scroll-behavior:auto}}
+[hidden]{display:none!important}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 2px}
+.fin .chips{justify-content:center}
+.chip{display:inline-flex;align-items:center;background:var(--acc-soft);color:var(--acc-dark);font-weight:700;font-size:14px;padding:6px 12px;border-radius:99px;animation:pop .5s cubic-bezier(.2,.9,.3,1.4) both}
+.chip+.chip{animation-delay:.15s}
+.chip.vert{background:#E8F6EC;color:var(--ok)}
+.nuit .chip{background:#2A2A30;color:#FDBA74}
+.nuit .chip.vert{color:#86EFAC}
+@keyframes pop{from{transform:scale(.6);opacity:0}}
+.coches li{animation:monte .5s ease both}
+.coches li:nth-child(2){animation-delay:.1s}.coches li:nth-child(3){animation-delay:.2s}.coches li:nth-child(4){animation-delay:.3s}
+@keyframes monte{from{translate:0 10px;opacity:0}}
+.ajout{position:relative;overflow:hidden;animation:pouls 2.8s ease-in-out infinite}
+.ajout::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:brille 3.2s ease-in-out infinite;pointer-events:none}
+@keyframes brille{0%,55%{left:-60%}100%{left:130%}}
+@keyframes pouls{0%,100%{scale:1}50%{scale:1.02}}
+.badge{animation:balance 3s ease-in-out infinite}
+@keyframes balance{0%,86%,100%{rotate:0deg}90%{rotate:-5deg}95%{rotate:5deg}}
+.delai{margin:10px 0 0;text-align:center;font-weight:600;color:var(--ok)}
+.paiements{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:12px}
+.paiements span{border:1px solid var(--line);border-radius:6px;padding:3px 8px;font-size:12px;font-weight:700;color:var(--muted);background:#fff}
+.vue img{transition:transform .5s}
+.sw i{transition:transform .2s}
+.role,.teinte{transition:transform .25s,box-shadow .25s}
+@media(hover:hover){.vue figure:hover img{transform:scale(1.06)}.sw label:hover i{transform:scale(1.1)}.role:hover,.teinte:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(17,17,19,.12)}.garanties li:hover svg{animation:saute .5s}}
+@supports(animation-timeline:view()){.role,.etapes li,.chiffres div,.col,.teinte,.situ li,.faq .acc,.titre-sec,.mesures img{animation:apparait linear both;animation-timeline:view();animation-range:entry 0% entry 50%}}
+@keyframes apparait{from{opacity:0;translate:0 40px}}
+.voile{position:fixed;inset:0;z-index:7;background:rgba(17,17,19,.45);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.voile.on{opacity:1;visibility:visible}
+.tiroir{position:fixed;top:0;right:0;bottom:0;z-index:8;width:min(420px,100%);background:#fff;display:flex;flex-direction:column;transform:translateX(105%);visibility:hidden;transition:transform .3s cubic-bezier(.2,.8,.2,1),visibility .3s;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.tiroir.on{transform:none;visibility:visible}
+.t-tete{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}
+.t-tete h3{font-size:22px}
+.t-fermer{width:44px;height:44px;border:0;background:var(--soft);border-radius:50%;font-size:20px;cursor:pointer;color:var(--ink)}
+.t-ok{margin:14px 20px 0;background:#E8F6EC;color:var(--ok);font-weight:700;font-size:15px;border-radius:12px;padding:10px 14px}
+.t-corps{flex:1;overflow-y:auto;padding:16px 20px;display:grid;gap:14px;align-content:start}
+#tcorps{display:grid;gap:14px}
+.ligne{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:12px;align-items:center}
+.ligne img{width:72px;height:72px;border-radius:10px;object-fit:cover}
+.ligne small{display:block;color:var(--muted);font-size:14px}
+.retirer{border:0;background:none;padding:0;color:var(--muted);text-decoration:underline;font:13px Archivo,sans-serif;cursor:pointer}
+.vide{color:var(--muted)}
+.upsell{border:2px dashed var(--acc);border-radius:14px;padding:12px;display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--acc-soft);animation:pop .4s ease both}
+.upsell img{width:56px;height:56px;border-radius:8px;object-fit:cover}
+.upsell small{display:block;color:var(--muted);font-size:14px}
+.upsell button{border:0;border-radius:99px;background:var(--ink);color:#fff;font:700 15px Archivo,sans-serif;padding:10px 16px;cursor:pointer}
+.t-pied{border-top:1px solid var(--line);padding:16px 20px;display:grid;gap:10px}
+.t-total{display:flex;justify-content:space-between;font-weight:700;font-size:18px}
+.t-pied .ajout{animation:none}
+.vole{position:fixed;z-index:9;width:60px;height:60px;border-radius:12px;object-fit:cover;pointer-events:none;box-shadow:0 8px 20px rgba(0,0,0,.25);transition:transform .7s cubic-bezier(.5,-.3,.7,1),opacity .7s}
+.panier.saute span{animation:saute .5s}
+@keyframes saute{50%{scale:1.45}}
+.onglet{position:fixed;right:0;top:50%;z-index:4;translate:0 -50%;writing-mode:vertical-rl;rotate:180deg;background:var(--ink);color:#fff;border:0;border-radius:0 10px 10px 0;padding:14px 9px;font:700 14px Archivo,sans-serif;cursor:pointer}
+.onglet:hover{background:var(--acc)}
+.bienvenue{position:fixed;inset:0;z-index:10;display:grid;place-items:center;padding:16px;background:rgba(17,17,19,.55)}
+.bv{position:relative;width:min(440px,100%);background:#fff;border-radius:20px;overflow:hidden;animation:pop .35s ease both}
+.bv-haut{background:var(--ink);color:#fff;padding:28px 24px 22px;text-align:center;display:grid;gap:6px}
+.bv-haut b{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:60px;color:#FDBA74;line-height:1}
+.bv-haut p{color:#C9C9D1}
+.bv form,.bv-code{padding:20px 24px 24px;display:grid;gap:10px}
+.bv label{font-weight:600}
+.bv input{font:16px Archivo,sans-serif;padding:14px;border:1.5px solid #B9B9C2;border-radius:12px;width:100%}
+.bv .ajout{animation:none}
+.legal{font-size:13px;color:var(--muted)}
+.bv-code{text-align:center}
+.code{font-family:"Archivo Black",sans-serif;font-size:28px;letter-spacing:.04em;border:2px dashed var(--acc);border-radius:12px;padding:12px}
+.bv-x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.15);color:#fff;font-size:18px;cursor:pointer}
+@media(prefers-reduced-motion:reduce){.ajout,.ajout::after,.badge,.chip,.coches li,.upsell,.bv,.role,.etapes li,.chiffres div,.col,.teinte,.situ li,.faq .acc,.titre-sec,.mesures img{animation:none}.vue img,.tiroir,.vole,.role,.teinte{transition:none}}
 </style>
 
-<p class="mock">Maquette de la boutique Carnestly · rien n'est en vente sur cette page · photos du fabricant</p>
-<div class="annonce" aria-label="Nos engagements"><div class="defile"><span>Service client en français</span><span>14 jours pour changer d'avis</span><span>Paiement sécurisé</span><span>Livraison avec numéro de suivi</span><span>Service client en français</span><span>14 jours pour changer d'avis</span><span>Paiement sécurisé</span><span>Livraison avec numéro de suivi</span></div></div>
+<p class="mock">Maquette de la boutique Carnestly · rien n'est en vente sur cette page · promos proposées, à valider · photos du fabricant</p>
+<div class="annonce" aria-label="Nos engagements"><div class="defile"><span>Livraison offerte</span><span>Le 2e lot à 15 €</span><span>Service client en français</span><span>14 jours pour changer d'avis</span><span>Livraison offerte</span><span>Le 2e lot à 15 €</span><span>Service client en français</span><span>14 jours pour changer d'avis</span></div></div>
 <header class="tete wrap"><div class="inner">
   <a class="logo" href="#top">CARNESTLY<b>.</b></a>
   <nav aria-label="Menu"><a href="#pose">La pose</a><a href="#mesures">Mesures</a><a href="#couleurs">Couleurs</a><a href="#faq">Questions</a></nav>
-  <button class="panier" type="button" aria-label="Panier"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span id="nb">0</span></button>
+  <button class="panier" type="button" id="panierBtn" aria-label="Panier"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span id="nb">0</span></button>
 </div></header>
 
 <main id="top">
@@ -200,6 +268,7 @@ legend b{font-weight:500;color:var(--muted)}
     <h1>Fin du trou noir.</h1>
     <p class="sous">Téléphone, clés, frites : on comble l'espace où ils tombent, entre le siège et la console.</p>
     <p class="prix"><b id="prix">24,90 €</b><span id="detail">soit 12,45 € par siège</span></p>
+    <div class="chips"><span class="chip vert">✓ Livraison offerte</span><span class="chip">Le 2e lot à 15 €</span></div>
     <ul class="coches">
       <li>Comble l'espace entre le siège avant et la console</li>
       <li>Une fente pour ranger le téléphone</li>
@@ -209,14 +278,16 @@ legend b{font-weight:500;color:var(--muted)}
     <fieldset class="sw" id="sw"><legend>Couleur : <b id="nomc">Noir</b></legend></fieldset>
     <fieldset class="offres"><legend>Quantité</legend>
       <label class="offre"><input type="radio" name="offre" value="1" checked><span><b>1 lot · 2 pièces</b><small>Pour une voiture</small></span><span class="o-p">24,90 €</span></label>
-      <label class="offre"><span class="badge">Meilleur prix par lot</span><input type="radio" name="offre" value="2"><span><b>2 lots · 4 pièces</b><small>Pour deux voitures · 19,95 € le lot</small><small class="eco">9,90 € d'économie par rapport à 2 × 1 lot</small></span><span class="o-p">39,90 €</span></label>
+      <label class="offre"><span class="badge">Meilleur prix par lot</span><input type="radio" name="offre" value="2"><span><b>2 lots · 4 pièces</b><small>Pour deux voitures · le 2e lot à 15 €</small><small class="eco">9,90 € d'économie par rapport à 2 × 1 lot</small></span><span class="o-p">39,90 €</span></label>
     </fieldset>
     <button class="ajout" type="button" id="ajout">Ajouter au panier · <span id="prixb">24,90 €</span></button>
+    <p class="delai" id="delai" hidden></p>
+    <div class="paiements" aria-label="Moyens de paiement"><span>CB</span><span>Visa</span><span>Mastercard</span><span>Apple Pay</span><span>Google Pay</span></div>
     <ul class="garanties">
       <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Paiement sécurisé</li>
       <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.5-5.8"/><path d="M4 4v5h5"/></svg>14 jours pour changer d'avis</li>
       <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8"/></svg>Service client en français</li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h12v10H2zM14 9h4l3 3v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Livraison avec numéro de suivi</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h12v10H2zM14 9h4l3 3v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Livraison offerte et suivie</li>
     </ul>
     <details class="acc"><summary>Caractéristiques</summary><div><dl>
       <dt>Contenu</dt><dd>2 pièces : côté conducteur et côté passager</dd>
@@ -224,7 +295,7 @@ legend b{font-weight:500;color:var(--muted)}
       <dt>Couleurs</dt><dd>Noir, café, beige, rouge</dd>
       <dt>Pose</dt><dd>À la main, sans outil ni colle</dd>
     </dl></div></details>
-    <details class="acc"><summary>Livraison et retours</summary><div>Chaque commande part avec un numéro de suivi. Le délai réel, mesuré sur notre propre commande test, est indiqué sur la page Livraison et retours. Vous avez 14 jours après réception pour changer d'avis.</div></details>
+    <details class="acc"><summary>Livraison et retours</summary><div>La livraison est offerte et chaque commande part avec un numéro de suivi. Le délai réel, mesuré sur notre propre commande test, est indiqué sur la page Livraison et retours. Vous avez 14 jours après réception pour changer d'avis.</div></details>
   </div>
 </div></section>
 
@@ -317,7 +388,7 @@ legend b{font-weight:500;color:var(--muted)}
   <details class="acc"><summary>Comment le poser ?</summary><div>À la main, sans outil ni colle. Reculez le siège, glissez le cache sans forcer en passant la boucle de ceinture dans l'ouverture, remettez le siège et vérifiez que la boucle reste libre.</div></details>
   <details class="acc"><summary>Et si mon siège a un airbag ?</summary><div>Ne placez rien dans une zone d'airbag : regardez la notice de votre véhicule. En cas de doute sur l'emplacement ou la compatibilité, n'installez pas le produit et demandez confirmation au constructeur.</div></details>
   <details class="acc"><summary>Quelles couleurs existent ?</summary><div>Noir, café, beige et rouge. Les teintes peuvent varier légèrement selon l'écran.</div></details>
-  <details class="acc"><summary>Quand vais-je le recevoir ?</summary><div>Chaque commande a un numéro de suivi. Le délai réel est indiqué sur la page Livraison et retours.</div></details>
+  <details class="acc"><summary>Quand vais-je le recevoir ?</summary><div>La livraison est offerte et chaque commande a un numéro de suivi. Le délai réel est indiqué sur la page Livraison et retours.</div></details>
   <details class="acc"><summary>Et s'il ne me convient pas ?</summary><div>Vous avez 14 jours après réception pour changer d'avis. Tout est expliqué sur la page Livraison et retours.</div></details>
   <details class="acc"><summary>Comment vous joindre ?</summary><div>Par e-mail, en français, depuis la page Contact.</div></details>
 </div></section>
@@ -326,6 +397,7 @@ legend b{font-weight:500;color:var(--muted)}
   <h2>Le trou noir, c'est fini.</h2>
   <p class="muted">Deux pièces, trois gestes, et l'espace est comblé.</p>
   <a class="btn" href="#top">Choisir ma couleur · 24,90 €</a>
+  <div class="chips"><span class="chip vert">✓ Livraison offerte</span><span class="chip">Le 2e lot à 15 €</span></div>
 </div></section>
 </main>
 
@@ -339,6 +411,23 @@ legend b{font-weight:500;color:var(--muted)}
   <img id="cimg" src="photos/10.jpg" alt="">
   <div><b>Cache-espace · lot de 2</b><span id="cinfo">Noir · 24,90 €</span></div>
   <button type="button" id="cbtn" tabindex="-1">Ajouter</button>
+</div>
+<div class="voile" id="voile"></div>
+<aside class="tiroir" id="tiroir" aria-hidden="true" aria-label="Panier">
+  <div class="t-tete"><h3>Votre panier</h3><button class="t-fermer" type="button" id="tfermer" aria-label="Fermer le panier">✕</button></div>
+  <p class="t-ok">✓ La livraison est offerte</p>
+  <div class="t-corps"><div id="tcorps"></div>
+    <div class="upsell" id="upsell" hidden><img src="photos/10.jpg" alt=""><div><b>Le 2e lot à 15 €</b><small>Pour la deuxième voiture</small></div><button type="button" id="upbtn">Ajouter</button></div>
+  </div>
+  <div class="t-pied"><div class="t-total"><span>Total</span><span id="ttotal">0,00 €</span></div><button class="ajout" type="button" id="tpayer">Paiement</button><div class="paiements"><span>CB</span><span>Visa</span><span>Mastercard</span><span>Apple Pay</span><span>Google Pay</span></div></div>
+</aside>
+<button class="onglet" type="button" id="onglet">−10 % offerts</button>
+<div class="bienvenue" id="bienvenue" hidden role="dialog" aria-modal="true" aria-labelledby="bvtitre">
+  <div class="bv">
+    <div class="bv-haut"><button class="bv-x" type="button" id="bvx" aria-label="Fermer">✕</button><b>−10 %</b><h3 id="bvtitre">sur votre première commande</h3><p>Inscrivez-vous et recevez votre code.</p></div>
+    <form id="bvform"><label for="bvmail">Votre adresse e-mail</label><input id="bvmail" type="email" required autocomplete="email" placeholder="prenom@exemple.fr"><button class="ajout" type="submit">Recevoir mon code</button><p class="legal">En vous inscrivant, vous acceptez de recevoir nos e-mails (nouveautés et offres). Désinscription en un clic dans chaque e-mail.</p></form>
+    <div class="bv-code" id="bvcode" hidden><p>Votre code :</p><p class="code">BIENVENUE10</p><button class="ajout" type="button" id="bvcopier">Copier le code</button><p class="legal">Maquette : ce code n'existe pas encore. Il sera créé dans Shopify si l'offre est validée.</p></div>
+  </div>
 </div>
 <div class="toast" id="toast" role="status"></div>
 
@@ -394,12 +483,67 @@ legend b{font-weight:500;color:var(--muted)}
   document.querySelectorAll('input[name=offre]').forEach(r => r.addEventListener('change', () => { offre = r.value; maj(); }));
   $('#teintes').addEventListener('click', e => { const b = e.target.closest('.teinte'); if (!b) return; choisir(b.dataset.c); $('#top').scrollIntoView({behavior:'smooth'}); });
   let tId;
-  const ajouter = () => {
-    nb += offre==='1' ? 1 : 2; $('#nb').textContent = nb;
-    const t = $('#toast'); t.textContent = 'Ajouté au panier. Maquette : aucun achat réel.'; t.classList.add('on');
-    clearTimeout(tId); tId = setTimeout(() => t.classList.remove('on'), 2600);
+  const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tId); tId = setTimeout(() => t.classList.remove('on'), 2600); };
+  const PRIX = {'1':24.90, '2':39.90};
+  const eur = n => n.toFixed(2).replace('.', ',') + ' €';
+  const reduit = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const panier = [];
+  const rendre = () => {
+    $('#nb').textContent = panier.reduce((s,l) => s + l.q*(+l.o), 0);
+    const total = panier.reduce((s,l) => s + l.q*PRIX[l.o], 0);
+    $('#tcorps').innerHTML = panier.length ? panier.map((l,i) => { const t = teintes.find(x => x.id===l.c); return `<div class="ligne"><img src="photos/${t.f}.jpg" alt=""><div><b>${l.o==='1' ? '1 lot · 2 pièces' : '2 lots · 4 pièces'}</b><small>${t.nom} · quantité ${l.q}</small><button type="button" class="retirer" data-i="${i}">Retirer</button></div><b>${eur(l.q*PRIX[l.o])}</b></div>`; }).join('') : '<p class="vide">Votre panier est vide.</p>';
+    const seul = panier.length===1 && panier[0].o==='1' && panier[0].q===1;
+    $('#upsell').hidden = !seul;
+    if (seul) $('#upsell img').src = `photos/${teintes.find(x => x.id===panier[0].c).f}.jpg`;
+    $('#ttotal').textContent = eur(total);
+    $('#tpayer').textContent = `Paiement · ${eur(total)}`;
   };
-  $('#ajout').onclick = ajouter; $('#cbtn').onclick = ajouter;
+  const ouvrir = () => { $('#tiroir').classList.add('on'); $('#voile').classList.add('on'); $('#tiroir').setAttribute('aria-hidden','false'); $('#tfermer').focus({preventScroll:true}); };
+  const fermer = () => { $('#tiroir').classList.remove('on'); $('#voile').classList.remove('on'); $('#tiroir').setAttribute('aria-hidden','true'); };
+  const voler = src => new Promise(fin => {
+    if (reduit || !src) return fin();
+    const a = src.getBoundingClientRect(), b = $('#panierBtn').getBoundingClientRect();
+    const im = document.createElement('img'); im.className = 'vole'; im.src = src.src; im.alt = '';
+    im.style.left = (a.left + a.width/2 - 30) + 'px'; im.style.top = (a.top + a.height/2 - 30) + 'px';
+    document.body.appendChild(im);
+    requestAnimationFrame(() => requestAnimationFrame(() => { im.style.transform = `translate(${b.left + b.width/2 - a.left - a.width/2}px, ${b.top + b.height/2 - a.top - a.height/2}px) scale(.3)`; im.style.opacity = '.3'; }));
+    setTimeout(() => { im.remove(); fin(); }, 720);
+  });
+  const ajouter = async src => {
+    const l = panier.find(x => x.c===couleur && x.o===offre);
+    if (l) l.q++; else panier.push({c:couleur, o:offre, q:1});
+    await voler(src);
+    const p = $('#panierBtn'); p.classList.remove('saute'); void p.offsetWidth; p.classList.add('saute');
+    rendre(); ouvrir();
+  };
+  $('#ajout').onclick = () => ajouter(vue.children[cur] && vue.children[cur].querySelector('img'));
+  $('#cbtn').onclick = () => ajouter($('#cimg'));
+  $('#panierBtn').onclick = () => { rendre(); ouvrir(); };
+  $('#tfermer').onclick = fermer; $('#voile').onclick = fermer;
+  $('#tcorps').addEventListener('click', e => { const b = e.target.closest('.retirer'); if (b) { panier.splice(+b.dataset.i, 1); rendre(); } });
+  $('#upbtn').onclick = () => { panier[0].o = '2'; rendre(); toast('Le 2e lot à 15 € est dans le panier.'); };
+  $('#tpayer').onclick = () => toast('Maquette : pas de paiement réel.');
+  let vu = false; try { vu = localStorage.getItem('carnestly-bv') === '1'; } catch (e) {}
+  const ouvrirBv = () => { $('#bienvenue').hidden = false; vu = true; try { localStorage.setItem('carnestly-bv', '1'); } catch (e) {} setTimeout(() => $('#bvmail').focus({preventScroll:true}), 60); };
+  const fermerBv = () => { $('#bienvenue').hidden = true; };
+  $('#onglet').onclick = ouvrirBv; $('#bvx').onclick = fermerBv;
+  $('#bienvenue').addEventListener('click', e => { if (e.target.id==='bienvenue') fermerBv(); });
+  $('#bvform').addEventListener('submit', e => { e.preventDefault(); $('#bvform').hidden = true; $('#bvcode').hidden = false; });
+  $('#bvcopier').onclick = async () => { try { await navigator.clipboard.writeText('BIENVENUE10'); $('#bvcopier').textContent = 'Code copié'; } catch (e) { $('#bvcopier').textContent = 'Notez-le : BIENVENUE10'; } };
+  setTimeout(() => { if (!vu && $('#bienvenue').hidden && !$('#tiroir').classList.contains('on')) ouvrirBv(); }, 25000);
+  document.addEventListener('keydown', e => { if (e.key==='Escape') { fermer(); fermerBv(); } });
+  const compteurs = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting || reduit) return;
+    compteurs.unobserve(e.target);
+    const b = e.target, m = b.textContent.match(/^(\d+)(.*)$/); if (!m) return;
+    const fin = +m[1], suite = m[2], t0 = performance.now();
+    const pas = t => { const k = Math.min(1, (t - t0)/900); b.textContent = Math.round(fin*(1 - (1 - k)**3)) + suite; if (k < 1) requestAnimationFrame(pas); };
+    requestAnimationFrame(pas);
+  }), {threshold:.6});
+  document.querySelectorAll('.chiffres b').forEach(b => compteurs.observe(b));
+  const DELAI = null; // après la commande test, par exemple {min: 8, max: 14} (jours) : affiche « livré entre le … et le … »
+  if (DELAI) { const f = n => { const d = new Date(); d.setDate(d.getDate() + n); return d.toLocaleDateString('fr-FR', {weekday:'short', day:'numeric', month:'short'}); }; const el = $('#delai'); el.textContent = `Commandez aujourd'hui, livré entre le ${f(DELAI.min)} et le ${f(DELAI.max)}`; el.hidden = false; }
+  rendre();
   const bar = $('#collant'); let voitBouton = true, voitFin = false;
   const maj2 = () => { const on = !voitBouton && !voitFin && $('#ajout').getBoundingClientRect().top < 0; bar.classList.toggle('on', on); bar.setAttribute('aria-hidden', !on); $('#cbtn').tabIndex = on ? 0 : -1; };
   const obs = new IntersectionObserver(es => { es.forEach(e => { if (e.target.id==='ajout') voitBouton = e.isIntersecting; else voitFin = e.isIntersecting; }); maj2(); });
