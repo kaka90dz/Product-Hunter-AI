@@ -351,3 +351,13 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 
 ### 03/12/2026 — Codex : conditions fal.ai et kie.ai (tâche 08)
 - `docs/codex/PAIEMENT_SECONDE_08.md` : recharge, crédits, remboursements, confidentialité séparée des entrées/sorties et limites de non-entraînement ; fal acceptable avec réserves, kie risqué ; 17 avis Trustpilot lus, 31 recherches Serper, 3 recherches web et 2 appels Arctic Shift. Aucun compte, paiement ou génération ; blocage 403 de kie signalé.
+
+## 04/12/2026 — Boutique enregistrée ; avis de l'utilisateur sur le design
+- Le premier clic sur le lien d'enregistrement a fonctionné : la boutique a été acceptée sur un compte Shopify
+  (le second clic affichait « Transfer was revoked or expired »). Si ce n'est pas le compte de l'utilisateur :
+  Paramètres › Général › Transférer la boutique, vers son adresse e-mail.
+- Connecteur Shopify : expiré dans l'ancienne conversation ; à reconnecter avec le compte qui possède Carnestly,
+  puis ouvrir une nouvelle conversation (les connecteurs sont lus au démarrage).
+- L'utilisateur trouve la boutique « trop simple » et envisage le thème payant FullStack (24,90 €/mois après 14 jours
+  d'essai ; Trustpilot 4,8/5, 176 avis, 04/12/2026). Décision et paiement = l'utilisateur. Rappel : sans vraies
+  photos ni vidéos, n'importe quel thème paraît vide ; c'est le levier principal.

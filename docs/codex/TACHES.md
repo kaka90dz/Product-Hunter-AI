@@ -10,7 +10,7 @@
 | 05 — Sécurité collections de skills | ✅ Fait | #4 fusionnée |
 | 06 — Produits vendus avec des vidéos 100 % IA (comptes) | ✅ Fait, partiel (arrêté à la pause) | #5 fusionnée par Claude (03/12) |
 | 07 — Étiquetage IA + avis « main + objet » | ✅ Fait (+ plan organique 100 % IA) | #5 fusionnée par Claude (03/12) |
-| 08 — Conditions de fal.ai et kie.ai (paiement à la seconde) | ⏳ À faire (**priorité 1**) | — |
+| 08 — Conditions de fal.ai et kie.ai (paiement à la seconde) | ✅ Fait | #7 fusionnée (par l'utilisateur, 03/12) |
 | 09 — Cache-espace : défauts, plaintes, airbag, compatibilité | ✅ Fait | #6 fusionnée par Claude (03/12) |
 | 10 — Sons libres de droits + relecture juridique des 3 scripts | ⏳ À faire (priorité 3) | — |
 | 11 — Boutique : médiateur, pages légales, DSers, prix Shopify en euros | ⏳ À faire (priorité 5) | — |
