@@ -445,3 +445,6 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   Codex 14) : une seule pièce à l'écran dans toutes les images et vidéos ; le lot de 2 se dit dans le texte. Les
   photos de couleur du fabricant (paires) seront remplacées par les images de Codex une fois validées.
 
+
+### 04/12/2026 — Codex : images boutique 14, reprise avec les références publiques
+- `docs/codex/images/14/` : six images WebP IA (palette, pièce café seule, ambiances carré/4:5/16:9, téléphone tombé), contrôlées visuellement et sous la limite de poids ; `LISEZMOI.md` donne les références datées, invites exactes et limites. Photos originales hors dépôt, première ambiance avec texte écartée puis corrigée. Images destinées à une intégration avec la mention IA, sans preuve de compatibilité ; aucune publication ni modification Shopify.
