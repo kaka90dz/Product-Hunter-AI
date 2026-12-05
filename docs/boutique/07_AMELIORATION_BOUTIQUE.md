@@ -197,3 +197,20 @@ clarté, pas de remplissage). Titres concrets gardés : « Posé en 3 gestes, sa
 - Identité du vendeur, conditions de vente, modalités de retour complètes : tâches Codex 11 et 13.
 - La copie « Codex – audit 15 » reste non publiée (elle peut être supprimée plus tard par l'utilisateur).
 
+## 10. Images IA « une pièce » en ligne (05/12/2026, publié)
+
+Images de Codex (tâche 14, PR #12, relue et fusionnée par Claude) : une pièce par image, sans texte, sans marque,
+boucle dans l'ouverture ✅ (contrôle visuel de Claude). Mise en ligne :
+- **Fiche produit (9 images)** : les 4 vraies photos du fabricant (pose avec téléphone, pose console, boucle, mesures),
+  puis la pose IA côté conducteur, puis **une pièce par couleur** (noir, café, beige, rouge : découpées par Claude
+  dans `couleurs_IA.webp`, fichiers et méthode dans `docs/boutique/images_ia/`). Chaque couleur est reliée à sa
+  variante : pastilles, cartes « Choisir » et vignette de la barre collante montrent une seule pièce.
+- Les 4 photos du fabricant qui montraient une **paire** sont **retirées de la fiche**, pas supprimées : copies dans
+  Contenu > Fichiers (« sauvegarde-carnestly-05…08 ») et originaux toujours dans les Fichiers. Retour arrière possible.
+- **Étiquette** « Image virtuelle · générée par IA » sur chaque image IA (accueil, fiche produit, photo du problème) ;
+  note sous la galerie et texte des couleurs mis à jour. Les vraies photos ne portent pas d'étiquette.
+- **Section « problème »** : le dessin animé est remplacé par l'image IA du téléphone tombé (sans le produit).
+- Reste une paire : la photo des **mesures** (fabricant) → image une pièce demandée à Codex (tâche 16), avec 3 images
+  pour « Posé en 3 gestes ». Images `ambiance_portrait_IA` et `ambiance_large_IA` gardées pour les vidéos et pubs.
+- Version du thème `bc2ae4f`, captures ordinateur + téléphone, **publiée le 05/12** (D14, D15, D16).
+

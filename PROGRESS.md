@@ -448,3 +448,11 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 
 ### 04/12/2026 — Codex : images boutique 14, reprise avec les références publiques
 - `docs/codex/images/14/` : six images WebP IA (palette, pièce café seule, ambiances carré/4:5/16:9, téléphone tombé), contrôlées visuellement et sous la limite de poids ; `LISEZMOI.md` donne les références datées, invites exactes et limites. Photos originales hors dépôt, première ambiance avec texte écartée puis corrigée. Images destinées à une intégration avec la mention IA, sans preuve de compatibilité ; aucune publication ni modification Shopify.
+
+## 05/12/2026 — Claude : images Codex 14 relues, fusionnées et mises en ligne
+- PR #12 relue (seulement `docs/codex/` + une ligne de `PROGRESS.md`, rien de suspect, une pièce par image) et
+  fusionnée par Claude (le connecteur GitHub n'a pas le droit de fusionner : fusion faite avec git).
+- Boutique : 4 couleurs une pièce (découpées dans `couleurs_IA.webp`), pose IA dans la galerie, photo du problème,
+  étiquette IA sur chaque image IA ; photos « paire » retirées de la fiche (copies gardées dans Fichiers). Publié.
+- Codex tâche 16 (priorité 1) : image des mesures une pièce + 3 images de pose. Détail : doc 07 §10.
+

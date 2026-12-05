@@ -16,8 +16,9 @@
 | 11 — Boutique : médiateur, pages légales, DSers, prix Shopify en euros | ⏳ À faire (priorité 5) | — |
 | 12 — Boutiques modèles : avis négatifs + pages de règles | ⏳ À faire (priorité 6) | — |
 | 13 — Relecture juridique des textes de l'aperçu Carnestly (+ promos de la v2) | ⏳ À faire (priorité 4) | — |
-| 14 — Images IA de la boutique (fidèles au produit) | ⏳ À refaire (priorité 2) : 1er essai arrêté (photos non jointes) ; les photos sont maintenant indiquées dans la tâche | #9 fusionnée (blocage noté) |
+| 14 — Images IA de la boutique (fidèles au produit) | ✅ Fait (2e essai, une pièce par image) ; mis en ligne par Claude le 05/12 | #9 fusionnée (blocage), #12 fusionnée par Claude (05/12) |
 | 15 — Audit de la boutique en ligne (textes + conversion), avec les mêmes skills que Claude | ✅ Fait (1er essai bloqué sur BLOOPI, puis repris sur Carnestly) ; croisé et appliqué en partie par Claude (doc 07 §9) | #10 et #11 fusionnées (par l'utilisateur) |
+| 16 — Images IA : mesures (une pièce) + 3 images de pose | ⏳ À faire (priorité 1) | — |
 
 ## Consigne « Fais les tâches en attente » (prompt universel)
 Quand l'utilisateur écrit seulement « Fais les tâches en attente » (ou mentionne `@codex` avec cette phrase) :
@@ -380,4 +381,35 @@ thème en ligne, ni les produits, prix, tarifs de livraison, codes de réduction
 moins de 1 Mo chacune), une ligne dans `PROGRESS.md`, branche `codex/audit-boutique-15`, pull request. Recherche
 web : 5 requêtes Serper maximum (pas obligatoire). N'achète rien, ne crée aucun compte, ne modifie aucun autre
 fichier du dépôt.
+
+## Tâche 16 — Images IA : mesures et pose, une pièce (05/12/2026, priorité 1)
+
+**Contexte.** Tes images de la tâche 14 sont en ligne depuis le 05/12 (merci) : pose en voiture dans la galerie,
+photo du problème, et les 4 couleurs **une pièce chacune** (Claude les a découpées dans `couleurs_IA.webp`, voir
+`docs/boutique/images_ia/LISEZMOI.md`), avec l'étiquette « Image virtuelle · générée par IA ». Il reste **une photo
+du fabricant qui montre deux pièces** : celle des mesures. Et la section « Posé en 3 gestes » n'a pas d'image.
+**Ta part, complémentaire** : tu fais les images, Claude les met en ligne.
+
+**Références** (même méthode que la tâche 14, hors du dépôt) : les photos publiques de la fiche produit,
+https://m51f-bt0qpf-vk.myshopify.com/products/cache-espace-siege-auto.json (champ `images`), et tes propres images
+`docs/codex/images/14/` (géométrie déjà validée).
+
+**À produire** (WebP < 1,5 Mo, nom en `_IA`, carré 1:1 sauf mention) :
+1. `mesures_IA` : **une seule pièce** noire, vue de dessus, fond blanc, entièrement visible, même géométrie que
+   `couleurs_IA.webp` ; **aucun chiffre ni trait de cote dans l'image** (les mesures sont écrites par le site).
+2. Trois images de pose, voiture **garée**, intérieur générique sans marque, mains seulement (pas de visage),
+   **une seule pièce**, côté conducteur, conduite à gauche :
+   - `pose_1_IA` : le siège reculé, l'espace dégagé le long de la console, la pièce tenue à la main au-dessus ;
+   - `pose_2_IA` : les mains glissent la pièce entre le siège et la console, la boucle de ceinture passe dans
+     l'ouverture ;
+   - `pose_3_IA` : la pièce en place, siège remis, boucle libre et visible, fente vide.
+
+**Règles.** Décision D16 : **une seule pièce par image**, jamais deux. Aucun texte, logo, marque, visage, écran actif.
+Aucune preuve de performance (pas d'objet « retenu », pas d'avant/après), rien près d'une zone d'airbag, pas de
+scène de conduite. Une image qui déforme le produit (fente, cuvette, ouverture, proportions) n'est pas gardée.
+
+**Livrable.** Les images dans `docs/codex/images/16/` + `docs/codex/images/16/LISEZMOI.md` (même format que la
+tâche 14 : fichier, outil, date, invite exacte, différences avec le vrai produit) ; une ligne dans `PROGRESS.md` ;
+branche `codex/images-16`, pull request. N'ajoute jamais les photos du fabricant au dépôt, n'achète rien, ne crée aucun
+compte, ne modifie aucun autre fichier.
 
