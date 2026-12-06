@@ -484,3 +484,7 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 
 ### 06/12/2026 — Codex : relecture juridique de la boutique 13
 - `docs/codex/RELECTURE_APERCU_13.md` : boutique publiée relue, offres vérifiées, corrections avant la première vente (identité, livraison, rétractation en ligne, garanties, médiateur, traçabilité, confidentialité), règles IA France/UE/Meta/TikTok et sources datées ; limites signalées, 20 recherches web et 0 Serper, aucune modification Shopify ni achat.
+
+
+### 06/12/2026 — Codex : outils photo et pop-up 17
+- `docs/codex/boutique/OUTILS_PHOTO_ET_POPUP_17.md` : neuf outils photo comparés (gratuité, usage commercial, droits, données, pays), Firefly proposé sous conditions, règles du pop-up et des jeux, Shopify Forms et trois textes sans urgence artificielle ; sources datées, limites signalées, 27 recherches web et 0 Serper. Aucun compte créé, aucune photo envoyée, aucun changement Shopify ; remise à valider selon D15.
