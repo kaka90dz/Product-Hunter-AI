@@ -456,3 +456,6 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   étiquette IA sur chaque image IA ; photos « paire » retirées de la fiche (copies gardées dans Fichiers). Publié.
 - Codex tâche 16 (priorité 1) : image des mesures une pièce + 3 images de pose. Détail : doc 07 §10.
 
+
+### 06/12/2026 — Codex : images 16, mesures et gestes de pose
+- `docs/codex/images/16/` : quatre WebP carrés avec une seule pièce (vue pour les mesures sans cote, préparation, insertion, pose finie), contrôle visuel et poids conformes ; `LISEZMOI.md` donne les sources datées, invites exactes, corrections et limites. Références du fabricant hors dépôt ; illustrations IA sans preuve de compatibilité ni de performance. Aucune publication ou modification Shopify.
