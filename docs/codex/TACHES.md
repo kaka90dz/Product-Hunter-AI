@@ -20,7 +20,7 @@
 | 15 — Audit de la boutique en ligne (textes + conversion), avec les mêmes skills que Claude | ✅ Fait (1er essai bloqué sur BLOOPI, puis repris sur Carnestly) ; croisé et appliqué en partie par Claude (doc 07 §9) | #10 et #11 fusionnées (par l'utilisateur) |
 | 16 — Images IA : mesures (une pièce) + 3 images de pose | ✅ Fait ; mis en ligne par Claude le 06/12 | #13 fusionnée par Claude (06/12) |
 | 17 — Outils photo IA à crédits gratuits + pop-up e-mail conforme (RGPD, sans fausse urgence) | ✅ Fait ; croisé par Claude : code visible sans inscription (pop-up corrigé et publié le 06/12) | #15 fusionnée (par l'utilisateur, 06/12) |
-| 18 — Version test « qui triche » : chaque technique face à la loi + ce qu'elle rapporte vraiment | ⏳ À faire (priorité 1) | — |
+| 18 — Version test « qui triche » : chaque technique face à la loi + ce qu'elle rapporte vraiment | ✅ Fait ; relu par Claude (conclusion : ne jamais publier la version test) | #16 fusionnée (par l'utilisateur, 06/12) |
 
 ## Consigne « Fais les tâches en attente » (prompt universel)
 Quand l'utilisateur écrit seulement « Fais les tâches en attente » (ou mentionne `@codex` avec cette phrase) :

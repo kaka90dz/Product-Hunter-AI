@@ -506,3 +506,11 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 
 ### 06/12/2026 — Codex : techniques trompeuses et loi 18
 - `docs/codex/boutique/TRICHE_ET_LOI_18.md` : dix techniques du thème test examinées, articles et sanctions, quatre cas réels dont un limité à l'extrait officiel, règles Meta/TikTok/Shopify, trois études et alternatives honnêtes ; sources datées et accès incomplets signalés, 20 recherches web et 0 Serper. Aucune connexion à une boutique ni modification du thème.
+
+## 06/12/2026 — Claude : relecture de Codex 18
+- PR #16 (fusionnée par l'utilisateur) relue : seulement `docs/codex/` + une ligne de `PROGRESS.md`, rien de suspect.
+- Conclusion croisée : la version test ne doit jamais être publiée (pratique commerciale trompeuse en ligne : jusqu'à
+  5 ans et 750 000 €, plus risque de blocage des paiements Shopify) ; aucune étude ne montre un gain de ventes fiable.
+  La boutique publiée suit déjà les « équivalents honnêtes » proposés. Prochaine tâche Codex en attente : 11 (pages
+  légales, médiateur), utile avant la première vente.
+
