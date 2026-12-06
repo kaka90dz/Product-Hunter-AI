@@ -1,0 +1,559 @@
+{%- comment -%} Carnestly : l'accueil est la page d'achat du produit unique (cache-espace de siège auto, lot de 2). Ordre : achat, problème, rôles, pose, mesures, couleurs, comparaison, questions, dernier appel. Aucune fausse rareté, aucun prix barré, aucun compte à rebours, aucun faux avis. « Livraison offerte » ne s'affiche que si le réglage de thème Carnestly est coché (livraison vraiment gratuite). {%- endcomment -%}
+<h1 class="sr-only">{{ shop.name }}</h1>
+
+{%- liquid
+  assign offer_product = all_products['cache-espace-siege-auto']
+  if offer_product.id == blank
+    assign offer_product = collections.all.products.first
+  endif
+  assign current_variant = offer_product.selected_or_first_available_variant
+  assign free_shipping = settings.carnestly_free_shipping
+
+  # Couleur = première option quand il y en a deux ; l'offre (1 lot / 2 lots) est toujours la dernière.
+  assign color_option = nil
+  if offer_product.options_with_values.size > 1
+    assign color_option = offer_product.options_with_values.first
+  endif
+  assign offer_option = offer_product.options_with_values.last
+
+  assign one_variant = offer_option.values.first.variant | default: current_variant
+  assign two_variant = offer_option.values.last.variant | default: one_variant
+  assign one_price = one_variant.price
+  assign two_price = two_variant.price
+  assign price_from = one_price | money
+  assign per_seat_cents = one_price | divided_by: 2.0 | round
+  assign per_seat = per_seat_cents | money
+  assign second_lot_cents = two_price | minus: one_price
+  assign second_lot = second_lot_cents | money
+  assign saving_cents = one_price | times: 2 | minus: two_price
+  assign has_bundle = false
+  if offer_option.values.size > 1 and second_lot_cents > 0
+    assign has_bundle = true
+  endif
+
+  assign colors_list = ''
+  assign colors_count = 0
+  if color_option
+    assign colors_count = color_option.values.size
+    assign list_and = 'carnestly.colors.and' | t
+    for value in color_option.values
+      if forloop.first
+        assign colors_list = value.name
+      elsif forloop.last
+        assign colors_list = colors_list | append: list_and | append: value.name
+      else
+        assign colors_list = colors_list | append: ', ' | append: value.name
+      endif
+    endfor
+  endif
+
+  assign fallback_media = offer_product.featured_media
+  assign media_phone = offer_product.media[0] | default: fallback_media
+  assign media_console = offer_product.media[1] | default: fallback_media
+  assign media_buckle = offer_product.media[2] | default: fallback_media
+  assign media_measures = offer_product.media[3] | default: fallback_media
+  assign sticky_media = current_variant.featured_media | default: fallback_media
+
+  assign final_cta = 'carnestly.final.cta' | t: price: price_from
+  assign shipping_url = pages['livraison-et-retours'].url
+  assign contact_url = pages.contact.url
+  assign check_svg = '<svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17 19 7"/></svg>'
+  assign check_svg_sm = '<svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17 19 7"/></svg>'
+  assign check_svg_xs = '<svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17 19 7"/></svg>'
+  assign cross_svg = '<svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg>'
+-%}
+
+{%- comment -%} 1. Achat, tout de suite : galerie à gauche, choix et bouton à droite. {%- endcomment -%}
+{% block 'container', class: 'bg-surface scroll-mt-4 bg-[radial-gradient(ellipse_60%_50%_at_25%_10%,color-mix(in_oklab,var(--color-accent)_16%,transparent),transparent_70%)]', attributes: 'id="acheter" aria-labelledby="buy-title"' %}
+  <carnestly-buy id="carnestly-buy" class="block w-full max-w-page mx-auto px-margin pt-4 pb-14 md:pt-10 md:pb-20">
+    <script type="application/json" data-variants>
+      [
+        {%- for variant in offer_product.variants -%}
+          {"id":{{ variant.id }},"options":{{ variant.options | json }},"price":{{ variant.price | money | json }},"media":{% if variant.featured_media %}{{ variant.featured_media.position | minus: 1 }}{% else %}null{% endif %}}{%- unless forloop.last -%},{%- endunless -%}
+        {%- endfor -%}
+      ]
+    </script>
+
+    <div class="grid gap-8 md:grid-cols-2 md:gap-12 md:items-start">
+      {%- comment -%} Galerie : toutes les photos du produit ; choisir une couleur affiche sa photo. {%- endcomment -%}
+      <div class="min-w-0 md:sticky md:top-6">
+        <div class="relative">
+          <div data-gallery tabindex="0" role="region" aria-label="{{ 'carnestly.buy.gallery_label' | t | escape }}" class="flex aspect-square snap-x snap-mandatory overflow-x-auto overscroll-x-contain rounded-card bg-surface-secondary ring-1 ring-on-surface/10 shadow-[0_30px_80px_-30px_var(--color-accent)] scrollbar-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+            {%- for media in offer_product.media -%}
+              {%- assign slide_label = media.alt | default: offer_product.title -%}
+              <figure data-gallery-slide class="relative m-0 w-full shrink-0 snap-start overflow-hidden">
+                {%- if forloop.first -%}
+                  {% block 'image', image: media.preview_image, alt: slide_label, sizes: '(min-width: 768px) 50vw, 100vw', class: 'motion-safe:transition-transform motion-safe:duration-500 motion-safe:hover:scale-[1.04]', attributes: 'loading="eager" fetchpriority="high"' %}{% endblock %}
+                  <ul role="list" class="pointer-events-none absolute bottom-3 end-3 m-0 flex list-none flex-col items-end gap-1.5 p-0 md:bottom-5 md:end-5">
+                    {%- for i in (1..3) -%}
+                      {%- assign chip_key = 'carnestly.buy.photo_chip_' | append: i -%}
+                      <li class="inline-flex items-center gap-2 rounded-full bg-surface/85 px-3 py-1.5 text-xs font-medium text-on-surface shadow-lg ring-1 ring-accent/50 backdrop-blur-sm motion-safe:animate-chip md:text-sm" style="animation-delay: {{ i | times: 220 | plus: 600 }}ms"><span class="size-1.5 shrink-0 rounded-full bg-accent"></span>{{ chip_key | t }}</li>
+                    {%- endfor -%}
+                  </ul>
+                {%- else -%}
+                  {% block 'image', image: media.preview_image, alt: slide_label, sizes: '(min-width: 768px) 50vw, 100vw', class: 'motion-safe:transition-transform motion-safe:duration-500 motion-safe:hover:scale-[1.04]', attributes: 'loading="lazy"' %}{% endblock %}
+                {%- endif -%}
+                {%- if slide_label contains 'générée par IA' -%}<span class="pointer-events-none absolute bottom-3 start-3 rounded-full bg-overlay px-3 py-1 text-xs font-medium text-on-surface">{{ 'carnestly.buy.ai_badge' | t }}</span>{%- endif -%}
+              </figure>
+            {%- else -%}
+              <div class="w-full shrink-0">{% render 'placeholder-texture', kind: 'product', seed: 2, class: 'size-full', aria_label: offer_product.title %}</div>
+            {%- endfor -%}
+          </div>
+          {%- if offer_product.media.size > 1 -%}
+            {%- if free_shipping -%}
+              <span class="pointer-events-none absolute -end-2 -top-3 z-10 grid size-20 place-items-center md:-end-5 md:-top-5 md:size-28" aria-hidden="true">
+                <svg viewBox="0 0 100 100" class="absolute inset-0 size-full drop-shadow-[0_10px_24px_var(--color-accent)] motion-safe:animate-seal" aria-hidden="true" focusable="false">
+                  <defs><path id="carnestly-seal-path" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/></defs>
+                  <circle cx="50" cy="50" r="49" class="fill-accent"/>
+                  <circle cx="50" cy="50" r="27" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3" class="text-surface opacity-60"/>
+                  <text class="fill-surface font-heading" font-size="9" letter-spacing="0.6"><textPath href="#carnestly-seal-path" textLength="228" lengthAdjust="spacing">{{ 'carnestly.seal.text' | t }}</textPath></text>
+                </svg>
+                <svg class="relative size-7 text-surface md:size-9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6h11v10H3z"/><path d="M14 9h4l3 3v4h-7"/><circle cx="7" cy="17.5" r="1.5"/><circle cx="17" cy="17.5" r="1.5"/></svg>
+              </span>
+            {%- endif -%}
+            <p class="pointer-events-none absolute start-3 top-3 m-0 rounded-full bg-overlay px-3 py-1 text-xs font-medium tabular-nums text-on-surface" aria-hidden="true"><span data-gallery-index>1</span> / {{ offer_product.media.size }}</p>
+            <button type="button" commandfor="carnestly-buy" command="--prev" aria-label="{{ 'carnestly.buy.gallery_prev' | t | escape }}" class="absolute start-3 top-1/2 hidden size-11 -translate-y-1/2 items-center justify-center rounded-full bg-surface text-on-surface shadow-lg md:inline-flex motion-safe:transition-transform motion-safe:active:scale-[0.93] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+              <span class="inline-flex size-5 rtl:-scale-x-100" aria-hidden="true">{{- 'icon-chevron-left.svg' | inline_asset_content -}}</span>
+            </button>
+            <button type="button" commandfor="carnestly-buy" command="--next" aria-label="{{ 'carnestly.buy.gallery_next' | t | escape }}" class="absolute end-3 top-1/2 hidden size-11 -translate-y-1/2 items-center justify-center rounded-full bg-surface text-on-surface shadow-lg md:inline-flex motion-safe:transition-transform motion-safe:active:scale-[0.93] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+              <span class="inline-flex size-5 rtl:-scale-x-100" aria-hidden="true">{{- 'icon-chevron-right.svg' | inline_asset_content -}}</span>
+            </button>
+          {%- endif -%}
+        </div>
+        {%- if offer_product.media.size > 1 -%}
+          <div class="mt-3 flex gap-2 overflow-x-auto scrollbar-none pb-1">
+            {%- for media in offer_product.media -%}
+              {%- assign thumb_label = 'carnestly.buy.gallery_go' | t: index: forloop.index -%}
+              <button type="button" data-gallery-thumb commandfor="carnestly-buy" command="--go" value="{{ forloop.index0 }}" aria-label="{{ thumb_label | escape }}" aria-current="{% if forloop.first %}true{% else %}false{% endif %}" class="size-16 shrink-0 overflow-hidden rounded-lg border-2 border-transparent bg-surface-secondary p-0 aria-[current=true]:border-on-surface motion-safe:transition-[border-color,transform] motion-safe:active:scale-[0.93] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+                {% block 'image', image: media.preview_image, alt: '', sizes: '64px', widths: '128,192', attributes: 'loading="lazy"' %}{% endblock %}
+              </button>
+            {%- endfor -%}
+          </div>
+        {%- endif -%}
+        <p class="mt-2 text-sm text-on-surface-secondary">{{ 'carnestly.buy.photo_note' | t }}</p>
+      </div>
+
+      <div class="flex min-w-0 flex-col gap-6">
+        <div class="flex flex-col gap-3">
+          {% block 'overline', class: 'text-accent' %}{{ 'carnestly.hero.overline' | t }}{% endblock %}
+          {% block 'heading', tag: 'h2', variant: 'lg', class: 'max-md:text-4xl md:text-6xl leading-[1.02] tracking-tight motion-safe:animate-rise', attributes: 'id="buy-title"' %}{{ 'carnestly.hero.title' | t }}{% endblock %}
+          {% block 'text', variant: 'lg', class: 'max-w-md text-on-surface-secondary' %}{{ 'carnestly.hero.subtitle' | t }}{% endblock %}
+          <div class="mt-1 flex flex-wrap items-baseline gap-x-3 gap-y-1">
+            {% block 'price', price: one_price, variant: 'heading-sm', class: 'font-medium', attributes: 'data-price-label' %}{% endblock %}
+            <span class="text-base text-on-surface-secondary" data-per-seat-label>{{ 'carnestly.buy.per_seat' | t: price: per_seat }}</span>
+          </div>
+          {%- if free_shipping or has_bundle -%}
+            <ul role="list" class="m-0 flex list-none flex-wrap gap-2 p-0">
+              {%- if free_shipping -%}
+                <li class="inline-flex items-center gap-1.5 rounded-full bg-surface-secondary px-3 py-1.5 text-sm font-medium motion-safe:animate-pop"><span class="text-accent">{{ check_svg_sm }}</span>{{ 'carnestly.chips.free_shipping' | t }}</li>
+              {%- endif -%}
+              {%- if has_bundle -%}
+                <li class="inline-flex items-center gap-1.5 rounded-full bg-surface-secondary px-3 py-1.5 text-sm font-medium motion-safe:animate-pop" style="animation-delay: 150ms"><span class="text-accent">{{ check_svg_sm }}</span>{{ 'carnestly.chips.second_lot' | t: price: second_lot }}</li>
+              {%- endif -%}
+            </ul>
+          {%- endif -%}
+        </div>
+
+        <ul role="list" class="stagger-fade-in m-0 flex list-none flex-col gap-2.5 p-0 text-base">
+          {%- for i in (1..4) -%}
+            {%- assign tick_key = 'carnestly.buy.tick_' | append: i -%}
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 inline-flex size-5 shrink-0 items-center justify-center rounded-full bg-interactive text-interactive-text">{{ check_svg_xs }}</span><span>{{ tick_key | t }}</span></li>
+          {%- endfor -%}
+        </ul>
+
+        <s-product-form class="block" data-product-form data-product-id="{{ offer_product.id }}" data-error-message="{{ 'cart.update_error' | t | escape }}">
+          <script type="application/json" data-product-view-payload>{{ offer_product | standard_event_data: 'view' }}</script>
+          {% form 'product', offer_product, id: 'carnestly-buy-form' %}
+            <div class="flex flex-col gap-6">
+              {%- if color_option -%}
+                <fieldset data-color-option class="m-0 border-0 p-0">
+                  <legend class="mb-3 p-0 text-base font-medium">{{ color_option.name | escape }} : <span data-color-name class="font-normal text-on-surface-secondary">{{ color_option.selected_value | escape }}</span></legend>
+                  <div class="flex flex-wrap gap-x-3 gap-y-2">
+                    {%- for value in color_option.values -%}
+                      {%- assign swatch_media = value.variant.featured_media | default: fallback_media -%}
+                      <label class="group flex cursor-pointer flex-col items-center gap-1 text-xs text-on-surface-secondary">
+                        <input type="radio" name="carnestly-option-{{ color_option.position }}" value="{{ value.name | escape }}" class="peer sr-only"{% if value.selected %} checked{% endif %}>
+                        <span class="block size-12 overflow-hidden rounded-full border-[3px] border-surface bg-surface-secondary ring-1 ring-border peer-checked:ring-2 peer-checked:ring-on-surface peer-focus-visible:outline-2 peer-focus-visible:outline-offset-4 peer-focus-visible:outline-accent motion-safe:transition-[transform,box-shadow] motion-safe:group-hover:scale-110 motion-safe:group-active:scale-[0.93]" aria-hidden="true">
+                          {% block 'image', image: swatch_media.preview_image, alt: '', sizes: '48px', widths: '96,144', attributes: 'loading="lazy"' %}{% endblock %}
+                        </span>
+                        <span class="peer-checked:font-medium peer-checked:text-on-surface">{{ value.name | escape }}</span>
+                      </label>
+                    {%- endfor -%}
+                  </div>
+                </fieldset>
+              {%- endif -%}
+
+              <fieldset data-offer-option class="m-0 flex flex-col gap-3 border-0 p-0">
+                <legend class="mb-3 p-0 text-base font-medium">{{ 'carnestly.buy.offer_legend' | t }}</legend>
+                {%- for value in offer_option.values -%}
+                  {%- liquid
+                    assign offer_variant = value.variant | default: current_variant
+                    assign offer_pieces = forloop.index | times: 2
+                    assign offer_seat_cents = offer_variant.price | times: 1.0 | divided_by: offer_pieces | round
+                    assign offer_seat = offer_seat_cents | money
+                    assign offer_per_seat = 'carnestly.buy.per_seat' | t: price: offer_seat
+                    assign offer_saving = ''
+                    if forloop.first
+                      assign offer_sub = 'carnestly.buy.offer_one_sub' | t
+                    else
+                      assign offer_sub = 'carnestly.buy.offer_two_sub' | t: price: second_lot
+                      if saving_cents > 0
+                        assign saving_money = saving_cents | money
+                        assign offer_saving = 'carnestly.buy.offer_saving' | t: amount: saving_money
+                      endif
+                    endif
+                  -%}
+                  <label class="relative flex cursor-pointer items-center gap-4 rounded-card border-2 border-border bg-surface p-4 has-checked:border-accent has-checked:bg-surface-secondary has-checked:shadow-[0_0_40px_-12px_var(--color-accent)] has-checked:outline-2 has-checked:outline-dashed has-checked:outline-accent/60 has-checked:-outline-offset-8 motion-safe:transition-[border-color,background-color,transform] motion-safe:active:scale-[0.99]">
+                    {%- if forloop.last and forloop.length > 1 -%}
+                      <span class="absolute -top-3 end-4 rounded-full bg-interactive px-3 py-0.5 text-xs font-medium text-interactive-text motion-safe:animate-wiggle">{{ 'carnestly.buy.badge_best' | t }}</span>
+                    {%- endif -%}
+                    <input type="radio" name="carnestly-option-{{ offer_option.position }}" value="{{ value.name | escape }}" data-per-seat="{{ offer_per_seat | escape }}" class="size-5 shrink-0 accent-interactive"{% if value.selected %} checked{% endif %}>
+                    <span class="min-w-0 flex-1">
+                      <span class="block text-base font-medium">{{ value.name | escape }}</span>
+                      <span class="block text-sm text-on-surface-secondary">{{ offer_sub }}</span>
+                      {%- if offer_saving != blank -%}<span class="mt-1 block text-sm font-medium text-accent">{{ offer_saving }}</span>{%- endif -%}
+                    </span>
+                    <span class="shrink-0 text-lg font-medium"><bdi>{{ offer_variant.price | money }}</bdi></span>
+                  </label>
+                {%- endfor -%}
+              </fieldset>
+
+              {%- comment -%} Seul identifiant envoyé au panier ; carnestly-buy.js le recopie depuis la couleur et l'offre choisies. {%- endcomment -%}
+              <input type="hidden" name="id" value="{{ current_variant.id }}">
+
+              <p class="m-0 text-sm text-on-surface-secondary">{{ 'carnestly.buy.fit_note' | t }}</p>
+              <div data-sticky-anchor class="flex flex-col gap-3">
+                {%- if current_variant.available -%}
+                  {% block 'button', type: 'submit', name: 'add', variant: 'button-primary', class: 'relative h-15 w-full overflow-hidden px-6 text-lg font-medium rounded-button shadow-[0_12px_40px_-12px_var(--color-accent)] motion-safe:animate-breathe', attributes: 'aria-describedby="carnestly-buy-error"' %}<span class="relative">{{ 'carnestly.buy.add' | t }} · <bdi data-price-label>{{ price_from }}</bdi></span><span class="pointer-events-none absolute inset-y-0 -start-[60%] w-2/5 -skew-x-12 bg-linear-to-r from-transparent via-white/40 to-transparent motion-safe:animate-shine" aria-hidden="true"></span>{% endblock %}
+                {%- else -%}
+                  {% block 'button', type: 'button', inert: true, disabled: true, variant: 'button-primary', class: 'h-15 px-6 text-base rounded-button w-full' %}{{ 'product.sold_out' | t }}{% endblock %}
+                {%- endif -%}
+                <p id="carnestly-buy-error" data-add-to-cart-error role="alert" hidden class="m-0 text-sm text-sale"></p>
+                <div class="[--shopify-accelerated-checkout-button-block-size:var(--spacing-touch-target)] [--shopify-accelerated-checkout-button-border-radius:var(--radius-button)] [--shopify-accelerated-checkout-button-box-shadow:none] [--shopify-accelerated-checkout-skeleton-background-color:var(--color-surface-secondary)]">
+                  {{ form | payment_button }}
+                </div>
+                {%- if shop.enabled_payment_types.size > 0 -%}
+                  <ul role="list" aria-label="{{ 'carnestly.buy.payment_label' | t | escape }}" class="m-0 flex list-none flex-wrap items-center justify-center gap-2 p-0">
+                    {%- for type in shop.enabled_payment_types -%}
+                      <li class="flex [&_svg]:h-6 [&_svg]:w-auto">{{ type | payment_type_svg_tag }}</li>
+                    {%- endfor -%}
+                  </ul>
+                {%- endif -%}
+              </div>
+            </div>
+          {% endform %}
+        </s-product-form>
+
+        <ul role="list" class="m-0 grid list-none grid-cols-2 gap-x-3 gap-y-4 border-t border-border p-0 pt-5 text-sm font-medium">
+          <li class="flex items-center gap-2"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>{{ 'carnestly.buy.trust_payment' | t }}</li>
+          <li class="flex items-center gap-2"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg>{{ 'carnestly.buy.trust_returns' | t }}</li>
+          <li class="flex items-center gap-2"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg>{{ 'carnestly.buy.trust_support' | t }}</li>
+          <li class="flex items-center gap-2"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3z"/><path d="M14 9h4l3 3v4h-7"/><circle cx="7" cy="17.5" r="1.5"/><circle cx="17" cy="17.5" r="1.5"/></svg>{% if free_shipping %}{{ 'carnestly.buy.trust_tracking_free' | t }}{% else %}{{ 'carnestly.buy.trust_tracking' | t }}{% endif %}</li>
+        </ul>
+
+        <div class="border-t border-border">
+          <details class="group border-b border-border">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-4 text-base font-medium [&::-webkit-details-marker]:hidden">
+              <span>{{ 'carnestly.buy.details_title' | t }}</span>
+              <span class="inline-flex size-7 shrink-0 items-center justify-center rounded-full bg-surface-secondary text-lg leading-none motion-safe:transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+            </summary>
+            <dl class="m-0 grid grid-cols-[max-content_minmax(0,1fr)] gap-x-5 gap-y-2 pb-5 text-sm text-on-surface-secondary">
+              <dt class="font-medium text-on-surface">{{ 'carnestly.buy.details_content_label' | t }}</dt>
+              <dd class="m-0">{{ 'carnestly.buy.details_content' | t }}</dd>
+              <dt class="font-medium text-on-surface">{{ 'carnestly.buy.details_size_label' | t }}</dt>
+              <dd class="m-0">{{ 'carnestly.buy.details_size' | t }}</dd>
+              {%- if colors_list != blank -%}
+                <dt class="font-medium text-on-surface">{{ 'carnestly.buy.details_colors_label' | t }}</dt>
+                <dd class="m-0">{{ colors_list | escape }}</dd>
+              {%- endif -%}
+              <dt class="font-medium text-on-surface">{{ 'carnestly.buy.details_install_label' | t }}</dt>
+              <dd class="m-0">{{ 'carnestly.buy.details_install' | t }}</dd>
+            </dl>
+          </details>
+          <details class="group border-b border-border">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-4 text-base font-medium [&::-webkit-details-marker]:hidden">
+              <span>{{ 'carnestly.buy.shipping_title' | t }}</span>
+              <span class="inline-flex size-7 shrink-0 items-center justify-center rounded-full bg-surface-secondary text-lg leading-none motion-safe:transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+            </summary>
+            <div class="flex flex-col gap-2 pb-5 text-sm text-on-surface-secondary [&_a]:text-on-surface [&_a]:underline [&_a]:underline-offset-2">
+              <p class="m-0">{{ 'carnestly.faq.a_delivery_html' | t: url: shipping_url }}</p>
+              <p class="m-0">{{ 'carnestly.faq.a_returns_html' | t: url: shipping_url }}</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+
+    {%- comment -%} Barre d'achat collante : apparaît quand le bouton principal sort de l'écran, disparaît au dernier appel. {%- endcomment -%}
+    <div data-sticky inert role="region" aria-label="{{ 'carnestly.buy.sticky_label' | t | escape }}" class="fixed inset-x-0 bottom-0 z-40 translate-y-full border-t border-border bg-surface px-margin pt-3 pb-[max(0.75rem,var(--safe-area-inset-bottom))] opacity-0 shadow-xl motion-safe:transition-[translate,opacity] motion-safe:duration-200 data-shown:translate-y-0 data-shown:opacity-100 motion-safe:data-shown:duration-300">
+      <div class="mx-auto flex max-w-page items-center gap-3">
+        <span data-sticky-image class="block size-12 shrink-0 overflow-hidden rounded-lg bg-surface-secondary" aria-hidden="true">
+          {% block 'image', image: sticky_media.preview_image, alt: '', sizes: '48px', widths: '96,144', attributes: 'loading="lazy"' %}{% endblock %}
+        </span>
+        <p class="m-0 min-w-0 flex-1 leading-tight">
+          <span class="block truncate text-sm font-medium">{{ offer_product.title | escape }}</span>
+          <span class="block text-sm text-on-surface-secondary">{% if color_option %}<span data-color-name>{{ color_option.selected_value | escape }}</span> · {% endif %}<bdi data-price-label>{{ price_from }}</bdi></span>
+        </p>
+        {% block 'button', type: 'submit', name: 'add', variant: 'button-primary', class: 'h-12 shrink-0 px-6 text-base font-medium rounded-button', attributes: 'form="carnestly-buy-form"' %}{{ 'carnestly.buy.sticky_add' | t }}{% endblock %}
+      </div>
+    </div>
+  </carnestly-buy>
+{% endblock %}
+
+{%- comment -%} 2. Le problème, en noir : bandeau des objets avalés, puis « Ce qu'il avale ». {%- endcomment -%}
+{% block 'container', class: 'bg-surface-secondary text-on-surface bg-[radial-gradient(ellipse_80%_60%_at_50%_0%,color-mix(in_oklab,var(--color-accent)_18%,transparent),transparent_70%)] overflow-hidden border-y border-border', attributes: 'aria-labelledby="problem-title"' %}
+  <div class="relative z-10 my-8 -ms-[5%] w-[110%] -rotate-2 overflow-hidden bg-accent text-surface shadow-[0_24px_60px_-24px_var(--color-accent)] md:my-12 md:-rotate-1" aria-hidden="true">
+    <span class="absolute inset-x-0 top-1.5 h-0.5 bg-[repeating-linear-gradient(90deg,var(--color-surface)_0_10px,transparent_10px_18px)] opacity-50"></span>
+    <span class="absolute inset-x-0 bottom-1.5 h-0.5 bg-[repeating-linear-gradient(90deg,var(--color-surface)_0_10px,transparent_10px_18px)] opacity-50"></span>
+    <div class="flex w-max motion-safe:animate-marquee motion-reduce:w-full">
+      {%- for copy in (1..4) -%}
+        <ul role="list" class="m-0 flex shrink-0 list-none items-center gap-8 py-4 ps-0 pe-8 font-heading text-2xl md:text-3xl motion-reduce:gap-y-1 motion-reduce:text-lg md:motion-reduce:text-2xl motion-reduce:w-full motion-reduce:shrink motion-reduce:flex-wrap motion-reduce:justify-center motion-reduce:gap-x-6 motion-reduce:px-margin{% unless copy == 1 %} motion-reduce:hidden {% endunless %}">
+          {%- for i in (1..6) -%}
+            {%- assign word_key = 'carnestly.problem.word_' | append: i -%}
+            <li class="flex items-center gap-8 whitespace-nowrap"><span class="size-2 shrink-0 rounded-full bg-surface"></span>{{ word_key | t }}</li>
+          {%- endfor -%}
+        </ul>
+      {%- endfor -%}
+    </div>
+  </div>
+  <div class="w-full max-w-page mx-auto px-margin py-16 md:py-24 grid gap-10 md:grid-cols-2 md:gap-16 md:items-center">
+    <div class="flex flex-col gap-5">
+      {% block 'heading', tag: 'h2', variant: 'lg', class: 'max-md:text-4xl leading-[1.05] tracking-tight', attributes: 'id="problem-title"' %}{{ 'carnestly.problem.title' | t }}{% endblock %}
+      {% block 'text', variant: 'lg', class: 'max-w-md opacity-80' %}{{ 'carnestly.problem.text' | t }}{% endblock %}
+      <ol role="list" class="m-0 mt-2 flex list-none flex-col gap-2.5 p-0">
+        {%- for i in (1..5) -%}
+          {%- assign item_key = 'carnestly.problem.item_' | append: i -%}
+          <li class="reveal-on-scroll flex items-center gap-4 rounded-card bg-on-surface/10 px-4 py-3 text-base font-medium md:text-lg">
+            <span class="w-5 shrink-0 font-heading text-accent" aria-hidden="true">{{ i }}</span>{{ item_key | t }}
+          </li>
+        {%- endfor -%}
+      </ol>
+    </div>
+    <figure class="relative m-0 overflow-hidden rounded-card bg-on-surface/5">
+      {%- assign problem_src = 'carnestly-probleme_IA.webp' | file_url -%}
+      <img src="{{ problem_src }}&width=900" srcset="{{ problem_src }}&width=600 600w, {{ problem_src }}&width=900 900w, {{ problem_src }}&width=1254 1254w" sizes="(min-width: 768px) 45vw, 100vw" alt="{{ 'carnestly.problem.art_label' | t | escape }}" width="1254" height="1254" loading="lazy" class="block aspect-square size-full object-cover zoom-on-scroll">
+      <span class="pointer-events-none absolute bottom-3 start-3 rounded-full bg-overlay px-3 py-1 text-xs font-medium text-on-surface">{{ 'carnestly.buy.ai_badge' | t }}</span>
+    </figure>
+  </div>
+{% endblock %}
+
+{%- comment -%} 3. Une pièce, trois rôles : les photos du produit montrent chaque rôle. {%- endcomment -%}
+{% block 'container', class: 'bg-surface', attributes: 'aria-labelledby="roles-title"' %}
+  <div class="w-full max-w-page mx-auto px-margin py-16 md:py-24">
+    <div class="flex max-w-2xl flex-col gap-3">
+      {% block 'heading', tag: 'h2', variant: 'lg', class: 'max-md:text-4xl leading-[1.05] tracking-tight', attributes: 'id="roles-title"' %}{{ 'carnestly.roles.title' | t }}{% endblock %}
+      {% block 'text', variant: 'lg', class: 'text-on-surface-secondary' %}{{ 'carnestly.roles.text' | t }}{% endblock %}
+    </div>
+    <ul role="list" class="m-0 mt-10 grid list-none gap-5 p-0 md:grid-cols-3">
+      {%- for i in (1..3) -%}
+        {%- liquid
+          case i
+            when 1
+              assign role_media = media_console
+            when 2
+              assign role_media = media_phone
+            else
+              assign role_media = media_buckle
+          endcase
+          assign role_title_key = 'carnestly.roles.role_' | append: i | append: '_title'
+          assign role_text_key = 'carnestly.roles.role_' | append: i | append: '_text'
+          assign role_alt = role_media.alt | default: offer_product.title
+        -%}
+        <li class="reveal-on-scroll">
+          <div class="flex h-full flex-col overflow-hidden rounded-card bg-surface-secondary motion-safe:transition-[translate,box-shadow] motion-safe:duration-300 motion-safe:hover:-translate-y-1 hover:shadow-xl">
+            <div class="aspect-square overflow-hidden">
+              {% block 'image', image: role_media.preview_image, alt: role_alt, sizes: '(min-width: 768px) 33vw, 100vw', attributes: 'loading="lazy"' %}{% endblock %}
+            </div>
+            <div class="flex flex-col gap-2 p-6">
+              {% block 'heading', tag: 'h3', variant: 'sm', class: 'max-md:text-2xl' %}{{ role_title_key | t }}{% endblock %}
+              {% block 'text', variant: 'md', class: 'text-on-surface-secondary' %}{{ role_text_key | t }}{% endblock %}
+            </div>
+          </div>
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+{% endblock %}
+
+{%- comment -%} 4. La pose en 3 gestes. La vraie vidéo de pose viendra après le test de l'échantillon. {%- endcomment -%}
+{% block 'container', class: 'bg-surface-secondary scroll-mt-4', attributes: 'id="gestes" aria-labelledby="steps-title"' %}
+  <div class="w-full max-w-page mx-auto px-margin py-16 md:py-24">
+    <div class="flex max-w-xl flex-col gap-3">
+      {% block 'heading', tag: 'h2', variant: 'lg', class: 'max-md:text-4xl leading-[1.05] tracking-tight', attributes: 'id="steps-title"' %}{{ 'carnestly.steps.title' | t }}{% endblock %}
+      {% block 'text', variant: 'lg', class: 'text-on-surface-secondary' %}{{ 'carnestly.steps.text' | t }}{% endblock %}
+    </div>
+    <ol role="list" class="m-0 mt-10 grid list-none gap-4 p-0 md:grid-cols-3">
+      {%- for i in (1..3) -%}
+        {%- assign step_title_key = 'carnestly.steps.step_' | append: i | append: '_title' -%}
+        {%- assign step_text_key = 'carnestly.steps.step_' | append: i | append: '_text' -%}
+        <li class="reveal-on-scroll flex flex-col overflow-hidden rounded-card bg-surface">
+          {%- assign step_src = 'carnestly-pose_' | append: i | append: '_IA.webp' | file_url -%}
+          <figure class="relative m-0 aspect-[4/3] overflow-hidden md:aspect-square">
+            <img src="{{ step_src }}&width=800" srcset="{{ step_src }}&width=500 500w, {{ step_src }}&width=800 800w, {{ step_src }}&width=1254 1254w" sizes="(min-width: 768px) 30vw, 100vw" alt="" width="1254" height="1254" loading="lazy" class="block size-full object-cover">
+            <span class="pointer-events-none absolute bottom-3 start-3 rounded-full bg-overlay px-3 py-1 text-xs font-medium text-on-surface">{{ 'carnestly.buy.ai_badge' | t }}</span>
+          </figure>
+          <div class="flex gap-4 p-6 md:p-8">
+          <span class="inline-flex size-14 shrink-0 items-center justify-center rounded-full bg-interactive font-heading text-2xl text-interactive-text" aria-hidden="true">{{ i }}</span>
+          <div class="flex flex-col gap-2">
+            {% block 'heading', tag: 'h3', variant: 'sm', class: 'max-md:text-2xl' %}{{ step_title_key | t }}{% endblock %}
+            {% block 'text', variant: 'md', class: 'text-on-surface-secondary' %}{{ step_text_key | t }}{% endblock %}
+          </div>
+          </div>
+        </li>
+      {%- endfor -%}
+    </ol>
+  </div>
+{% endblock %}
+
+{%- comment -%} 5. Les mesures (données du fabricant, signalées comme telles). {%- endcomment -%}
+{% block 'container', class: 'bg-surface', attributes: 'aria-labelledby="measures-title"' %}
+  <div class="w-full max-w-page mx-auto px-margin py-16 md:py-24 grid gap-10 md:grid-cols-2 md:items-center md:gap-16">
+    <div class="reveal-on-scroll relative aspect-square overflow-hidden rounded-card border border-border bg-surface-secondary">
+      {%- assign measures_src = 'carnestly-mesures_IA.webp' | file_url -%}
+      <img src="{{ measures_src }}&width=900" srcset="{{ measures_src }}&width=600 600w, {{ measures_src }}&width=900 900w, {{ measures_src }}&width=1254 1254w" sizes="(min-width: 768px) 50vw, 100vw" alt="{{ 'carnestly.measures.image_alt' | t | escape }}" width="1254" height="1254" loading="lazy" class="block size-full object-cover">
+      <span class="pointer-events-none absolute bottom-3 start-3 rounded-full bg-overlay px-3 py-1 text-xs font-medium text-on-surface">{{ 'carnestly.buy.ai_badge' | t }}</span>
+    </div>
+    <div class="flex flex-col gap-6">
+      {% block 'heading', tag: 'h2', variant: 'lg', class: 'max-md:text-4xl leading-[1.05] tracking-tight', attributes: 'id="measures-title"' %}{{ 'carnestly.measures.title' | t }}{% endblock %}
+      <dl class="m-0 grid grid-cols-2 gap-3">
+        {%- for i in (1..4) -%}
+          {%- liquid
+            assign measure_label_key = 'carnestly.measures.m' | append: i | append: '_label'
+            if i == 4
+              assign measure_value = colors_count | append: ''
+            else
+              assign measure_value_key = 'carnestly.measures.m' | append: i | append: '_value'
+              assign measure_value = measure_value_key | t
+            endif
+          -%}
+          {%- if i < 4 or colors_count > 0 -%}
+            <div class="reveal-on-scroll flex flex-col-reverse gap-1 rounded-card bg-surface-secondary p-4">
+              <dt class="text-sm text-on-surface-secondary">{{ measure_label_key | t }}</dt>
+              <dd class="m-0 whitespace-nowrap font-heading text-3xl"><span class="sr-only">{{ measure_value }}</span><carnestly-count aria-hidden="true">{{ measure_value }}</carnestly-count></dd>
+            </div>
+          {%- endif -%}
+        {%- endfor -%}
+      </dl>
+      <p class="m-0 border-s-4 border-accent ps-4 text-base text-on-surface-secondary">{{ 'carnestly.measures.note' | t }}</p>
+    </div>
+  </div>
+{% endblock %}
+
+{%- comment -%} 6. Les couleurs : chaque carte choisit la couleur dans le bloc d'achat. {%- endcomment -%}
+{%- if color_option -%}
+  {% block 'container', class: 'bg-surface-secondary', attributes: 'aria-labelledby="colors-title"' %}
+    <div class="w-full max-w-page mx-auto px-margin py-16 md:py-24">
+      <div class="flex max-w-2xl flex-col gap-3">
+        {% block 'heading', tag: 'h2', variant: 'lg', class: 'max-md:text-4xl leading-[1.05] tracking-tight', attributes: 'id="colors-title"' %}{{ 'carnestly.colors.title' | t }}{% endblock %}
+        {% block 'text', variant: 'lg', class: 'text-on-surface-secondary' %}{{ 'carnestly.colors.text' | t }}{% endblock %}
+      </div>
+      <ul role="list" class="m-0 mt-10 grid list-none grid-cols-2 gap-4 p-0 md:grid-cols-4">
+        {%- for value in color_option.values -%}
+          {%- assign color_media = value.variant.featured_media | default: fallback_media -%}
+          {%- assign color_label = 'carnestly.colors.choose_label' | t: color: value.name -%}
+          <li class="reveal-on-scroll">
+            <button type="button" commandfor="carnestly-buy" command="--color" value="{{ value.name | escape }}" aria-label="{{ color_label | escape }}" class="flex w-full flex-col gap-3 rounded-card border border-border bg-surface p-2.5 pb-4 text-start motion-safe:transition-[translate,box-shadow,border-color,scale] motion-safe:duration-300 hover:border-on-surface hover:shadow-xl motion-safe:hover:-translate-y-1 motion-safe:active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+              <span class="block aspect-square w-full overflow-hidden rounded-lg bg-surface-secondary">
+                {% block 'image', image: color_media.preview_image, alt: '', sizes: '(min-width: 768px) 25vw, 50vw', attributes: 'loading="lazy"' %}{% endblock %}
+              </span>
+              <span class="flex items-center justify-between gap-2 px-1">
+                <span class="text-base font-medium">{{ value.name | escape }}</span>
+                <span class="inline-flex items-center gap-1 text-sm font-medium text-accent">{{ 'carnestly.colors.choose' | t }}<span class="inline-flex size-4 rtl:-scale-x-100" aria-hidden="true">{{- 'icon-arrow-right.svg' | inline_asset_content -}}</span></span>
+              </span>
+            </button>
+          </li>
+        {%- endfor -%}
+      </ul>
+    </div>
+  {% endblock %}
+{%- endif -%}
+
+{%- comment -%} 7. Comparaison honnête : sans / avec. {%- endcomment -%}
+{% block 'container', class: 'bg-surface', attributes: 'aria-labelledby="compare-title"' %}
+  <div class="w-full max-w-page mx-auto px-margin py-16 md:py-24">
+    {% block 'heading', tag: 'h2', variant: 'lg', class: 'max-md:text-4xl leading-[1.05] tracking-tight', attributes: 'id="compare-title"' %}{{ 'carnestly.compare.title' | t }}{% endblock %}
+    <div class="mt-10 grid gap-4 md:grid-cols-2">
+      <div class="reveal-on-scroll rounded-card bg-surface-secondary p-6 md:p-8">
+        {% block 'heading', tag: 'h3', variant: 'sm', class: 'max-md:text-2xl text-on-surface-secondary' %}{{ 'carnestly.compare.without_title' | t }}{% endblock %}
+        <ul role="list" class="m-0 mt-5 flex list-none flex-col gap-3 p-0 text-base">
+          {%- for i in (1..3) -%}
+            {%- assign without_key = 'carnestly.compare.without_' | append: i -%}
+            <li class="flex items-start gap-3"><span class="text-on-surface-secondary">{{ cross_svg }}</span><span>{{ without_key | t }}</span></li>
+          {%- endfor -%}
+        </ul>
+      </div>
+      <div class="reveal-on-scroll rounded-card bg-surface-secondary p-6 ring-1 ring-accent/60 shadow-[0_0_60px_-15px_var(--color-accent)] md:p-8">
+        {% block 'heading', tag: 'h3', variant: 'sm', class: 'max-md:text-2xl' %}{{ 'carnestly.compare.with_title' | t }}{% endblock %}
+        <ul role="list" class="m-0 mt-5 flex list-none flex-col gap-3 p-0 text-base">
+          {%- for i in (1..3) -%}
+            {%- assign with_key = 'carnestly.compare.with_' | append: i -%}
+            <li class="flex items-start gap-3"><span class="text-accent">{{ check_svg }}</span><span>{{ with_key | t }}</span></li>
+          {%- endfor -%}
+        </ul>
+      </div>
+    </div>
+  </div>
+{% endblock %}
+
+{%- comment -%} 8. FAQ des peurs. Réponse airbag prudente : jamais « compatible airbags ». {%- endcomment -%}
+{% block 'container', class: 'bg-surface-secondary scroll-mt-4', attributes: 'id="questions" aria-labelledby="faq-title"' %}
+  <div class="w-full max-w-3xl mx-auto px-margin py-16 md:py-24">
+    {% block 'heading', tag: 'h2', variant: 'lg', class: 'max-md:text-4xl leading-[1.05] tracking-tight', attributes: 'id="faq-title"' %}{{ 'carnestly.faq.title' | t }}{% endblock %}
+    <div class="mt-8 border-t border-border">
+      {%- if color_option -%}
+        {%- assign faq_items = 'fit,pair,install,airbag,colors,delivery,returns,contact' | split: ',' -%}
+      {%- else -%}
+        {%- assign faq_items = 'fit,pair,install,airbag,delivery,returns,contact' | split: ',' -%}
+      {%- endif -%}
+      {%- for item in faq_items -%}
+        {%- liquid
+          assign question_key = 'carnestly.faq.q_' | append: item
+          case item
+            when 'delivery'
+              assign answer = 'carnestly.faq.a_delivery_html' | t: url: shipping_url
+            when 'returns'
+              assign answer = 'carnestly.faq.a_returns_html' | t: url: shipping_url
+            when 'contact'
+              assign answer = 'carnestly.faq.a_contact_html' | t: url: contact_url
+            when 'colors'
+              assign answer = 'carnestly.faq.a_colors' | t: colors: colors_list
+            else
+              assign answer_key = 'carnestly.faq.a_' | append: item
+              assign answer = answer_key | t
+          endcase
+        -%}
+        <details class="group border-b border-border">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-lg font-medium [&::-webkit-details-marker]:hidden">
+            <span>{{ question_key | t }}</span>
+            <span class="inline-flex size-8 shrink-0 items-center justify-center rounded-full bg-surface text-xl leading-none motion-safe:transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+          </summary>
+          <div class="pb-6 text-base text-on-surface-secondary [&_a]:text-on-surface [&_a]:underline [&_a]:underline-offset-2">{{ answer }}</div>
+        </details>
+      {%- endfor -%}
+    </div>
+  </div>
+{% endblock %}
+
+{%- comment -%} 9. Dernier appel, en noir. La barre collante se cache ici. {%- endcomment -%}
+{% block 'container', class: 'bg-surface-secondary text-on-surface bg-[radial-gradient(ellipse_70%_80%_at_50%_100%,color-mix(in_oklab,var(--color-accent)_24%,transparent),transparent_70%)] border-t border-border', attributes: 'id="carnestly-final" aria-labelledby="final-title"' %}
+  <div class="w-full max-w-page mx-auto px-margin py-16 md:py-24 flex flex-col items-center gap-5 text-center">
+    {% block 'heading', tag: 'h2', variant: 'lg', class: 'max-md:text-4xl leading-[1.05] tracking-tight', attributes: 'id="final-title"' %}{% if free_shipping %}{{ 'carnestly.final.title_free' | t: price: price_from }}{% else %}{{ 'carnestly.final.title' | t: price: price_from }}{% endif %}{% endblock %}
+    {% block 'text', variant: 'lg', class: 'max-w-md opacity-80' %}{{ 'carnestly.final.text' | t }}{% endblock %}
+    {% block 'button', url: '#acheter', variant: 'button-primary', class: 'h-14 px-8 shadow-[0_10px_40px_-10px_var(--color-accent)] text-base font-medium rounded-button motion-safe:active:scale-[0.97]' %}{{ final_cta }}{% endblock %}
+    {%- if free_shipping or has_bundle -%}
+      <ul role="list" class="m-0 flex list-none flex-wrap justify-center gap-2 p-0">
+        {%- if free_shipping -%}
+          <li class="inline-flex items-center gap-1.5 rounded-full bg-on-surface/10 px-3 py-1.5 text-sm font-medium"><span class="text-accent">{{ check_svg_sm }}</span>{{ 'carnestly.chips.free_shipping' | t }}</li>
+        {%- endif -%}
+        {%- if has_bundle -%}
+          <li class="inline-flex items-center gap-1.5 rounded-full bg-on-surface/10 px-3 py-1.5 text-sm font-medium"><span class="text-accent">{{ check_svg_sm }}</span>{{ 'carnestly.chips.second_lot' | t: price: second_lot }}</li>
+        {%- endif -%}
+      </ul>
+    {%- endif -%}
+    <p class="m-0 text-sm opacity-70">{{ 'carnestly.hero.reassurance' | t }} · {{ 'carnestly.buy.trust_support' | t }}</p>
+  </div>
+{% endblock %}
+
+<script type="module" src="{{ 's-product-form.js' | asset_url }}"></script>
+<script type="module" src="{{ 'carnestly-buy.js' | asset_url }}"></script>
+<script type="module" src="{{ 'carnestly-count.js' | asset_url }}"></script>

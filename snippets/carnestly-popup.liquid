@@ -1,0 +1,80 @@
+{%- comment -%}
+  Carnestly : pop-up e-mail honnête (skills popups, cro, copywriting).
+  -10 % avec le code BIENVENUE10, une fois par client, sans date de fin : accord de l'utilisateur le 06/12/2026 (DECISIONS D17).
+  Code visible sans inscription ; e-mails facultatifs, case non cochée (consentement libre, Codex 17). Onglet « -10 % » au bord, ouverture automatique une seule fois (30 s ou moitié de page),
+  jamais au panier ; refus mémorisé 14 jours ; aucune fausse urgence.
+  Aperçu : ajouter ?popup=1 (formulaire) ou ?popup=merci (code affiché) à l'adresse de la page.
+{%- endcomment -%}
+{%- liquid
+  assign popup_code = 'BIENVENUE10'
+  assign popup_product = all_products['cache-espace-siege-auto']
+  assign popup_media = popup_product.media[0] | default: popup_product.featured_media
+  assign popup_privacy_url = shop.privacy_policy.url | default: '/policies/privacy-policy'
+  if template.name == 'index' or template.name == 'product'
+    assign popup_shop_url = '#acheter'
+  else
+    assign popup_shop_url = popup_product.url | append: '#acheter'
+  endif
+-%}
+<carnestly-popup class="contents" data-auto-delay="30000">
+  <button type="button" data-popup-tab commandfor="carnestly-popup" command="show-modal" aria-haspopup="dialog" class="fixed start-0 top-1/2 z-30 -translate-y-1/2 rounded-e-xl bg-accent px-2 py-4 font-heading text-sm text-surface shadow-[0_10px_30px_-8px_var(--color-accent)] [writing-mode:vertical-rl] motion-safe:transition-[padding] hover:ps-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent md:text-base">{{ 'carnestly.popup.tab' | t }}</button>
+
+  <dialog id="carnestly-popup" aria-labelledby="carnestly-popup-title-form" class="overlay-panel fixed inset-x-0 bottom-0 top-auto w-full rounded-t-3xl bg-surface-secondary text-on-surface [--panel-closed-transform:translateY(100%)] md:inset-0 md:m-auto md:h-fit md:max-w-2xl md:rounded-3xl md:[--panel-closed-transform:translateY(16px)_scale(0.97)]">
+    {%- form 'customer', id: 'carnestly-popup-form', class: 'block' -%}
+      {%- liquid
+        assign popup_state = 'idle'
+        if form.posted_successfully?
+          assign popup_state = 'success'
+        elsif form.errors
+          assign popup_state = 'error'
+        endif
+      -%}
+      <div data-popup-state="{{ popup_state }}" class="grid md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
+        <div class="relative hidden overflow-hidden bg-surface md:block">
+          {%- if popup_media -%}
+            {{ popup_media.preview_image | image_url: width: 560 | image_tag: widths: '280, 560', sizes: '280px', alt: '', class: 'absolute inset-0 size-full object-cover', loading: 'lazy' }}
+          {%- endif -%}
+          <span class="pointer-events-none absolute inset-y-0 end-0 w-0.5 bg-[repeating-linear-gradient(180deg,var(--color-accent)_0_10px,transparent_10px_18px)]" aria-hidden="true"></span>
+        </div>
+
+        <div class="relative flex flex-col gap-4 px-6 pt-8 pb-[max(1.5rem,var(--safe-area-inset-bottom))] md:p-8">
+          <button type="button" commandfor="carnestly-popup" command="close" aria-label="{{ 'carnestly.popup.close' | t | escape }}" class="absolute end-3 top-3 inline-flex size-10 items-center justify-center rounded-full bg-surface text-on-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+            <span class="inline-flex size-5" aria-hidden="true">{{- 'icon-x.svg' | inline_asset_content -}}</span>
+          </button>
+          <p class="m-0 font-heading text-6xl leading-none text-accent" aria-hidden="true">-10 %</p>
+
+          <div data-popup-success class="flex flex-col gap-4"{% unless popup_state == 'success' %} hidden{% endunless %}>
+            <h2 id="carnestly-popup-title" class="m-0 font-heading text-2xl leading-tight">{{ 'carnestly.popup.success_title' | t }}</h2>
+            <p class="m-0 text-base text-on-surface-secondary">{{ 'carnestly.popup.success_text' | t }}</p>
+            {%- if popup_state == 'success' -%}<p class="m-0 text-sm font-medium text-accent">{{ 'carnestly.popup.subscribed' | t }}</p>{%- endif -%}
+            <div class="flex items-center justify-between gap-3 rounded-2xl border-2 border-dashed border-accent bg-surface p-3 ps-4">
+              <span class="font-heading text-2xl tracking-wider" data-popup-code>{{ popup_code }}</span>
+              <button type="button" data-popup-copy data-copied="{{ 'carnestly.popup.copied' | t | escape }}" class="h-10 shrink-0 rounded-button bg-on-surface px-4 text-sm font-medium text-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">{{ 'carnestly.popup.copy' | t }}</button>
+            </div>
+            <p class="m-0 text-xs text-on-surface-secondary">{{ 'carnestly.popup.conditions' | t }}</p>
+            <a href="{{ popup_shop_url }}" data-popup-shop class="inline-flex h-12 items-center justify-center rounded-button bg-accent px-6 text-base font-medium text-surface shadow-[0_10px_30px_-10px_var(--color-accent)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">{{ 'carnestly.popup.shop' | t }}</a>
+          </div>
+
+          <div data-popup-form class="flex flex-col gap-4"{% if popup_state == 'success' %} hidden{% endif %}>
+            <h2 id="carnestly-popup-title-form" class="m-0 font-heading text-2xl leading-tight">{{ 'carnestly.popup.title' | t }}</h2>
+            <p class="m-0 text-base text-on-surface-secondary">{{ 'carnestly.popup.text' | t }}</p>
+            <input type="hidden" name="contact[tags]" value="newsletter,popup-bienvenue10">
+            <label for="carnestly-popup-email" class="sr-only">{{ 'carnestly.popup.email_label' | t }}</label>
+            <input id="carnestly-popup-email" type="email" name="contact[email]" data-popup-email autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="{{ 'carnestly.popup.email_label' | t | escape }}" class="h-12 w-full rounded-button border border-border bg-surface px-4 text-base text-on-surface placeholder:text-on-surface-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+            <label class="flex cursor-pointer items-start gap-3 text-sm text-on-surface-secondary">
+              <input type="checkbox" data-popup-consent class="mt-0.5 size-5 shrink-0 accent-interactive">
+              <span>{{ 'carnestly.popup.consent' | t }}</span>
+            </label>
+            {%- if popup_state == 'error' -%}
+              <p role="alert" class="m-0 text-sm text-sale">{{ 'carnestly.popup.error' | t }}</p>
+            {%- endif -%}
+            <button type="submit" class="h-12 w-full rounded-button bg-accent px-6 text-base font-medium text-surface shadow-[0_10px_30px_-10px_var(--color-accent)] motion-safe:active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">{{ 'carnestly.popup.cta' | t }}</button>
+            <p class="m-0 text-xs text-on-surface-secondary [&_a]:text-on-surface [&_a]:underline [&_a]:underline-offset-2">{{ 'carnestly.popup.privacy_html' | t: url: popup_privacy_url }} {{ 'carnestly.popup.conditions' | t }}</p>
+            <button type="button" commandfor="carnestly-popup" command="close" class="self-center bg-transparent p-1 text-sm text-on-surface-secondary underline underline-offset-2">{{ 'carnestly.popup.decline' | t }}</button>
+          </div>
+        </div>
+      </div>
+    {%- endform -%}
+  </dialog>
+</carnestly-popup>
+<script type="module" src="{{ 'carnestly-popup.js' | asset_url }}"></script>

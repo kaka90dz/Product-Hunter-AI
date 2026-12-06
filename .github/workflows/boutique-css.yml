@@ -1,0 +1,57 @@
+name: boutique-css
+
+# Recompile assets/styles.min.css (Tailwind 4.3.3, même version que Shopify) quand le thème change sur `boutique`.
+# Shopify ignore le dossier .github : ce fichier ne part pas sur la boutique.
+on:
+  push:
+    branches: [boutique]
+    paths:
+      - 'config/styles.css'
+      - 'layout/**'
+      - 'templates/**'
+      - 'snippets/**'
+      - 'blocks/**'
+      - 'assets/*.js'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: boutique-css
+  cancel-in-progress: false
+
+jobs:
+  css:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Installer Tailwind 4.3.3
+        run: |
+          mkdir -p "$RUNNER_TEMP/tw"
+          cd "$RUNNER_TEMP/tw"
+          npm init -y > /dev/null
+          npm install --no-audit --no-fund tailwindcss@4.3.3 @tailwindcss/cli@4.3.3
+      - name: Compiler config/styles.css
+        run: |
+          ln -sfn "$RUNNER_TEMP/tw/node_modules" node_modules
+          ./node_modules/.bin/tailwindcss -i config/styles.css -o assets/styles.min.css
+          rm node_modules
+      - name: Enregistrer le CSS s'il a changé
+        run: |
+          if git diff --quiet -- assets/styles.min.css; then
+            echo "CSS déjà à jour."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/styles.min.css
+          git commit -m "Compile le CSS (Tailwind 4.3.3)"
+          for i in 1 2 3; do
+            git pull --rebase origin boutique && git push origin HEAD:boutique && exit 0
+            sleep 5
+          done
+          exit 1

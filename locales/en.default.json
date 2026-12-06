@@ -1,0 +1,432 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin language editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "404": {
+    "title": "404",
+    "title_accessible": "404 — Page introuvable",
+    "not_found": "Page introuvable.",
+    "back_to_shopping": "Explorer la collection",
+    "suggestions_heading": "Une autre façon d’avancer.",
+    "recovery_body": "Cette page est introuvable. Il reste encore beaucoup à découvrir."
+  },
+  "general": {
+    "skip_to_content": "Passer au contenu",
+    "play_video": "Lire la vidéo",
+    "video_player": "Lecteur vidéo",
+    "captions": "Sous-titres",
+    "clear": "Effacer",
+    "back": "Retour",
+    "close": "Fermer",
+    "dismiss": "Ignorer",
+    "drawer": "Tiroir",
+    "placeholder_image": "Image à paramètre fictif",
+    "account": "Compte",
+    "search": "Rechercher",
+    "pagination": {
+      "label": "Pagination",
+      "previous_page": "Page précédente",
+      "next_page": "Page suivante",
+      "page": "Page {{ number }}",
+      "current_page": "Page {{ number }}, page actuelle"
+    },
+    "meta": {
+      "tagged": "avec la balise « {{ tags }} »",
+      "page": "Page {{ number }}"
+    }
+  },
+  "accessibility": {
+    "results_updated": "Résultats mis à jour",
+    "variant_updated": "Sélection mise à jour",
+    "update_error": "Une erreur s’est produite. Veuillez réessayer."
+  },
+  "blog": {
+    "articles_heading": "Articles",
+    "article_metadata_html": "<time datetime=\"{{ datetime }}\">{{ date }}</time> · {{ author }}",
+    "article_metadata_no_author_html": "<time datetime=\"{{ datetime }}\">{{ date }}</time>",
+    "comment_form_body": "Commentaire",
+    "comment_form_email": "E-mail",
+    "comment_form_name": "Nom",
+    "comment_form_submit": "Publier",
+    "comment_form_title": "Ajouter un commentaire",
+    "comments_count": {
+      "one": "1 commentaire",
+      "other": "{{ count }} commentaires"
+    },
+    "no_articles": "Aucun article pour le moment."
+  },
+  "cart": {
+    "checkout": "Paiement",
+    "title": "Panier",
+    "remove": "Supprimer : {{ title }}",
+    "empty": "Votre panier est vide.",
+    "empty_description": "Choisissez votre couleur et votre offre pour ajouter le cache-espace.",
+    "icon_label": {
+      "one": "Panier (1 article)",
+      "other": "Panier ({{ count }} articles)"
+    },
+    "item_count": {
+      "one": "1 article dans le panier",
+      "other": "{{ count }} articles dans le panier"
+    },
+    "item_removed": "Article supprimé du panier",
+    "updated": "Panier mis à jour",
+    "note_label": "Notes de commande",
+    "note_placeholder": "Ajouter des instructions spéciales pour votre commande",
+    "taxes_and_shipping_at_checkout": "Taxes et expédition calculées au moment du paiement",
+    "discount_list": "Réductions appliquées",
+    "discount_savings": "(-{{ amount }})",
+    "discount_code": "Code de réduction",
+    "discount_title": "Réduction : {{ title }}",
+    "update_error": "Impossible de mettre à jour le panier. Veuillez réessayer.",
+    "refresh_error": "Le panier a été mis à jour, mais l’affichage n’est peut-être pas à jour. Actualisez la page pour voir le panier le plus récent.",
+    "continue_shopping": "Continuer les achats",
+    "checkout_description": "Accéder au paiement sécurisé",
+    "discount_placeholder": "Saisir le code",
+    "discount_apply": "Appliquer",
+    "note_accordion_label": "Instructions spéciales",
+    "total_label": "Total estimé"
+  },
+  "contact": {
+    "name": "Nom",
+    "email": "E-mail",
+    "phone": "Téléphone (facultatif)",
+    "message": "Message",
+    "submit": "Envoyer le message",
+    "success": "Merci de nous avoir contactés. Nous vous répondrons bientôt."
+  },
+  "collections": {
+    "all_collections": "Toutes les collections",
+    "browse_heading": "Parcourir les collections",
+    "products_heading": "Produits",
+    "placeholder_title": "Titre de la collection",
+    "no_collections": "Aucune collection trouvée.",
+    "no_products": "Aucun produit ne correspond aux filtres sélectionnés.",
+    "products_count": {
+      "one": "1 produit",
+      "other": "{{ count }} produits"
+    },
+    "filter": "Filtrer",
+    "filters": "Filtres",
+    "active_filters": "Filtres actifs",
+    "clear_all": "Tout effacer",
+    "remove_filter": "Supprimer {{ filter }}",
+    "show_results": "Afficher les résultats",
+    "value_unavailable": "Unavailable",
+    "price_min": "Prix min",
+    "price_max": "Prix max",
+    "price_to": "à",
+    "sort_by": "Trier par",
+    "filtering": {
+      "show_more": "Afficher plus"
+    },
+    "view_all": "Tout afficher"
+  },
+  "header": {
+    "menu": "Menu",
+    "mobile_navigation": "Navigation mobile",
+    "navigation": "Navigation principale",
+    "show_submenu": "Afficher le sous-menu {{ title }}"
+  },
+  "footer": {
+    "quick_links": "Liens rapides",
+    "policies": "Politiques"
+  },
+  "gift_card": {
+    "add_to_apple_wallet": "Ajouter à Apple Wallet",
+    "card": "Carte-cadeau",
+    "expired": "Cette carte-cadeau a expiré",
+    "expires_on": "Expire le {{ expires_on }}",
+    "use_at_checkout": "Utilisez cette carte-cadeau au moment du paiement",
+    "a_gift_for_you": "Un cadeau pour vous",
+    "available": "{{ amount }} disponibles",
+    "a_little_something": "Une petite attention pour vous",
+    "card_label": "Carte-cadeau {{ shop }}",
+    "copy_code": "Copier le code",
+    "copied": "Code copié",
+    "copy_error": "Impossible de copier automatiquement. Copiez le code manuellement.",
+    "disabled": "Cette carte-cadeau n’est plus valide",
+    "start_shopping": "Commencer les achats"
+  },
+  "page": {
+    "content_heading": "Contenu de la page"
+  },
+  "password": {
+    "title": "Cette boutique est privée",
+    "eyebrow": "Ouverture prochaine",
+    "launch_description": "Découvrez en avant-première ce qui vous attend.",
+    "enter": "Entrer",
+    "enter_with_password": "Entrer avec un mot de passe",
+    "enter_store": "Entrer dans la boutique",
+    "show": "Afficher",
+    "hide": "Masquer",
+    "error": "Mot de passe incorrect. Veuillez réessayer.",
+    "field_label": "Mot de passe",
+    "placeholder": "Entrer le mot de passe",
+    "get_updates": "Recevoir les nouvelles de l’ouverture",
+    "updates_description": "Soyez parmi les premiers à savoir quand nous ouvrirons.",
+    "updates_submit": "Me prévenir",
+    "updates_success": "Merci pour votre inscription."
+  },
+  "product": {
+    "details": "Détails du produit",
+    "placeholder_title": "Titre de produit",
+    "quantity": "Quantité",
+    "quantity_decrease": "Diminuer la quantité : {{ title }}",
+    "quantity_increase": "Augmenter la quantité : {{ title }}",
+    "quantity_input": "Quantité pour {{ title }}",
+    "add_to_cart": "Ajouter au panier",
+    "added_to_cart": "Ajouté au panier",
+    "sold_out": "Épuisé",
+    "description": "Description",
+    "view_image": "View image: {{ title }}",
+    "image_zoom": "Expanded product image"
+  },
+  "products": {
+    "price": {
+      "price": "Prix",
+      "price_range_html": "{{ min }} – {{ max }}",
+      "price_range_label": "Fourchette de prix",
+      "regular_price": "Prix habituel",
+      "sale_price": "Prix avant réduction",
+      "savings": "Économisez {{ amount }}"
+    },
+    "quantity": {
+      "decrease": "Diminuer la quantité",
+      "increase": "Augmenter la quantité",
+      "input_label": "Quantité"
+    }
+  },
+  "filters": {
+    "active_count": {
+      "one": "1 filtre actif",
+      "other": "{{ count }} filtres actifs"
+    }
+  },
+  "forms": {
+    "required": "obligatoire",
+    "form_errors_title": "Veuillez corriger les erreurs suivantes :"
+  },
+  "search": {
+    "title": "Recherche",
+    "label": "Recherche",
+    "placeholder": "Rechercher",
+    "products_heading": "Produits",
+    "results_heading": "Résultats de recherche",
+    "view_all_results": "Afficher tous les résultats",
+    "results_count_announcement": {
+      "one": "1 résultat disponible",
+      "other": "{{ count }} résultats disponibles"
+    },
+    "no_results_announcement": "Aucun résultat trouvé pour {{ terms }}",
+    "results_for": "{{ count }} résultats trouvés pour {{ terms }}",
+    "no_results": "Aucun résultat trouvé pour {{ terms }}",
+    "live_results_announcement": {
+      "one": "{{ count }} result found for {{ terms }}",
+      "other": "{{ count }} results found for {{ terms }}"
+    },
+    "live_no_results_announcement": "No results found for {{ terms }}"
+  },
+  "localization": {
+    "form_label": "Region and language",
+    "language": "Language",
+    "country_region_currency": "Country/region and currency",
+    "update_language": "Mettre à jour"
+  },
+  "home": {
+    "hero": {
+      "title": "Nouveautés",
+      "subtitle": "Découvrez la collection"
+    }
+  },
+  "carnestly": {
+    "announcement": "Service client en français · 14 jours pour changer d'avis",
+    "hero": {
+      "overline": "Cache-espace de siège auto · lot de 2",
+      "title": "Bouchez l'espace entre le siège et la console.",
+      "subtitle": "Deux caches rigides, un de chaque côté, se glissent à la main entre les sièges avant et la console. Ils occupent l'espace où tombent le téléphone, les clés et les frites.",
+      "cta": "Boucher le trou — {{ price }}",
+      "secondary": "Voir la pose en 3 gestes",
+      "reassurance": "Paiement sécurisé · 14 jours après réception pour changer d'avis",
+      "art_label": "Illustration : un téléphone, des clés, une frite et un ticket tombent dans l'espace entre le siège et la console.",
+      "seat": "Siège",
+      "console": "Console",
+      "word_phone": "téléphone",
+      "word_keys": "clés",
+      "word_fry": "frite",
+      "word_ticket": "ticket",
+      "word_coin": "pièce"
+    },
+    "buy": {
+      "per_seat": "soit {{ price }} par siège",
+      "tick_1": "Se place entre le siège avant et la console",
+      "tick_2": "Une fente sur le dessus pour poser le téléphone",
+      "tick_3": "Une ouverture pour la boucle de ceinture",
+      "offer_legend": "Quantité",
+      "offer_one_sub": "Un côté conducteur, un côté passager",
+      "offer_two_sub": "Quatre pièces pour deux voitures · le 2e lot à {{ price }}",
+      "offer_saving": "{{ amount }} d'économie par rapport à 2 lots achetés séparément",
+      "add": "Ajouter au panier",
+      "trust_payment": "Paiement sécurisé",
+      "trust_returns": "14 jours après réception pour changer d'avis",
+      "trust_support": "Service client en français",
+      "trust_tracking": "Livraison avec numéro de suivi",
+      "tick_4": "Se pose à la main, sans outil ni colle",
+      "photo_note": "Photos du fabricant et images virtuelles générées par IA (signalées sur l'image).",
+      "gallery_label": "Photos du produit",
+      "gallery_prev": "Photo précédente",
+      "gallery_next": "Photo suivante",
+      "gallery_go": "Voir la photo {{ index }}",
+      "badge_best": "Meilleur prix par lot",
+      "payment_label": "Moyens de paiement acceptés",
+      "trust_tracking_free": "Livraison standard offerte en France, avec suivi",
+      "details_title": "Caractéristiques",
+      "details_content_label": "Contenu",
+      "details_content": "2 pièces par lot : côté conducteur et côté passager",
+      "details_size_label": "Dimensions",
+      "details_size": "40 × 7 cm (mesures du fabricant)",
+      "details_colors_label": "Couleurs",
+      "details_install_label": "Pose",
+      "details_install": "À la main, sans outil ni colle (selon le fabricant)",
+      "shipping_title": "Livraison et retours",
+      "sticky_label": "Ajout rapide au panier",
+      "sticky_add": "Ajouter",
+      "fit_note": "Pièce de 40 × 7 cm (mesures du fabricant) : vérifiez la place entre votre siège et la console avant de commander.",
+      "ai_badge": "Image virtuelle · générée par IA",
+      "photo_chip_1": "Fente pour le téléphone",
+      "photo_chip_2": "Passage pour la ceinture",
+      "photo_chip_3": "Pose sans outil ni colle"
+    },
+    "problem": {
+      "overline": "Le problème",
+      "title": "Votre téléphone est encore tombé sous le siège ?",
+      "text": "Entre le siège avant et la console, il reste un espace étroit où les petits objets glissent facilement. Pour les récupérer, il faut se garer, reculer le siège et y plonger la main.",
+      "item_1": "Le téléphone, au moment où il sonne.",
+      "item_2": "Les clés, juste avant de partir.",
+      "item_3": "Les frites du drive.",
+      "item_4": "Le ticket, devant la barrière du parking.",
+      "item_5": "Les pièces, les stylos, les bouchons.",
+      "word_1": "Le téléphone",
+      "word_2": "Les clés",
+      "word_3": "Les frites",
+      "word_4": "Le ticket de parking",
+      "word_5": "Les pièces",
+      "word_6": "Le stylo",
+      "art_label": "Un téléphone tombé dans l'espace entre le siège et la console."
+    },
+    "steps": {
+      "overline": "La pose",
+      "title": "Posé en 3 gestes, sans outil.",
+      "text": "Aucun outil, aucune colle. Il se retire de la même façon.",
+      "step_1_title": "Reculez le siège",
+      "step_1_text": "Voiture garée, reculez le siège pour dégager l'espace le long de la console.",
+      "step_2_title": "Glissez le cache",
+      "step_2_text": "À la main, sans forcer, en passant la boucle de ceinture dans l'ouverture.",
+      "step_3_title": "Remettez le siège",
+      "step_3_text": "Vérifiez que le siège coulisse et que la boucle reste libre. Si le cache gêne, retirez-le."
+    },
+    "compare": {
+      "overline": "Avant / après",
+      "title": "Avant et après la pose.",
+      "without_title": "Sans cache-espace",
+      "without_1": "Les petits objets glissent dans l'espace",
+      "without_2": "Il faut reculer le siège pour les récupérer",
+      "without_3": "Miettes et poussière s'y accumulent",
+      "with_title": "Avec Carnestly",
+      "with_1": "Une pièce rigide occupe l'espace",
+      "with_2": "Le téléphone a sa fente",
+      "with_3": "Il se retire à la main quand vous voulez"
+    },
+    "faq": {
+      "title": "Questions avant de commander.",
+      "q_fit": "Est-ce qu'il va dans ma voiture ?",
+      "a_fit": "Cela dépend de l'espace entre votre siège et la console. La pièce mesure 40 × 7 cm selon le fabricant ; nous publierons son épaisseur après avoir mesuré notre échantillon. Une fois posée, le siège doit coulisser, la boucle doit rester libre et rien ne doit gêner les airbags. En cas de doute, écrivez-nous avant de commander.",
+      "q_pair": "Pourquoi un lot de 2 ?",
+      "a_pair": "Le lot contient deux pièces : une côté conducteur, une côté passager.",
+      "q_install": "C'est compliqué à poser ?",
+      "a_install": "À la main, selon le fabricant. Voiture garée, glissez le cache sans forcer, puis vérifiez que le siège coulisse et que la boucle reste libre. S'il gêne, retirez-le.",
+      "q_delivery": "Quand vais-je recevoir ma commande ?",
+      "a_delivery_html": "La livraison standard est offerte en France, avec un numéro de suivi envoyé par e-mail dès l'expédition. Le délai sera indiqué ici après notre première commande test ; en attendant, écrivez-nous pour le connaître. Détails : <a href=\"{{ url }}\">Livraison et retours</a>.",
+      "q_returns": "Et s'il ne me convient pas ?",
+      "a_returns_html": "Vous avez 14 jours après réception pour nous dire que vous changez d'avis. Écrivez-nous : nous vous donnons l'adresse de retour. Détails : <a href=\"{{ url }}\">Livraison et retours</a>.",
+      "q_contact": "Comment vous joindre ?",
+      "a_contact_html": "Par la page <a href=\"{{ url }}\">Contact</a>. Le service client répond en français.",
+      "q_airbag": "Et si mon siège a un airbag ?",
+      "a_airbag": "Ne placez rien dans une zone d'airbag : regardez la notice de votre véhicule. En cas de doute sur l'emplacement ou la compatibilité, n'installez pas le produit et demandez confirmation au constructeur.",
+      "q_colors": "Quelles couleurs existent ?",
+      "a_colors": "{{ colors }}. Les teintes peuvent varier légèrement selon l'écran."
+    },
+    "final": {
+      "title": "{{ price }} le lot de 2.",
+      "text": "Un cache côté conducteur, un côté passager, posés à la main sans outil.",
+      "cta": "Choisir ma couleur",
+      "title_free": "{{ price }} le lot de 2, livraison offerte en France."
+    },
+    "product": {
+      "hook": "Deux caches rigides à glisser entre les sièges avant et la console, là où tombent le téléphone, les clés et les frites.",
+      "two_lots": "2 lots : {{ price }} le lot ({{ amount }} d'économie par rapport à 2 lots achetés séparément)"
+    },
+    "chips": {
+      "second_lot": "Le 2e lot à {{ price }}",
+      "free_shipping": "Livraison offerte en France",
+      "marquee_label": "Nos engagements"
+    },
+    "roles": {
+      "title": "Ce que fait chaque cache.",
+      "text": "Une pièce rigide qui se glisse le long de la console, avec une fente de rangement et une ouverture pour la boucle de ceinture.",
+      "role_1_title": "Il occupe l'espace",
+      "role_1_text": "La pièce rigide se glisse le long de la console, entre le siège et la console.",
+      "role_2_title": "Une fente pour le téléphone",
+      "role_2_text": "Le téléphone se pose dans la longue fente du dessus, à portée de main.",
+      "role_3_title": "Une ouverture pour la boucle",
+      "role_3_text": "La boucle de ceinture passe dans l'ouverture. Vérifiez qu'elle reste libre ; si elle est gênée, retirez le cache."
+    },
+    "measures": {
+      "title": "Vérifiez la place avant de commander.",
+      "m1_value": "40 cm",
+      "m1_label": "de long",
+      "m2_value": "7 cm",
+      "m2_label": "de large",
+      "m3_value": "2",
+      "m3_label": "pièces par lot",
+      "m4_label": "couleurs",
+      "note": "Mesures du fabricant. Avant de commander, regardez l'espace entre votre siège et la console, siège avancé et reculé. Nos propres mesures (épaisseur, écart conseillé) seront ajoutées après le test de notre échantillon.",
+      "image_alt": "Un cache-espace noir vu de dessus."
+    },
+    "colors": {
+      "title": "Choisissez la couleur de votre intérieur.",
+      "text": "Choisissez celle qui se fond dans votre intérieur. Images virtuelles générées par IA : les teintes réelles peuvent varier légèrement.",
+      "choose": "Choisir",
+      "choose_label": "Choisir la couleur {{ color }}",
+      "and": " et "
+    },
+    "seal": {
+      "text": "LIVRAISON OFFERTE • EN FRANCE • "
+    },
+    "popup": {
+      "tab": "-10 %",
+      "title": "10 % de réduction sur votre commande",
+      "text": "Votre code de bienvenue s’affiche tout de suite, sans inscription. Si vous le souhaitez, recevez aussi nos offres par e-mail.",
+      "email_label": "Votre e-mail (facultatif, pour nos offres)",
+      "consent": "Je souhaite recevoir les offres de Carnestly par e-mail. Je peux me désinscrire en un clic dans chaque e-mail.",
+      "cta": "Voir mon code",
+      "decline": "Non merci",
+      "close": "Fermer",
+      "privacy_html": "Si vous cochez la case, Carnestly utilise votre adresse uniquement pour ces e-mails. <a href=\"{{ url }}\">Politique de confidentialité</a>.",
+      "conditions": "Code valable une fois par client, sur toute la boutique, non cumulable avec un autre code. Inscription aux e-mails facultative.",
+      "success_title": "Votre code est prêt",
+      "success_text": "Saisissez-le au moment du paiement : 10 % sont retirés du montant de votre commande.",
+      "copy": "Copier",
+      "copied": "Copié",
+      "shop": "Choisir ma couleur",
+      "error": "Cette adresse n’a pas pu être enregistrée. Vérifiez-la, puis réessayez.",
+      "subscribed": "Inscription aux e-mails enregistrée. Merci !"
+    }
+  }
+}

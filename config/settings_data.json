@@ -1,0 +1,26 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "current": {
+    "color_palette": {
+      "surface": "#0C0C0E",
+      "on_surface": "#F3EFE8",
+      "surface_2": "#17171A",
+      "accent": "#FF7A1A",
+      "interactive": "#FF7A1A"
+    },
+    "type_heading_font": "archivo_black_n4",
+    "type_primary_font": "archivo_n4",
+    "border_radius_buttons": "pill",
+    "border_radius_cards": "rounded",
+    "border_radius_forms": "rounded",
+    "carnestly_free_shipping": true
+  }
+}

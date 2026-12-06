@@ -1,0 +1,32 @@
+/* Carnestly: visual effects kept outside the Tailwind build.
+   - .zoom-on-scroll: the photo eases from a slight zoom while it scrolls into view.
+   - body::after: a very light grain so the black background does not look flat.
+   Visitors who ask for reduced motion see the photo still. */
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .zoom-on-scroll {
+      animation: carnestly-zoom-on-scroll linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 55%;
+    }
+  }
+}
+
+@keyframes carnestly-zoom-on-scroll {
+  from { scale: 1.14; }
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  pointer-events: none;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@media print {
+  body::after { display: none; }
+}
