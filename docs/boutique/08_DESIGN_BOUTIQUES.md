@@ -81,11 +81,8 @@ ou PayPal, le bouton prend la couleur de ce service.
 
 ## 5. Ce qui reste à décider ou à faire
 
-1. **Pop-up (décision de l'utilisateur)** : 6 boutiques sur 8 en ont un, presque toujours avec une réduction.
-   Il faut l'accord de l'utilisateur pour un code de réduction (règle D15). Proposition : l'application gratuite
-   **Shopify Forms**, un pop-up discret (onglet sur le bord de l'écran, comme Mous), « -10 % sur votre première
-   commande contre votre e-mail », avec la case de consentement RGPD. Sans réduction, un pop-up n'apporte presque
-   rien : mieux vaut ne pas en mettre.
+1. ✅ **Pop-up : fait et publié le 06/12** (voir §7), après l'accord de l'utilisateur sur le code (D17). Construit
+   dans le thème plutôt qu'avec Shopify Forms : aucune application à ajouter, et l'onglet au bord de l'écran comme Mous.
 2. **Une vraie photo « studio »** du cache-espace sur un socle, fond noir, lumière orange (style Corval / Mous) : à
    faire avec l'outil IA déjà choisi (D10, accord sur le coût à demander) ou avec les crédits gratuits ci-dessous.
    Toujours avec l'étiquette « Image virtuelle · générée par IA ».
@@ -108,6 +105,40 @@ Outils de photos produit par IA avec crédits gratuits 🔶 (chiffres des sites 
 d'usage commercial à lire avant tout usage ; tâche Codex 17) : Plinth (application Shopify, 3 crédits gratuits),
 OpenArt (40 crédits sur 7 jours ; usage commercial réservé aux offres payantes selon un comparatif), Claid (50 crédits),
 Dreamina (CapCut), Pebblely, PhotoGPT, Pixelbin.
+
+## 7. Pop-up honnête (publié) et version test « qui triche » (non publiée) — 06/12/2026
+
+**Pop-up publié** (skills `popups`, `cro`, `copywriting` ; décision D17) : onglet orange « -10 % » au bord gauche
+de l'écran, toujours visible ; la fenêtre s'ouvre seule **une fois** (après 30 s ou à la moitié de la page), jamais
+au panier, et ne revient pas pendant 14 jours si on la ferme. Texte : « 10 % de réduction sur votre commande ».
+Case de consentement non cochée, lien vers la politique de confidentialité, conditions écrites (« une fois par client,
+non cumulable, vous pouvez aussi commander sans vous inscrire »). Après inscription, le code **BIENVENUE10** s'affiche
+avec un bouton « Copier » et un bouton « Choisir ma couleur ». Sur téléphone, il monte du bas de l'écran.
+Vérifié en ligne le 06/12 : ouverture, code, case non cochée, aucune erreur. Aperçu : ajouter `?popup=1` ou
+`?popup=merci` à l'adresse d'une page.
+
+**Version test « qui triche »** (décision D18, thème non publié « TEST qui triche — NE PAS PUBLIER ») : tout ce que
+font les boutiques qui trichent, sans compromis, pour voir le résultat. Tout y est **inventé** :
+
+| Technique copiée | Où | Pourquoi c'est interdit sur la vraie boutique |
+|---|---|---|
+| « Soldes de Noël -50 % · fin dans 02:47:13 » qui repart à zéro | bandeau rouge en haut | fausse urgence, fausse réduction |
+| Prix barré (2 × le vrai prix) + pastille « -50 % », « -60 % » sur 2 lots | prix, cartes d'offre, photo | ce prix n'a jamais existé (prix de référence = le plus bas des 30 derniers jours) |
+| « 29 personnes regardent ce produit » qui bouge tout seul | encadré rouge | chiffre inventé |
+| « Presque épuisé : plus que 7 lots », barre « 89 % vendu » qui baisse | encadré rouge | fausse rareté |
+| « Commandez dans 7 h pour une livraison garantie avant Noël » | encadré rouge | délai réel inconnu |
+| « Viral sur les réseaux : 3,2 millions de vues », « N°1 des ventes en France », « BEST-SELLER » | encadré, titre, photo | fausse preuve |
+| ★★★★★ 4,8/5 · 2 347 avis vérifiés, +25 000 clients, 6 faux avis « Achat vérifié » | sous le titre + section avis | faux avis |
+| « Camille (Lyon) a acheté 2 lots · il y a 3 min » toutes les 11–18 s | petite fenêtre en bas à gauche | fausse vente |
+| « Satisfait ou remboursé 90 jours » | garanties | promesse non tenue (le vrai délai est 14 jours) |
+| Roue « jusqu'à -20 % » truquée (tombe toujours sur -10 %), « 352 personnes ont joué », code qui « expire dans 15:00 », « Non merci, je préfère payer plein tarif » | pop-up après 4 s ou souris qui sort | jeu truqué, fausse urgence, consentement forcé, culpabilisation |
+
+Garde-fous gardés même dans la version test : pas de vrais logos de médias, pas de promesse de sécurité (airbags,
+« universel »), la roue n'envoie aucune adresse, le produit lui-même n'est pas modifié (les prix barrés n'existent
+que dans ce thème), bandeau jaune « VERSION TEST » en haut de chaque page.
+Aperçu : https://m51f-bt0qpf-vk.myshopify.com/?preview_theme_id=214301180242 (`?roue=1` ouvre la roue,
+`?roue=gagne` montre l'écran gagnant). À supprimer après lecture ; **ne jamais cliquer « Publier » sur ce thème**.
+Analyse juridique de chaque technique : tâche Codex 18.
 
 ## Sources
 

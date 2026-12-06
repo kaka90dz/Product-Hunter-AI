@@ -6,6 +6,7 @@
 | `copywriting` (textes de vente) | même dépôt, `skills/copywriting` | commit 68882ca, skill v2.3.6 | MIT | idem |
 | `frontend-design` (direction visuelle, typographie, animations) | github.com/anthropics/skills, dossier `skills/frontend-design` | commit c82f95b (04/12/2026) | Apache-2.0 (fichier `LICENSE.txt` copié) | 06/12/2026 par Claude : texte seulement, aucun script, aucune consigne suspecte |
 | `e-commerce-retail` (animations d'une boutique : ajout au panier, carrousel, durées) | github.com/dylantarre/animation-principles, dossier `skills/08-by-industry/e-commerce-retail` | commit 8359713 (30/12/2025) | MIT (fichier `LICENSE` copié) | 06/12/2026 par Claude : texte seulement. **Ses idées « compte à rebours » et « stock faible qui tremble » sont interdites ici** (fausse urgence) |
+| `popups` (pop-ups, déclencheurs, consentement) | github.com/coreyhaines31/marketingskills, dossier `skills/popups` | commit 7f27586 (04/12/2026), skill v2.0.4 | MIT (fichier `LICENSE` copié) | 06/12/2026 par Claude : texte seulement, aucun script. **Son idée « compte à rebours dans le pop-up » est interdite sur la boutique publiée** |
 
 Pourquoi ceux-là : bibliothèque gratuite la plus utilisée trouvée le 04/12/2026 (skills.sh : « copywriting » ≈ 33 500
 installations, chiffre de l'annuaire, 🔶 non vérifié). Les packs Shopify payants ou vendus par des agences n'ont pas

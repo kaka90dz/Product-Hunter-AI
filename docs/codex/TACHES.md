@@ -15,11 +15,12 @@
 | 10 — Sons libres de droits + relecture juridique des 3 scripts | ⏳ À faire (priorité 4) | — |
 | 11 — Boutique : médiateur, pages légales, DSers, prix Shopify en euros | ⏳ À faire (priorité 3) | — |
 | 12 — Boutiques modèles : avis négatifs + pages de règles | ⏳ À faire (priorité 6) | — |
-| 13 — Relecture juridique des textes de la boutique en ligne (mise à jour 06/12) | ⏳ À faire (priorité 1) | — |
+| 13 — Relecture juridique des textes de la boutique en ligne (mise à jour 06/12) | ✅ Fait ; à appliquer avant la première vente (liste dans le livrable) | #14 fusionnée (par l'utilisateur, 06/12) |
 | 14 — Images IA de la boutique (fidèles au produit) | ✅ Fait (2e essai, une pièce par image) ; mis en ligne par Claude le 05/12 | #9 fusionnée (blocage), #12 fusionnée par Claude (05/12) |
 | 15 — Audit de la boutique en ligne (textes + conversion), avec les mêmes skills que Claude | ✅ Fait (1er essai bloqué sur BLOOPI, puis repris sur Carnestly) ; croisé et appliqué en partie par Claude (doc 07 §9) | #10 et #11 fusionnées (par l'utilisateur) |
 | 16 — Images IA : mesures (une pièce) + 3 images de pose | ✅ Fait ; mis en ligne par Claude le 06/12 | #13 fusionnée par Claude (06/12) |
 | 17 — Outils photo IA à crédits gratuits + pop-up e-mail conforme (RGPD, sans fausse urgence) | ⏳ À faire (priorité 2) | — |
+| 18 — Version test « qui triche » : chaque technique face à la loi + ce qu'elle rapporte vraiment | ⏳ À faire (priorité 1) | — |
 
 ## Consigne « Fais les tâches en attente » (prompt universel)
 Quand l'utilisateur écrit seulement « Fais les tâches en attente » (ou mentionne `@codex` avec cette phrase) :
@@ -443,7 +444,59 @@ restent ouvertes, et c'est **ta part, complémentaire** (Claude ne refait pas ce
    (fonctionnalités, gratuité, conformité) ; (d) **3 textes de pop-up** au choix, en français, sans fausse urgence ni
    fausse rareté, pour « -10 % sur la première commande » (le montant sera décidé par l'utilisateur).
 
+**Mise à jour du 06/12/2026 (soir), à lire avant de commencer.** Le pop-up honnête est **en ligne** depuis le 06/12
+(Claude, décision D17 ; détail : `docs/boutique/08_DESIGN_BOUTIQUES.md` §7). Pour la partie 2 : (a) reste à faire ;
+(b) « roue / jeu » est déplacé dans la **tâche 18** ; (c) Shopify Forms n'est plus nécessaire (une ligne suffit) ;
+(d) au lieu de 3 textes, **relis les textes du pop-up publié** (copiés ci-dessous) et dis ce qui manque pour être
+conforme (mention d'information, désinscription, durée de conservation, conditions de l'offre).
+Textes publiés : titre « 10 % de réduction sur votre commande » ; « Inscrivez-vous aux e-mails de Carnestly : votre
+code s'affiche ici, tout de suite. » ; case non cochée « J'accepte de recevoir les e-mails de Carnestly (offres et
+nouveautés). Je peux me désinscrire en un clic dans chaque e-mail. » ; « Carnestly utilise votre adresse pour ces
+e-mails. Politique de confidentialité. Code valable une fois par client, sur toute la boutique, non cumulable avec un
+autre code. Vous pouvez aussi commander sans vous inscrire. » ; code BIENVENUE10, sans date de fin.
+
 **Livrable.** `docs/codex/boutique/OUTILS_PHOTO_ET_POPUP_17.md` (tableau des outils + partie pop-up + sources datées) ;
 une ligne dans `PROGRESS.md` ; branche `codex/outils-popup-17`, pull request. Ne modifie aucun autre fichier, ne te
 connecte à aucune boutique, n'envoie aucune photo à un outil.
 
+## Tâche 18 — Version test « qui triche » : chaque technique face à la loi (06/12/2026, priorité 1)
+
+**Contexte.** L'utilisateur a demandé une version **test, jamais publiée**, de la boutique qui copie sans compromis
+les techniques des boutiques qui trichent, pour voir à quoi ça ressemble (décision D18). Claude l'a construite dans un
+thème non publié. La boutique publiée, elle, reste honnête. **Ta part, complémentaire** : dire, technique par
+technique, ce que la loi en dit, ce que ça coûte si on se fait prendre, et si ça fait vraiment vendre — pour que
+l'utilisateur décide en connaissance de cause. Claude ne refait pas ce travail.
+
+**Les techniques de la version test** (liste complète dans `docs/boutique/08_DESIGN_BOUTIQUES.md` §7) :
+1. compte à rebours « Soldes de Noël -50 % » qui repart à zéro ;
+2. prix barré inventé (2 × le vrai prix) et pastilles « -50 % » / « -60 % » ;
+3. faux nombre de visiteurs « en ce moment » ;
+4. faux stock qui baisse (« plus que 7 lots », « 89 % vendu ») ;
+5. « livraison garantie avant Noël » sans délai réel connu ;
+6. « N°1 des ventes en France », « BEST-SELLER », « 3,2 millions de vues » ;
+7. faux avis (4,8/5, 2 347 avis, 6 avis « Achat vérifié ») et « +25 000 clients » ;
+8. fausses ventes en direct (« Camille (Lyon) a acheté 2 lots ») ;
+9. « satisfait ou remboursé 90 jours » (le vrai délai est 14 jours) ;
+10. roue « jusqu'à -20 % » truquée (tombe toujours sur -10 %), « 352 personnes ont joué », code qui « expire dans
+    15:00 », consentement implicite (« en participant, vous acceptez nos e-mails »), bouton « Non merci, je préfère
+    payer plein tarif ».
+
+**À faire (lecture de pages publiques seulement ; environ 20 recherches web, 0 Serper si possible) :**
+1. Pour **chaque** technique : le texte qui l'interdit ou l'encadre en France / UE (Code de la consommation,
+   pratiques commerciales trompeuses et la liste des pratiques « réputées trompeuses », annonces de réduction de prix
+   et prix de référence sur 30 jours, faux avis, loteries et jeux, consentement CNIL pour les e-mails), avec
+   l'article exact et le lien Légifrance / EUR-Lex / CNIL / DGCCRF. Puis la **sanction** prévue (amende, prison,
+   pourcentage du chiffre d'affaires) et au moins un **exemple réel** de sanction (DGCCRF, CNIL, Commission
+   européenne) s'il existe.
+2. Ce qu'en disent les **règles de Meta (publicités), TikTok et Shopify** (risque de compte bloqué, de paiements
+   suspendus).
+3. **Est-ce que ça fait vendre ?** Les études sérieuses trouvées (ex. « Dark Patterns at Scale », Princeton 2019 ;
+   balayage de la Commission européenne sur les « dark patterns » ; autorités britannique ou américaine), avec les
+   chiffres et leur source. Distingue ✅ (étude publiée) et 🔶 (blog, témoignage de vendeur).
+4. Pour chaque technique : l'**équivalent honnête** que Carnestly pourrait utiliser à la place (ex. vraie offre de
+   lancement avec date de fin et prix de référence réel ; vrais avis après les premières ventes ; vrai stock Shopify).
+
+**Livrable.** `docs/codex/boutique/TRICHE_ET_LOI_18.md` : un tableau (technique · texte de loi · sanction · exemple
+réel · règles des plateformes · effet sur les ventes · équivalent honnête), puis 5 lignes de conclusion en français
+simple ; sources datées. Une ligne dans `PROGRESS.md` ; branche `codex/triche-loi-18`, pull request. Ne modifie aucun
+autre fichier, ne te connecte à aucune boutique.

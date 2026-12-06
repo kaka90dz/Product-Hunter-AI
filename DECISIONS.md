@@ -101,6 +101,28 @@ toutes les images et vidéos (photos de boutique, images IA, vidéos IA, démos 
 cache-espace à la fois ; une image des couleurs montre une seule pièce par couleur. Le lot de 2 est dit par le texte
 (titre, offre, prix). Les photos du fabricant qui montrent une paire restent en attendant leur remplacement.
 
+**D17 — Code -10 % et pop-up e-mail honnête (06/12/2026).** À la question « un pop-up avec un code de -10 % ? »,
+l'utilisateur a répondu : « Et oui, créer les pop-up, bien sûr, créer tout ». C'est l'accord exigé par D15 pour un
+code de réduction. Code créé par Claude : **BIENVENUE10** (-10 % sur toute la boutique, une fois par client, sans date
+de fin, cumulable seulement avec la livraison offerte). Le nom et la date de fin peuvent être changés par
+l'utilisateur (Shopify › Réductions). Pop-up publié le 06/12 : onglet « -10 % » au bord de l'écran, ouverture
+automatique une seule fois (30 s ou moitié de page), jamais au panier, refus mémorisé 14 jours, case de consentement
+**non cochée**, conditions visibles, achat possible sans s'inscrire, aucune fausse urgence. Les inscrits arrivent dans
+Shopify › Clients (étiquettes `newsletter`, `popup-bienvenue10`).
+
+**D18 — Version test « qui triche », jamais publiée (06/12/2026).** Demande de l'utilisateur : « J'ai envie que tu me
+fasses une version test que je publierai pas. Donc en copiant ceux qui trichent […] zéro compromis […] je regarderai et
+après, je la supprimerai et je publierai l'autre. » Donc, **uniquement** dans le thème non publié « TEST qui triche —
+NE PAS PUBLIER », Claude a copié les techniques des boutiques qui trichent : faux compte à rebours qui repart à zéro,
+faux stock qui baisse, faux visiteurs, fausses ventes « en direct », faux prix barrés (-50 %), faux avis (4,8/5,
+2 347 avis, +25 000 clients), « N°1 des ventes », « livraison garantie avant Noël », « satisfait ou remboursé 90 jours »,
+roue truquée (tombe toujours sur -10 %) avec phrase culpabilisante. Gardé hors de la version test : vrais logos de
+médias, promesses de sécurité (airbags, « universel »), envoi de vraies adresses (la roue n'envoie rien), changement des
+données du produit (les prix barrés n'existent que dans ce thème ; le prix de référence du produit n'est pas touché).
+Un bandeau jaune « VERSION TEST … Ne pas publier » est en haut de chaque page, car ce thème est à un clic de la mise en
+ligne. **Ce thème ne doit jamais être publié** ; les règles de la boutique publiée ne changent pas (aucune fausse preuve,
+aucune fausse urgence). À supprimer par l'utilisateur quand il l'a vu (Boutique en ligne › Thèmes › « … » › Supprimer).
+
 ## Limitations connues
 - Extraction par règles : du bruit possible (ex. « hunger games » vient des tendances) ; seuil de 2 créateurs.
 - Un même produit dans deux langues = deux fiches tant qu'il n'est pas fusionné.

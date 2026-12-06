@@ -488,3 +488,14 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 
 ### 06/12/2026 — Codex : outils photo et pop-up 17
 - `docs/codex/boutique/OUTILS_PHOTO_ET_POPUP_17.md` : neuf outils photo comparés (gratuité, usage commercial, droits, données, pays), Firefly proposé sous conditions, règles du pop-up et des jeux, Shopify Forms et trois textes sans urgence artificielle ; sources datées, limites signalées, 27 recherches web et 0 Serper. Aucun compte créé, aucune photo envoyée, aucun changement Shopify ; remise à valider selon D15.
+## 06/12/2026 — Claude : pop-up -10 % publié + version test « qui triche » (non publiée)
+- Codex 13 (relecture juridique) terminé, PR #14 fusionnée par l'utilisateur ; liste « avant la première vente » dans
+  `docs/codex/RELECTURE_APERCU_13.md`.
+- Code **BIENVENUE10** créé (-10 %, une fois par client, sans date de fin ; accord de l'utilisateur, D17).
+- Pop-up honnête publié sur Carnestly : onglet « -10 % » au bord de l'écran, ouverture une seule fois, case de
+  consentement non cochée, code affiché après inscription. Vérifié en ligne (ordinateur + téléphone, 0 erreur).
+- Thème non publié « TEST qui triche — NE PAS PUBLIER » (D18) : faux compte à rebours, faux stock, faux visiteurs,
+  fausses ventes, faux prix barrés, faux avis, roue truquée. Bandeau jaune « VERSION TEST ». Roue testée : tombe
+  toujours sur -10 %, n'envoie rien. Détail : `docs/boutique/08_DESIGN_BOUTIQUES.md` §7.
+- Skill `popups` installé après lecture (MIT). Codex : tâche 18 (chaque technique face à la loi) en priorité 1,
+  tâche 17 mise à jour (le pop-up existe, à relire).
