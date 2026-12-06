@@ -480,3 +480,7 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   non installé. Détail : `.claude/skills/SOURCES.md`.
 - En attente de l'utilisateur : pop-up e-mail avec réduction (accord sur le code nécessaire, règle D15).
 - Codex : tâche 17 (outils photo IA à crédits gratuits + pop-up conforme) en priorité 2.
+
+
+### 06/12/2026 — Codex : relecture juridique de la boutique 13
+- `docs/codex/RELECTURE_APERCU_13.md` : boutique publiée relue, offres vérifiées, corrections avant la première vente (identité, livraison, rétractation en ligne, garanties, médiateur, traçabilité, confidentialité), règles IA France/UE/Meta/TikTok et sources datées ; limites signalées, 20 recherches web et 0 Serper, aucune modification Shopify ni achat.
