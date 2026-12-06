@@ -503,3 +503,6 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   l'abonnement (consentement libre, CNIL). Pop-up corrigé et republié : « Voir mon code » sans inscription, e-mails
   facultatifs, rien n'est envoyé si la case n'est pas cochée. Vérifié en ligne. Firefly retenu par Codex pour une
   photo studio gratuite (à décider plus tard). Tâche 17 ✅ ; tâche 18 reste à faire (priorité 1).
+
+### 06/12/2026 — Codex : techniques trompeuses et loi 18
+- `docs/codex/boutique/TRICHE_ET_LOI_18.md` : dix techniques du thème test examinées, articles et sanctions, quatre cas réels dont un limité à l'extrait officiel, règles Meta/TikTok/Shopify, trois études et alternatives honnêtes ; sources datées et accès incomplets signalés, 20 recherches web et 0 Serper. Aucune connexion à une boutique ni modification du thème.
