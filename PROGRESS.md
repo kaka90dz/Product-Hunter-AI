@@ -467,3 +467,16 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 - Codex : tâche 13 passée en priorité 1 et mise à jour (relecture juridique de la boutique en ligne, étiquette IA,
   liste de ce qui manque avant la première vente) ; 11 en priorité 2, 10 en priorité 3. Détail : doc 07 §11.
 
+
+## 06/12/2026 — Claude : boutique plus attirante (10 boutiques regardées) + page produit refaite
+- Page produit : même bloc d'achat que l'accueil (carrousel, pastilles couleur avec photo, cartes 1 lot / 2 lots,
+  barre d'achat collante) ; description dans un menu dépliant ; pose + FAQ gardées. Publié.
+- Analyse visuelle de 8 boutiques (2 écartées : ridge.com 403, ourplace.com page blanche) : polices, pop-ups,
+  photos, animations. Rapport : `docs/boutique/08_DESIGN_BOUTIQUES.md`.
+- Appliqué et publié : sceau « Livraison offerte • En France » qui tourne, 3 étiquettes sur la première photo,
+  couture orange autour de l'offre choisie, bandeau orange penché, titre qui monte, zoom au défilement, panier qui
+  rebondit, grain léger. Tout s'arrête si le téléphone demande « réduire les animations ». Vérifié en ligne.
+- Skills installés après lecture : `frontend-design` (Anthropic), `e-commerce-retail` (MIT). `ui-ux-pro-max` examiné,
+  non installé. Détail : `.claude/skills/SOURCES.md`.
+- En attente de l'utilisateur : pop-up e-mail avec réduction (accord sur le code nécessaire, règle D15).
+- Codex : tâche 17 (outils photo IA à crédits gratuits + pop-up conforme) en priorité 2.

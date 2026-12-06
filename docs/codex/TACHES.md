@@ -12,13 +12,14 @@
 | 07 — Étiquetage IA + avis « main + objet » | ✅ Fait (+ plan organique 100 % IA) | #5 fusionnée par Claude (03/12) |
 | 08 — Conditions de fal.ai et kie.ai (paiement à la seconde) | ✅ Fait | #7 fusionnée (par l'utilisateur, 03/12) |
 | 09 — Cache-espace : défauts, plaintes, airbag, compatibilité | ✅ Fait | #6 fusionnée par Claude (03/12) |
-| 10 — Sons libres de droits + relecture juridique des 3 scripts | ⏳ À faire (priorité 3) | — |
-| 11 — Boutique : médiateur, pages légales, DSers, prix Shopify en euros | ⏳ À faire (priorité 2) | — |
+| 10 — Sons libres de droits + relecture juridique des 3 scripts | ⏳ À faire (priorité 4) | — |
+| 11 — Boutique : médiateur, pages légales, DSers, prix Shopify en euros | ⏳ À faire (priorité 3) | — |
 | 12 — Boutiques modèles : avis négatifs + pages de règles | ⏳ À faire (priorité 6) | — |
 | 13 — Relecture juridique des textes de la boutique en ligne (mise à jour 06/12) | ⏳ À faire (priorité 1) | — |
 | 14 — Images IA de la boutique (fidèles au produit) | ✅ Fait (2e essai, une pièce par image) ; mis en ligne par Claude le 05/12 | #9 fusionnée (blocage), #12 fusionnée par Claude (05/12) |
 | 15 — Audit de la boutique en ligne (textes + conversion), avec les mêmes skills que Claude | ✅ Fait (1er essai bloqué sur BLOOPI, puis repris sur Carnestly) ; croisé et appliqué en partie par Claude (doc 07 §9) | #10 et #11 fusionnées (par l'utilisateur) |
 | 16 — Images IA : mesures (une pièce) + 3 images de pose | ✅ Fait ; mis en ligne par Claude le 06/12 | #13 fusionnée par Claude (06/12) |
+| 17 — Outils photo IA à crédits gratuits + pop-up e-mail conforme (RGPD, sans fausse urgence) | ⏳ À faire (priorité 2) | — |
 
 ## Consigne « Fais les tâches en attente » (prompt universel)
 Quand l'utilisateur écrit seulement « Fais les tâches en attente » (ou mentionne `@codex` avec cette phrase) :
@@ -420,4 +421,29 @@ scène de conduite. Une image qui déforme le produit (fente, cuvette, ouverture
 tâche 14 : fichier, outil, date, invite exacte, différences avec le vrai produit) ; une ligne dans `PROGRESS.md` ;
 branche `codex/images-16`, pull request. N'ajoute jamais les photos du fabricant au dépôt, n'achète rien, ne crée aucun
 compte, ne modifie aucun autre fichier.
+
+## Tâche 17 — Outils photo IA à crédits gratuits + pop-up e-mail conforme (06/12/2026, priorité 2)
+
+**Contexte.** Le 06/12, Claude a regardé 10 boutiques (doc `docs/boutique/08_DESIGN_BOUTIQUES.md`) et a ajouté à
+Carnestly des effets visuels (sceau, étiquettes sur la photo, couture orange, bandeau) : c'est en ligne. Deux pistes
+restent ouvertes, et c'est **ta part, complémentaire** (Claude ne refait pas ce travail) :
+1. une vraie photo « studio » du cache-espace (socle, fond noir, lumière orange), si possible avec des crédits gratuits ;
+2. un pop-up e-mail, comme 6 boutiques sur 8 analysées, mais honnête et conforme.
+
+**À faire (lecture de pages publiques seulement, aucun compte créé, rien acheté) :**
+1. **Outils photo IA à crédits gratuits** : Plinth (application Shopify), OpenArt, Claid, Dreamina (CapCut), Pebblely,
+   PhotoGPT, Pixelbin, et 2 autres si tu en trouves de sérieux. Pour chacun, d'après les **conditions officielles**
+   (lien + date) : crédits gratuits réels, carte bancaire demandée ou non, **usage commercial autorisé avec l'offre
+   gratuite ?**, filigrane, qui possède l'image, ce que l'outil fait des photos envoyées (entraînement ?), pays de
+   l'entreprise. Classe-les : utilisable / à éviter / inconnu. Marque ✅ (lu dans les conditions) ou 🔶 (blog, avis).
+2. **Pop-up e-mail** : (a) ce que dit la loi française et européenne pour collecter un e-mail contre une réduction
+   (consentement, case non pré-cochée, mention d'information, désinscription ; sources CNIL ou Légifrance) ;
+   (b) ce qu'est un pop-up « jeu » (roue, grattage, offre mystère) au regard des règles sur les loteries et les
+   pratiques commerciales trompeuses : autorisé ? à quelles conditions ? ; (c) l'application gratuite **Shopify Forms**
+   (fonctionnalités, gratuité, conformité) ; (d) **3 textes de pop-up** au choix, en français, sans fausse urgence ni
+   fausse rareté, pour « -10 % sur la première commande » (le montant sera décidé par l'utilisateur).
+
+**Livrable.** `docs/codex/boutique/OUTILS_PHOTO_ET_POPUP_17.md` (tableau des outils + partie pop-up + sources datées) ;
+une ligne dans `PROGRESS.md` ; branche `codex/outils-popup-17`, pull request. Ne modifie aucun autre fichier, ne te
+connecte à aucune boutique, n'envoie aucune photo à un outil.
 
