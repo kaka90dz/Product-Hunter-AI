@@ -81,8 +81,8 @@ Ouvertures en erreur technique, sans prétendre avoir lu leur contenu complet :
 
 ## Conclusion — cinq lignes
 
-Ne pas publier la version test : ses chiffres et promesses inventés exposeraient la boutique à des sanctions.  
-Une vraie date, un vrai prix et un vrai avis peuvent convaincre sans fabriquer de preuve.  
-Les études montrent parfois davantage d'inscriptions, mais aucun gain de ventes fiable pour Carnestly.  
-Le code accessible sans inscription et les e-mails facultatifs sont déjà documentés dans la version honnête.  
+Ne pas publier la version test : ses chiffres et promesses inventés exposeraient la boutique à des sanctions.<br>
+Une vraie date, un vrai prix et un vrai avis peuvent convaincre sans fabriquer de preuve.<br>
+Les études montrent parfois davantage d'inscriptions, mais aucun gain de ventes fiable pour Carnestly.<br>
+Le code accessible sans inscription et les e-mails facultatifs sont déjà documentés dans la version honnête.<br>
 La priorité est une démonstration claire, des délais vérifiés et des engagements que la boutique peut tenir.
