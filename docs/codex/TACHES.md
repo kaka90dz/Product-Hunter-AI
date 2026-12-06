@@ -19,7 +19,7 @@
 | 14 — Images IA de la boutique (fidèles au produit) | ✅ Fait (2e essai, une pièce par image) ; mis en ligne par Claude le 05/12 | #9 fusionnée (blocage), #12 fusionnée par Claude (05/12) |
 | 15 — Audit de la boutique en ligne (textes + conversion), avec les mêmes skills que Claude | ✅ Fait (1er essai bloqué sur BLOOPI, puis repris sur Carnestly) ; croisé et appliqué en partie par Claude (doc 07 §9) | #10 et #11 fusionnées (par l'utilisateur) |
 | 16 — Images IA : mesures (une pièce) + 3 images de pose | ✅ Fait ; mis en ligne par Claude le 06/12 | #13 fusionnée par Claude (06/12) |
-| 17 — Outils photo IA à crédits gratuits + pop-up e-mail conforme (RGPD, sans fausse urgence) | ⏳ À faire (priorité 2) | — |
+| 17 — Outils photo IA à crédits gratuits + pop-up e-mail conforme (RGPD, sans fausse urgence) | ✅ Fait ; croisé par Claude : code visible sans inscription (pop-up corrigé et publié le 06/12) | #15 fusionnée (par l'utilisateur, 06/12) |
 | 18 — Version test « qui triche » : chaque technique face à la loi + ce qu'elle rapporte vraiment | ⏳ À faire (priorité 1) | — |
 
 ## Consigne « Fais les tâches en attente » (prompt universel)
@@ -444,17 +444,6 @@ restent ouvertes, et c'est **ta part, complémentaire** (Claude ne refait pas ce
    (fonctionnalités, gratuité, conformité) ; (d) **3 textes de pop-up** au choix, en français, sans fausse urgence ni
    fausse rareté, pour « -10 % sur la première commande » (le montant sera décidé par l'utilisateur).
 
-**Mise à jour du 06/12/2026 (soir), à lire avant de commencer.** Le pop-up honnête est **en ligne** depuis le 06/12
-(Claude, décision D17 ; détail : `docs/boutique/08_DESIGN_BOUTIQUES.md` §7). Pour la partie 2 : (a) reste à faire ;
-(b) « roue / jeu » est déplacé dans la **tâche 18** ; (c) Shopify Forms n'est plus nécessaire (une ligne suffit) ;
-(d) au lieu de 3 textes, **relis les textes du pop-up publié** (copiés ci-dessous) et dis ce qui manque pour être
-conforme (mention d'information, désinscription, durée de conservation, conditions de l'offre).
-Textes publiés : titre « 10 % de réduction sur votre commande » ; « Inscrivez-vous aux e-mails de Carnestly : votre
-code s'affiche ici, tout de suite. » ; case non cochée « J'accepte de recevoir les e-mails de Carnestly (offres et
-nouveautés). Je peux me désinscrire en un clic dans chaque e-mail. » ; « Carnestly utilise votre adresse pour ces
-e-mails. Politique de confidentialité. Code valable une fois par client, sur toute la boutique, non cumulable avec un
-autre code. Vous pouvez aussi commander sans vous inscrire. » ; code BIENVENUE10, sans date de fin.
-
 **Livrable.** `docs/codex/boutique/OUTILS_PHOTO_ET_POPUP_17.md` (tableau des outils + partie pop-up + sources datées) ;
 une ligne dans `PROGRESS.md` ; branche `codex/outils-popup-17`, pull request. Ne modifie aucun autre fichier, ne te
 connecte à aucune boutique, n'envoie aucune photo à un outil.
@@ -480,6 +469,9 @@ l'utilisateur décide en connaissance de cause. Claude ne refait pas ce travail.
 10. roue « jusqu'à -20 % » truquée (tombe toujours sur -10 %), « 352 personnes ont joué », code qui « expire dans
     15:00 », consentement implicite (« en participant, vous acceptez nos e-mails »), bouton « Non merci, je préfère
     payer plein tarif ».
+
+**Déjà fait, ne pas refaire :** la roue / les jeux et le consentement e-mail sont traités dans
+`docs/codex/boutique/OUTILS_PHOTO_ET_POPUP_17.md` §2 (L.121-20, CNIL) : reprends-les en une ligne avec un renvoi.
 
 **À faire (lecture de pages publiques seulement ; environ 20 recherches web, 0 Serper si possible) :**
 1. Pour **chaque** technique : le texte qui l'interdit ou l'encadre en France / UE (Code de la consommation,

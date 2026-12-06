@@ -499,3 +499,7 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   toujours sur -10 %, n'envoie rien. Détail : `docs/boutique/08_DESIGN_BOUTIQUES.md` §7.
 - Skill `popups` installé après lecture (MIT). Codex : tâche 18 (chaque technique face à la loi) en priorité 1,
   tâche 17 mise à jour (le pop-up existe, à relire).
+- Croisement avec Codex 17 (fusionné par l'utilisateur pendant ce travail) : le code ne doit pas dépendre de
+  l'abonnement (consentement libre, CNIL). Pop-up corrigé et republié : « Voir mon code » sans inscription, e-mails
+  facultatifs, rien n'est envoyé si la case n'est pas cochée. Vérifié en ligne. Firefly retenu par Codex pour une
+  photo studio gratuite (à décider plus tard). Tâche 17 ✅ ; tâche 18 reste à faire (priorité 1).

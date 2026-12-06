@@ -111,10 +111,13 @@ Dreamina (CapCut), Pebblely, PhotoGPT, Pixelbin.
 **Pop-up publié** (skills `popups`, `cro`, `copywriting` ; décision D17) : onglet orange « -10 % » au bord gauche
 de l'écran, toujours visible ; la fenêtre s'ouvre seule **une fois** (après 30 s ou à la moitié de la page), jamais
 au panier, et ne revient pas pendant 14 jours si on la ferme. Texte : « 10 % de réduction sur votre commande ».
-Case de consentement non cochée, lien vers la politique de confidentialité, conditions écrites (« une fois par client,
-non cumulable, vous pouvez aussi commander sans vous inscrire »). Après inscription, le code **BIENVENUE10** s'affiche
-avec un bouton « Copier » et un bouton « Choisir ma couleur ». Sur téléphone, il monte du bas de l'écran.
-Vérifié en ligne le 06/12 : ouverture, code, case non cochée, aucune erreur. Aperçu : ajouter `?popup=1` ou
+Bouton « Voir mon code » : le code **BIENVENUE10** s'affiche **sans inscription**, avec « Copier » et « Choisir ma
+couleur ». Les e-mails sont facultatifs : champ e-mail + case non cochée ; l'adresse n'est envoyée à Shopify que si la
+case est cochée (sinon rien ne part). Conditions écrites (« une fois par client, non cumulable, inscription
+facultative ») et lien vers la politique de confidentialité. Sur téléphone, il monte du bas de l'écran. Ce montage
+suit la relecture de Codex (`docs/codex/boutique/OUTILS_PHOTO_ET_POPUP_17.md` §2 : le consentement doit être libre,
+donc le code ne doit pas dépendre de l'abonnement). Vérifié en ligne le 06/12 : code visible sans e-mail et sans
+envoi ; case cochée sans e-mail = bloqué ; aucune erreur. Aperçu : ajouter `?popup=1` ou
 `?popup=merci` à l'adresse d'une page.
 
 **Version test « qui triche »** (décision D18, thème non publié « TEST qui triche — NE PAS PUBLIER ») : tout ce que

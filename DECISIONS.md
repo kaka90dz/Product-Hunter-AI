@@ -106,9 +106,12 @@ l'utilisateur a répondu : « Et oui, créer les pop-up, bien sûr, créer tout 
 code de réduction. Code créé par Claude : **BIENVENUE10** (-10 % sur toute la boutique, une fois par client, sans date
 de fin, cumulable seulement avec la livraison offerte). Le nom et la date de fin peuvent être changés par
 l'utilisateur (Shopify › Réductions). Pop-up publié le 06/12 : onglet « -10 % » au bord de l'écran, ouverture
-automatique une seule fois (30 s ou moitié de page), jamais au panier, refus mémorisé 14 jours, case de consentement
-**non cochée**, conditions visibles, achat possible sans s'inscrire, aucune fausse urgence. Les inscrits arrivent dans
-Shopify › Clients (étiquettes `newsletter`, `popup-bienvenue10`).
+automatique une seule fois (30 s ou moitié de page), jamais au panier, refus mémorisé 14 jours, conditions visibles,
+aucune fausse urgence. Après la relecture de Codex (tâche 17, consentement « libre » selon la CNIL), **le code s'affiche
+sans inscription** ; l'inscription aux e-mails est facultative (case non cochée) et rien n'est envoyé si la case n'est
+pas cochée. Les inscrits arrivent dans Shopify › Clients (étiquettes `newsletter`, `popup-bienvenue10`). Le prix de
+référence (24,90 €) n'a pas changé depuis l'ouverture : la remise de 10 % se calcule bien sur le prix le plus bas des
+30 derniers jours.
 
 **D18 — Version test « qui triche », jamais publiée (06/12/2026).** Demande de l'utilisateur : « J'ai envie que tu me
 fasses une version test que je publierai pas. Donc en copiant ceux qui trichent […] zéro compromis […] je regarderai et
