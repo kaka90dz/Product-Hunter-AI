@@ -459,3 +459,11 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 
 ### 06/12/2026 — Codex : images 16, mesures et gestes de pose
 - `docs/codex/images/16/` : quatre WebP carrés avec une seule pièce (vue pour les mesures sans cote, préparation, insertion, pose finie), contrôle visuel et poids conformes ; `LISEZMOI.md` donne les sources datées, invites exactes, corrections et limites. Références du fabricant hors dépôt ; illustrations IA sans preuve de compatibilité ni de performance. Aucune publication ou modification Shopify.
+
+## 06/12/2026 — Claude : images Codex 16 relues, fusionnées et mises en ligne
+- PR #13 relue (seulement `docs/codex/` + une ligne de `PROGRESS.md`, une pièce par image) et fusionnée avec git.
+- Boutique : images pour les 3 étapes de pose (accueil + fiche produit) et image une pièce pour les mesures ; photo
+  des mesures du fabricant retirée de la fiche (gardée dans Fichiers). Plus aucune image à deux pièces. Publié.
+- Codex : tâche 13 passée en priorité 1 et mise à jour (relecture juridique de la boutique en ligne, étiquette IA,
+  liste de ce qui manque avant la première vente) ; 11 en priorité 2, 10 en priorité 3. Détail : doc 07 §11.
+

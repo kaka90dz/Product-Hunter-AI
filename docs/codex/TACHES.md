@@ -13,12 +13,12 @@
 | 08 — Conditions de fal.ai et kie.ai (paiement à la seconde) | ✅ Fait | #7 fusionnée (par l'utilisateur, 03/12) |
 | 09 — Cache-espace : défauts, plaintes, airbag, compatibilité | ✅ Fait | #6 fusionnée par Claude (03/12) |
 | 10 — Sons libres de droits + relecture juridique des 3 scripts | ⏳ À faire (priorité 3) | — |
-| 11 — Boutique : médiateur, pages légales, DSers, prix Shopify en euros | ⏳ À faire (priorité 5) | — |
+| 11 — Boutique : médiateur, pages légales, DSers, prix Shopify en euros | ⏳ À faire (priorité 2) | — |
 | 12 — Boutiques modèles : avis négatifs + pages de règles | ⏳ À faire (priorité 6) | — |
-| 13 — Relecture juridique des textes de l'aperçu Carnestly (+ promos de la v2) | ⏳ À faire (priorité 4) | — |
+| 13 — Relecture juridique des textes de la boutique en ligne (mise à jour 06/12) | ⏳ À faire (priorité 1) | — |
 | 14 — Images IA de la boutique (fidèles au produit) | ✅ Fait (2e essai, une pièce par image) ; mis en ligne par Claude le 05/12 | #9 fusionnée (blocage), #12 fusionnée par Claude (05/12) |
 | 15 — Audit de la boutique en ligne (textes + conversion), avec les mêmes skills que Claude | ✅ Fait (1er essai bloqué sur BLOOPI, puis repris sur Carnestly) ; croisé et appliqué en partie par Claude (doc 07 §9) | #10 et #11 fusionnées (par l'utilisateur) |
-| 16 — Images IA : mesures (une pièce) + 3 images de pose | ⏳ À faire (priorité 1) | — |
+| 16 — Images IA : mesures (une pièce) + 3 images de pose | ✅ Fait ; mis en ligne par Claude le 06/12 | #13 fusionnée par Claude (06/12) |
 
 ## Consigne « Fais les tâches en attente » (prompt universel)
 Quand l'utilisateur écrit seulement « Fais les tâches en attente » (ou mentionne `@codex` avec cette phrase) :
@@ -297,6 +297,14 @@ contrôles.
 4. Vérifie (Légifrance / economie.gouv.fr / CNIL, lien + date) : « Le 2e lot à 15 € » (prix dégressif : règles
    d'affichage), « Livraison offerte » (conditions à écrire), le code −10 % contre l'e-mail (texte d'accord et
    désinscription exigés par la CNIL, réduction sur le prix réel), l'affichage des logos de paiement.
+
+**Mise à jour du 06/12/2026 (priorité 1).** La boutique est maintenant **en ligne** et ses textes ont changé : le
+doc 06 §4 est dépassé. Relis à la place la **boutique publiée** (adresse publique dans la tâche 15 ; textes et
+décisions dans `docs/boutique/07_AMELIORATION_BOUTIQUE.md` §8 à §10 et ton audit `docs/codex/boutique/AUDIT_15.md`,
+pour ne pas refaire le classement des promesses). Concentre-toi sur les points 2 à 4 (vérification sur Légifrance /
+economie.gouv.fr / DGCCRF / CNIL, lien + date) et ajoute : l'étiquette « Image virtuelle · générée par IA » sur les
+images IA suffit-elle (règles françaises et européennes sur les contenus générés par IA, et règles de Meta/TikTok
+pour les publicités) ? Livre la liste exacte de ce qui **manque** sur le site avant la première vente.
 
 **Livrable.** `docs/codex/RELECTURE_APERCU_13.md`, une ligne dans `PROGRESS.md`, branche `codex/apercu-13`, pull
 request. Serper : 20 requêtes maximum. Ne modifie aucun autre fichier, n'achète rien, ne crée aucun compte.

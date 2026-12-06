@@ -214,3 +214,15 @@ boucle dans l'ouverture ✅ (contrôle visuel de Claude). Mise en ligne :
   pour « Posé en 3 gestes ». Images `ambiance_portrait_IA` et `ambiance_large_IA` gardées pour les vidéos et pubs.
 - Version du thème `bc2ae4f`, captures ordinateur + téléphone, **publiée le 05/12** (D14, D15, D16).
 
+## 11. Images de pose et des mesures, une pièce (06/12/2026, publié)
+
+Images de Codex (tâche 16, PR #13, relue et fusionnée par Claude) : une pièce par image, mains seulement, voiture
+garée, boucle dans l'ouverture, aucun texte ✅.
+- **« Posé en 3 gestes »** (accueil et fiche produit) : chaque étape a son image (`carnestly-pose_1…3_IA.webp` dans
+  Contenu > Fichiers), avec l'étiquette « Image virtuelle · générée par IA ».
+- **Section des mesures** : la photo du fabricant (deux pièces, cotes dessinées) est remplacée par une pièce vue de
+  dessus (`carnestly-mesures_IA.webp`) ; les mesures restent écrites par le site (« mesures du fabricant »).
+- La photo des mesures du fabricant est **retirée de la fiche** (gardée dans les Fichiers). Il n'y a plus aucune image
+  avec deux pièces sur la boutique (D16). Fiche produit : 3 vraies photos de pose + pose IA + 4 couleurs une pièce.
+- Version du thème `8de850e`, captures ordinateur + téléphone, **publiée le 06/12**.
+
