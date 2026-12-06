@@ -514,3 +514,15 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   La boutique publiée suit déjà les « équivalents honnêtes » proposés. Prochaine tâche Codex en attente : 11 (pages
   légales, médiateur), utile avant la première vente.
 
+
+## 06/12/2026 — Claude : Codex et Claude à égalité sur le site (D19)
+- Thème publié copié à l'identique (163 fichiers, sommes de contrôle vérifiées) dans deux branches GitHub :
+  `boutique` (aperçu « atelier ») et `boutique-en-ligne` (thème publié). Règles Carnestly ajoutées en tête du
+  `AGENTS.md` du thème.
+- Action GitHub `boutique-css` : recompile `assets/styles.min.css` (Tailwind 4.3.3, même version que Shopify) après
+  chaque changement sur `boutique`. Premier passage réussi ; résultat identique à la compilation locale.
+- Nouveau tableau commun `docs/equipe/CHANTIER.md` : lots de Claude (C1 liaison, C2 accueil + page produit, C3 pop-up
+  + e-mail de bienvenue) et de Codex (X1 pages de confiance et légales, X2 panier, X3 contrôle qualité continu).
+  `AGENTS.md`, `CLAUDE.md`, `docs/codex/TACHES.md` et D19 mis à jour.
+- En attente de l'utilisateur : installer l'application GitHub de Shopify et relier les deux branches ; supprimer les
+  thèmes « TEST qui triche » et « Export GitHub (temporaire) ».

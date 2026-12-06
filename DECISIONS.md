@@ -126,6 +126,17 @@ Un bandeau jaune « VERSION TEST … Ne pas publier » est en haut de chaque pag
 ligne. **Ce thème ne doit jamais être publié** ; les règles de la boutique publiée ne changent pas (aucune fausse preuve,
 aucune fausse urgence). À supprimer par l'utilisateur quand il l'a vu (Boutique en ligne › Thèmes › « … » › Supprimer).
 
+**D19 — Claude et Codex à égalité sur le site (06/12/2026).** Demande de l'utilisateur : « Je veux que vous deux,
+vous travaillez à la même intensité sur le site web […] vous pouvez travailler vous deux en même temps […] et modifier
+vous deux en même temps […] que c'est plus toi de lui donner des trucs annexes. » Il a aussi donné le MCP Shopify à
+Codex. Donc : le thème publié a été copié à l'identique dans deux branches GitHub, `boutique` (aperçu « atelier ») et
+`boutique-en-ligne` (publié), à relier à Shopify par l'application GitHub de Shopify (action de l'utilisateur). Les deux
+IA codent par pull requests, chacune sur ses lots et ses fichiers (`docs/equipe/CHANTIER.md`), fusionnent elles-mêmes
+dans `boutique` après vérification, se relisent, et publient en fusionnant dans `boutique-en-ligne` (D14). Le CSS est
+recompilé par l'action GitHub `boutique-css` (Tailwind 4.3.3, résultat identique à la compilation locale vérifiée).
+Les règles D14–D18 et les règles absolues s'appliquent aux deux. Remplace la règle « Codex n'écrit que dans
+`docs/codex/` » (D11 reste valable pour les pull requests de recherche).
+
 ## Limitations connues
 - Extraction par règles : du bruit possible (ex. « hunger games » vient des tendances) ; seuil de 2 créateurs.
 - Un même produit dans deux langues = deux fiches tant qu'il n'est pas fusionné.

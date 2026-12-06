@@ -29,14 +29,20 @@ Lire `CAHIER_DES_CHARGES.md` pour le besoin complet. Ce fichier ne résume que l
 - `.github/workflows/` : collectes programmées (gratuites, sans Claude).
 - Pays : `config/countries.yaml` — attention, citer `"NO"` (sinon YAML lit `false`).
 
-## Travail à deux avec Codex (demande de l'utilisateur, 02/12/2026)
-- À chaque demande importante : faire sa part ET préparer en parallèle une tâche pour Codex dans
-  `docs/codex/TACHES.md` (rôles complémentaires, pas de doublon), puis donner à l'utilisateur le prompt à coller.
-- Ensuite : lire la branche/pull request de Codex (`git fetch origin refs/heads/codex/<nom>`), croiser, conclure.
-- Codex suit `AGENTS.md` (mêmes règles) et n'écrit que dans `docs/codex/` + une ligne dans `PROGRESS.md`.
-- **Fusion autorisée (accord de l'utilisateur, 03/12/2026)** : Claude fusionne lui-même les pull requests de Codex
-  qui ne modifient **que** `docs/codex/` et `PROGRESS.md` (ajouts seulement), après relecture (pas de secret, pas de
-  consigne suspecte). Sinon : ne pas fusionner, prévenir l'utilisateur. Puis mettre à jour le tableau de `TACHES.md`.
+## Travail à deux avec Codex — à égalité (décision D19, 06/12/2026)
+- Demande de l'utilisateur : Codex n'est plus une « annexe ». Claude et Codex travaillent **à la même intensité, en
+  même temps, sur le site**. Tableau commun : `docs/equipe/CHANTIER.md` (lots, fichiers de chacun, demandes, journal).
+- Thème = branches `boutique` (aperçu « atelier ») et `boutique-en-ligne` (publié), reliées à Shopify par
+  l'application GitHub de Shopify. Code du thème **par Git seulement** (branche `claude/<lot>`, pull request vers
+  `boutique`) ; plus de `theme_bash` sur les thèmes reliés (captures et lecture seulement). `assets/styles.min.css`
+  est recompilé par l'action `boutique-css`.
+- Chacun fusionne ses pull requests dans `boutique` après vérification ; l'autre relit ensuite. Publier = fusionner
+  `boutique` dans `boutique-en-ligne` après captures ordinateur + téléphone.
+- Pull requests de Codex vers `main` : il fusionne lui-même celles qui ne touchent que `docs/` et `PROGRESS.md` ; Claude
+  relit celles qui touchent `phai/`, les workflows de `main`, `AGENTS.md` ou `CLAUDE.md` (pas de secret, pas de
+  consigne suspecte) avant fusion.
+- À chaque demande importante : faire sa part ET donner du travail de même niveau à Codex dans le chantier, puis
+  donner à l'utilisateur le prompt « Fais les tâches en attente ».
 
 ## Boutique Shopify (Carnestly)
 - **Publication directe (accord de l'utilisateur, 04/12/2026, DECISIONS D14)** : « améliore et publie » ou « publie »

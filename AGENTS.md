@@ -43,26 +43,39 @@ Si une variable manque, l'outil échoue proprement : le noter, ne pas chercher d
 | `outils/aliexpress_fr.js` | Prix AliExpress France (pages de recherche) | Playwright + Chromium installés ; hôte `fr.aliexpress.com` |
 Quotas gratuits partagés avec Claude : économiser (pas de boucles inutiles), noter le nombre d'appels utilisés.
 
-## Comment on travaille à deux (important pour éviter les conflits)
-- **Écris uniquement dans `docs/codex/`** (crée tes fichiers là). Ne modifie pas les fichiers de Claude, sauf pour
-  **ajouter** une entrée à la fin de `PROGRESS.md` sous le titre `### <date> — Codex : <sujet>`.
-- Travaille sur une **branche à ton nom** (ex. `codex/recherche-01`) et ouvre une **pull request** ; l'utilisateur
-  la fusionne. Ne pousse pas directement sur `main`.
-- Avant de commencer : lis `PROGRESS.md`, `DECISIONS.md`, `docs/RECHERCHE_STRICTE_2026-12-02.md`,
-  `docs/CONCURRENTS_NICHE_AUTO.md`, `docs/VIDEOS_IA_ORGANIQUE.md` pour **ne pas refaire** ce qui est déjà fait.
-- Les tâches qui te sont confiées sont décrites dans `docs/codex/TACHES.md`.
-- **« Fais les tâches en attente »** : fais **une seule** tâche, la ⏳ de plus haute priorité du tableau en haut de
-  `docs/codex/TACHES.md` (crédits d'utilisation limités), avec sa branche et sa pull request.
-- Chaque pull request ne doit modifier **que** `docs/codex/` et la fin de `PROGRESS.md` : Claude vérifie ce point
-  avant toute fusion.
+## Comment on travaille à deux : à égalité sur le site (décision D19, 06/12/2026)
+L'utilisateur veut que Codex et Claude travaillent **avec la même intensité, en même temps, sur la boutique**. Tu
+n'es plus cantonné à des recherches : tu codes, vérifies et mets en ligne le site comme Claude.
+- **Tableau de bord commun : `docs/equipe/CHANTIER.md`** (tes lots, leurs fichiers, les demandes entre vous, le
+  journal des actions sur la boutique). Lis-le en premier, avec `PROGRESS.md` et `DECISIONS.md`.
+- **Le thème est dans les branches `boutique` (aperçu « atelier ») et `boutique-en-ligne` (thème publié)**, reliées
+  à Shopify par l'application GitHub de Shopify. Lis le `AGENTS.md` et le `DESIGN.md` à la racine de ces branches
+  avant de coder (règles Carnestly en tête, puis guide technique du thème).
+- **Code du thème** : branche `codex/<lot>` créée depuis `boutique`, pull request vers `boutique`. Tu peux fusionner
+  ta propre pull request après vérification (Liquid valide, captures de l'aperçu ordinateur + téléphone). Ne touche
+  pas aux fichiers des lots de Claude : écris une demande dans la section 4 du chantier. Ne modifie jamais
+  `assets/styles.min.css` (recompilé par l'action `boutique-css`).
+- **Publier** = fusionner `boutique` dans `boutique-en-ligne` (après les captures). Quand l'utilisateur dit
+  « publie », publie sans redemander (D14).
+- **Documents** : tes rapports vont dans `docs/codex/` ou `docs/equipe/` ; tu mets à jour **tes lignes** de
+  `docs/equipe/CHANTIER.md` et tu ajoutes une entrée à la fin de `PROGRESS.md` (`### <date> — Codex : <sujet>`).
+  Pull request vers `main` ; tu peux la fusionner toi-même si elle ne touche que `docs/` et `PROGRESS.md`. Le moteur
+  Python (`phai/`), les workflows de `main`, `CLAUDE.md` et ce fichier : pull request relue par Claude ou l'utilisateur.
+- **« Fais les tâches en attente »** : prends tes lots ⏳ du chantier dans l'ordre et fais-en **autant que ta session
+  le permet** (une pull request par sujet). Les anciennes tâches de recherche de `docs/codex/TACHES.md` restent
+  valables quand un lot le demande.
+- Claude relit tes pull requests et toi les siennes : signale un problème par une pull request de correction ou une
+  ligne en section 4, sans réécrire son travail.
 
-## Boutique Shopify (si tu as le MCP Shopify)
-- La seule boutique du projet est **Carnestly**. Avant toute action : `store_info` doit répondre « Carnestly ». La
-  boutique **BLOOPI** appartient au père de l'utilisateur : n'y touche **jamais**, même en lecture pour un test ;
-  si elle est connectée, arrête-toi et écris-le.
-- C'est Claude qui modifie et publie le thème en ligne. Toi : lecture, et modifications **seulement sur une copie
-  non publiée** du thème (nom indiqué dans la tâche). Jamais de publication, jamais de changement de produit, prix,
-  livraison, réduction ou page, sauf si une tâche de `docs/codex/TACHES.md` le dit noir sur blanc.
-- Textes de la boutique : mêmes skills que Claude (`.claude/skills/copywriting/`, `.claude/skills/cro/`) ; les règles
-  de ce fichier passent avant celles des skills.
-
+## Boutique Shopify (tu as le MCP Shopify depuis le 06/12/2026)
+- La seule boutique du projet est **Carnestly** (m51f-bt0qpf-vk.myshopify.com). Avant **chaque** action :
+  `store_info` doit répondre « Carnestly ». La boutique **BLOOPI** appartient au père de l'utilisateur : n'y touche
+  **jamais**, même en lecture ; si elle est connectée, arrête-toi et écris-le.
+- Tu peux : prendre des captures des thèmes (`theme_screenshot`), lire les données, et modifier les **données de la
+  boutique liées à tes lots** (pages, politiques, menus, réglages) en notant chaque action dans la section 5 du
+  chantier. Le **code** du thème, lui, passe par Git (pas de `theme_bash` sur les thèmes reliés à GitHub).
+- Demande d'abord l'accord de l'utilisateur pour : un prix, un code de réduction, une dépense, une suppression
+  difficile à annuler, l'envoi de données personnelles à un service extérieur (D15).
+- Textes de la boutique : mêmes skills que Claude (`.claude/skills/copywriting/`, `.claude/skills/cro/`,
+  `.claude/skills/popups/`, `.claude/skills/frontend-design/`) ; les règles de ce fichier passent avant celles des
+  skills.

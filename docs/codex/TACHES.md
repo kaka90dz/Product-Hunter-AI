@@ -22,11 +22,15 @@
 | 17 — Outils photo IA à crédits gratuits + pop-up e-mail conforme (RGPD, sans fausse urgence) | ✅ Fait ; croisé par Claude : code visible sans inscription (pop-up corrigé et publié le 06/12) | #15 fusionnée (par l'utilisateur, 06/12) |
 | 18 — Version test « qui triche » : chaque technique face à la loi + ce qu'elle rapporte vraiment | ✅ Fait ; relu par Claude (conclusion : ne jamais publier la version test) | #16 fusionnée (par l'utilisateur, 06/12) |
 
+> **Depuis le 06/12/2026 (D19)** : le travail sur le site se fait **à égalité** et se pilote dans
+> `docs/equipe/CHANTIER.md`. Ce fichier garde l'historique des tâches de recherche ; « Fais les tâches en attente »
+> veut dire maintenant : **tes lots du chantier d'abord**, autant que ta session le permet (voir `AGENTS.md`).
+
 ## Consigne « Fais les tâches en attente » (prompt universel)
 Quand l'utilisateur écrit seulement « Fais les tâches en attente » (ou mentionne `@codex` avec cette phrase) :
 1. Lis `AGENTS.md`, puis ce fichier.
-2. Fais **une seule tâche : la tâche ⏳ de plus haute priorité** (priorité 1 d'abord), pour économiser tes crédits
-   d'utilisation (limites de 5 heures et de la semaine). Les tâches ⏸ en pause ne se font pas.
+2. Fais tes lots ⏳ de `docs/equipe/CHANTIER.md` dans l'ordre, puis les tâches ⏳ de ce tableau si un lot les
+   demande ; autant que ta session le permet. Les tâches ⏸ en pause ne se font pas.
 3. Une branche `codex/<nom indiqué dans la tâche>` et une pull request ; une ligne à la fin de `PROGRESS.md`.
    Reste bref : livrable court, pas de recherche au-delà du budget Serper de la tâche.
 4. Ne modifie pas ce tableau (c'est Claude qui le met à jour après avoir relu ton travail).
