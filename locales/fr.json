@@ -462,6 +462,18 @@
       "guarantees_15_html": "<p>Les droits mentionnés ci-dessus résultent de l'application des articles L. 217-1 à L. 217-32 du code de la consommation.</p>",
       "guarantees_16_html": "<p>Le vendeur qui fait obstacle de mauvaise foi à la mise en œuvre de la garantie légale de conformité encourt une amende civile d'un montant maximal de 300 000 euros, qui peut être porté jusqu'à 10 % du chiffre d'affaires moyen annuel (article L. 241-5 du code de la consommation).</p>",
       "guarantees_17_html": "<p>Le consommateur bénéficie également de la garantie légale des vices cachés en application des articles 1641 à 1649 du code civil, pendant une durée de deux ans à compter de la découverte du défaut. Cette garantie donne droit à une réduction de prix si le bien est conservé ou à un remboursement intégral contre restitution du bien.</p>"
+    },
+    "cart": {
+      "delivery": "Livraison standard offerte en France. Les autres options et destinations sont précisées à l’étape suivante.",
+      "quantity": "Nombre d’offres « {{ offer }} »",
+      "quantity_help": "La quantité multiplie l’offre choisie ci-dessus, pas le nombre de pièces.",
+      "compare": "Comparer avec l’offre 2 lots",
+      "two_total": "Offre 2 lots : {{ price }} au total.",
+      "saving": "{{ saving }} d’économie par rapport à 2 offres d’un lot, avant remise supplémentaire.",
+      "compare_note": "Comparer l’offre ne modifie pas votre panier.",
+      "empty": "Votre panier est vide. Choisissez votre couleur et votre offre pour commencer.",
+      "checkout": "Passer à la commande",
+      "checkout_help": "Vous pourrez vérifier la livraison et le montant final avant de payer."
     }
   }
 }
