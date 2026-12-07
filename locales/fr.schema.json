@@ -167,5 +167,18 @@
     "start": "Gauche",
     "center": "Centre",
     "end": "Droite"
+  },
+  "carnestly": {
+    "legal": {
+      "name": "Pages de confiance Carnestly",
+      "ready": "Textes légaux complets et relus",
+      "ready_info": "Activer uniquement après validation de l’identité, des coordonnées, des délais, des retours, du médiateur et de la confidentialité. Les pages vides restent masquées.",
+      "mentions": "Page des mentions légales",
+      "terms": "Page des conditions de vente",
+      "shipping": "Page de livraison et retours",
+      "withdrawal": "Page de rétractation",
+      "withdrawal_ready": "Parcours de rétractation testé",
+      "withdrawal_info": "Vérifier les réglages Shopify, la confirmation et la réception d’un accusé durable (contenu, date et heure), y compris entre expédition et livraison."
+    }
   }
 }

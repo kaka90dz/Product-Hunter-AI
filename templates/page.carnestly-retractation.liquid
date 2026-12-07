@@ -1,0 +1,17 @@
+{% block 'container', class: 'w-full max-w-page mx-auto px-margin py-12' %}
+  <div class="max-w-prose mx-auto space-y-6">
+    {% block 'heading', tag: 'h1', variant: 'lg' %}{{ 'carnestly.legal.withdrawal_title' | t }}{% endblock %}
+    {% if settings.carnestly_legal_ready and settings.carnestly_withdrawal_ready and page.content != blank %}
+      {% block 'text', class: 'leading-relaxed' %}{{ 'carnestly.legal.withdrawal_intro' | t }}{% endblock %}
+      <div class="richtext text-base leading-relaxed break-words">{{ page.content }}</div>
+      {% block 'text', class: 'leading-relaxed' %}{{ 'carnestly.legal.withdrawal_steps' | t }}{% endblock %}
+      {% block 'button', url: routes.account_url, variant: 'button-primary', class: 'min-h-14 px-6 w-full sm:w-auto' %}{{ 'carnestly.legal.withdrawal' | t }}{% endblock %}
+      {% block 'text', class: 'leading-relaxed' %}{{ 'carnestly.legal.withdrawal_receipt' | t }}{% endblock %}
+    {% else %}
+      {% render 'carnestly-legal-pending' %}
+      {% if request.design_mode %}
+        {% block 'text', class: 'border border-border rounded-card p-4' %}{{ 'carnestly.legal.withdrawal_editor' | t }}{% endblock %}
+      {% endif %}
+    {% endif %}
+  </div>
+{% endblock %}

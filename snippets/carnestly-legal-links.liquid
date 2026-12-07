@@ -1,0 +1,27 @@
+{% doc %}
+  Navigation to explicitly selected, approved and populated legal pages.
+  @example
+  {% render 'carnestly-legal-links' %}
+{% enddoc %}
+{% if settings.carnestly_legal_ready %}
+  {%- capture legal_links -%}
+    {% if settings.carnestly_legal_mentions.content != blank %}
+      <li><a href="{{ settings.carnestly_legal_mentions.url | escape }}" class="inline-flex items-center min-h-touch-target underline underline-offset-4 text-on-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">{{ 'carnestly.legal.mentions' | t }}</a></li>
+    {% endif %}
+    {% if settings.carnestly_legal_terms.content != blank %}
+      <li><a href="{{ settings.carnestly_legal_terms.url | escape }}" class="inline-flex items-center min-h-touch-target underline underline-offset-4 text-on-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">{{ 'carnestly.legal.terms' | t }}</a></li>
+    {% endif %}
+    {% if settings.carnestly_legal_shipping.content != blank %}
+      <li><a href="{{ settings.carnestly_legal_shipping.url | escape }}" class="inline-flex items-center min-h-touch-target underline underline-offset-4 text-on-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">{{ 'carnestly.legal.shipping' | t }}</a></li>
+    {% endif %}
+    {% if settings.carnestly_legal_withdrawal.content != blank and settings.carnestly_withdrawal_ready %}
+      <li><a href="{{ settings.carnestly_legal_withdrawal.url | escape }}" class="inline-flex items-center min-h-touch-target underline underline-offset-4 text-on-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">{{ 'carnestly.legal.withdrawal' | t }}</a></li>
+    {% endif %}
+  {%- endcapture -%}
+  {% assign legal_links = legal_links | strip %}
+  {% if legal_links != blank %}
+    <nav aria-label="{{ 'carnestly.legal.nav' | t | escape }}">
+      <ul role="list" class="flex flex-wrap gap-x-6 gap-y-2 text-base">{{ legal_links }}</ul>
+    </nav>
+  {% endif %}
+{% endif %}

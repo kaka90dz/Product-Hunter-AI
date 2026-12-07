@@ -1,0 +1,10 @@
+{% block 'container', class: 'w-full max-w-page mx-auto px-margin py-12' %}
+  <div class="max-w-prose mx-auto space-y-6">
+    {% block 'heading', tag: 'h1', variant: 'lg' %}{{ 'carnestly.legal.mentions' | t }}{% endblock %}
+    {% if settings.carnestly_legal_ready and page.content != blank %}
+      <div class="richtext text-base leading-relaxed break-words">{{ page.content }}</div>
+    {% else %}
+      {% render 'carnestly-legal-pending' %}
+    {% endif %}
+  </div>
+{% endblock %}
