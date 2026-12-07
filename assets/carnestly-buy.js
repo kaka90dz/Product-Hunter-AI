@@ -3,6 +3,8 @@
  *
  * - Keeps the hidden variant `id` in step with the colour and offer radios
  *   (named `carnestly-option-<position>`), using the variant map in `script[data-variants]`.
+ * - Disables the add buttons, hides the express checkout buttons and says so in
+ *   `[data-stock-note]` when the chosen colour and offer are not available.
  * - Drives the photo gallery (`[data-gallery]`) and its counter and thumbnails.
  * - Shows the sticky add-to-cart bar (`[data-sticky]`) once the main button
  *   (`[data-sticky-anchor]`) has scrolled away, and hides it at the final band.
@@ -18,7 +20,7 @@ const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: r
 class CarnestlyBuy extends HTMLElement {
   /** @type {AbortController | undefined} */
   #abort;
-  /** @type {Array<{id: number, options: string[], price: string, media: number | null}>} */
+  /** @type {Array<{id: number, options: string[], price: string, available?: boolean, media: number | null}>} */
   #variants = [];
   #index = 0;
   #frame = 0;
@@ -85,6 +87,7 @@ class CarnestlyBuy extends HTMLElement {
     const variant = this.#variants.find((candidate) =>
       candidate.options.every((value, index) => selected[index] === null || selected[index] === value),
     );
+    this.#setAvailable(Boolean(variant) && variant?.available !== false);
     if (!variant) return;
 
     const idInput = this.querySelector('form input[name="id"]');
@@ -111,6 +114,25 @@ class CarnestlyBuy extends HTMLElement {
       thumb.src = slideImage.currentSrc || slideImage.src;
     }
     if (showColor) this.#goTo(variant.media, instant);
+  }
+
+  /**
+   * Turns the add buttons, their labels, the stock note and the express checkout buttons on or off.
+   * @param {boolean} available
+   */
+  #setAvailable(available) {
+    for (const button of this.querySelectorAll('button[name="add"]')) {
+      if (button instanceof HTMLButtonElement) button.disabled = !available;
+    }
+    for (const label of this.querySelectorAll('[data-add-text]')) {
+      if (!(label instanceof HTMLElement)) continue;
+      const text = available ? label.dataset.availableText : label.dataset.unavailableText;
+      if (text) label.textContent = text;
+    }
+    const note = this.querySelector('[data-stock-note]');
+    if (note instanceof HTMLElement) note.textContent = available ? '' : note.dataset.message || '';
+    const payment = this.querySelector('[data-payment-buttons]');
+    if (payment instanceof HTMLElement) payment.hidden = !available;
   }
 
   /**
