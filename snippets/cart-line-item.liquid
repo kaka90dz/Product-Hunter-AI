@@ -133,7 +133,7 @@
 {%- endif -%}
 
 <p id="quantity-help-{{ cart_transition_scope }}-{{ line_transition_key }}" class="text-sm text-on-surface-secondary pb-4">{{ 'carnestly.cart.quantity_help' | t }}</p>
-{% if item.quantity == 1 and item.product.options.size == 2 and item.selling_plan_allocation == blank and item.properties.size == 0 %}
+{% if item.quantity == 1 and item.product.options.size == 2 and item.selling_plan_allocation == blank and item.properties == blank %}
   {% assign selected_offer = item.variant.options.last | downcase %}
   {% assign selected_count = selected_offer | split: ' ' | first %}
   {% if selected_count == '1' and selected_offer contains 'lot' %}
@@ -142,7 +142,8 @@
       {% assign candidate_offer = candidate.options.last | downcase %}
       {% assign candidate_count = candidate_offer | split: ' ' | first %}
       {% if candidate_count == '2' and candidate_found == false and candidate.available and candidate.options.first == item.variant.options.first and candidate_offer contains '2 lots' %}
-        {% if candidate.price > item.variant.price and candidate.quantity_rule.min == 1 %}
+        {% assign candidate_minimum = candidate.quantity_rule.min | default: 1 %}
+        {% if candidate.price > item.variant.price and candidate_minimum == 1 %}
           {% assign candidate_found = true %}
           {% assign double_price = item.variant.price | times: 2 %}
           {% assign saving = double_price | minus: candidate.price %}
