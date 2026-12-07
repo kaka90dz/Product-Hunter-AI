@@ -471,7 +471,7 @@
       "two_total": "Offre 2 lots : {{ price }} au total.",
       "saving": "{{ saving }} d’économie par rapport à 2 offres d’un lot, avant remise supplémentaire.",
       "compare_note": "Comparer l’offre ne modifie pas votre panier.",
-      "empty": "Votre panier est vide. Choisissez votre couleur et votre offre pour commencer.",
+      "empty": "Choisissez votre couleur et votre offre pour commencer.",
       "checkout": "Passer à la commande",
       "checkout_help": "Vous pourrez vérifier la livraison et le montant final avant de payer."
     }
