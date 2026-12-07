@@ -48,6 +48,10 @@
           {%- endfor -%}
         {%- endif -%}
 
+        {% block 'text', class: 'mb-4 leading-relaxed' %}{{ 'carnestly.legal.privacy' | t }}{% endblock %}
+        {% if shop.privacy_policy.body != blank %}
+          {% block 'link', url: shop.privacy_policy.url, class: 'mb-6' %}{{ 'carnestly.legal.privacy_link' | t }}{% endblock %}
+        {% endif %}
         <div class="flex flex-col gap-4">
           <div class="space-y-1.5">
             <label for="contact-name" class="block text-sm font-medium text-on-surface">
@@ -94,7 +98,7 @@
           </div>
 
           <div class="space-y-1.5">
-            <label for="contact-phone" class="block text-sm font-medium text-on-surface">{{ 'contact.phone' | t }}</label>
+            <label for="contact-phone" class="block text-sm font-medium text-on-surface">{{ 'carnestly.legal.phone_optional' | t }}</label>
             <input
               type="tel"
               id="contact-phone"

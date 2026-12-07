@@ -120,5 +120,44 @@
         "info": "Cochez seulement si la livraison est vraiment gratuite pour toutes les commandes (Paramètres > Expédition et livraison)."
       }
     ]
+  },
+  {
+    "name": "t:carnestly.legal.name",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "carnestly_legal_ready",
+        "label": "t:carnestly.legal.ready",
+        "info": "t:carnestly.legal.ready_info",
+        "default": false
+      },
+      {
+        "type": "page",
+        "id": "carnestly_legal_mentions",
+        "label": "t:carnestly.legal.mentions"
+      },
+      {
+        "type": "page",
+        "id": "carnestly_legal_terms",
+        "label": "t:carnestly.legal.terms"
+      },
+      {
+        "type": "page",
+        "id": "carnestly_legal_shipping",
+        "label": "t:carnestly.legal.shipping"
+      },
+      {
+        "type": "page",
+        "id": "carnestly_legal_withdrawal",
+        "label": "t:carnestly.legal.withdrawal"
+      },
+      {
+        "type": "checkbox",
+        "id": "carnestly_withdrawal_ready",
+        "label": "t:carnestly.legal.withdrawal_ready",
+        "info": "t:carnestly.legal.withdrawal_info",
+        "default": false
+      }
+    ]
   }
 ]

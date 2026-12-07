@@ -1,0 +1,9 @@
+{% doc %}
+  Keeps unapproved legal content out of the storefront; details are editor-only.
+  @example
+  {% render 'carnestly-legal-pending' %}
+{% enddoc %}
+<p class="text-base leading-relaxed">{{ 'carnestly.legal.unavailable' | t }}</p>
+{% if request.design_mode %}
+  <p class="border border-border rounded-card p-4 text-base leading-relaxed">{{ 'carnestly.legal.editor_pending' | t }}</p>
+{% endif %}
