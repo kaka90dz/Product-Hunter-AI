@@ -55,16 +55,16 @@
           {% endif %}
           {{ unit_price }}
         </div>
-        <p class="shrink-0 text-sm font-medium"><bdi>{{ item.line_price | money }}</bdi></p>
+        <p class="shrink-0 text-sm font-medium"><bdi>{{ item.final_line_price | money }}</bdi></p>
       </div>
 
       <div class="flex items-center gap-2 mt-1.5">
         <div class="inline-flex items-center border border-border rounded-input">
-          <button type="button" commandfor="{{ cart_id }}" command="--update-quantity" data-delta="-{{ qty_step }}" data-variant-id="{{ item.variant_id }}" data-line-key="{{ item.key }}" data-qty-min="{{ qty_min }}"{% if qty_max != blank %} data-qty-max="{{ qty_max }}"{% endif %} data-qty-step="{{ qty_step }}" class="inline-flex items-center justify-center size-9 text-on-surface-secondary hover:text-on-surface cursor-pointer motion-safe:transition-[color,transform] motion-safe:active:scale-[0.90] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" aria-label="{{ 'product.quantity_decrease' | t: title: safe_title }}">
+          <button type="button" commandfor="{{ cart_id }}" command="--update-quantity" data-delta="-{{ qty_step }}" data-variant-id="{{ item.variant_id }}" data-line-key="{{ item.key }}" data-qty-min="{{ qty_min }}"{% if qty_max != blank %} data-qty-max="{{ qty_max }}"{% endif %} data-qty-step="{{ qty_step }}" class="inline-flex items-center justify-center size-touch-target text-on-surface-secondary hover:text-on-surface cursor-pointer motion-safe:transition-[color,transform] motion-safe:active:scale-[0.90] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" aria-label="{{ 'product.quantity_decrease' | t: title: safe_title }}">
             <span class="inline-flex items-center justify-center shrink-0 size-3.5" aria-hidden="true">{{- 'icon-minus.svg' | inline_asset_content -}}</span>
           </button>
-          <input type="number" inputmode="numeric" value="{{ item.quantity }}" min="{{ qty_min }}"{% if qty_max != blank %} max="{{ qty_max }}"{% endif %} step="{{ qty_step }}" data-quantity-display data-variant-id="{{ item.variant_id }}" data-line-key="{{ item.key }}" data-qty-min="{{ qty_min }}"{% if qty_max != blank %} data-qty-max="{{ qty_max }}"{% endif %} data-qty-step="{{ qty_step }}" aria-label="{{ 'product.quantity_input' | t: title: safe_title }}" class="w-10 h-9 text-center border-0 rounded-none px-1 py-0 bg-transparent text-on-surface text-sm [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none">
-          <button type="button" commandfor="{{ cart_id }}" command="--update-quantity" data-delta="{{ qty_step }}" data-variant-id="{{ item.variant_id }}" data-line-key="{{ item.key }}" data-qty-min="{{ qty_min }}"{% if qty_max != blank %} data-qty-max="{{ qty_max }}"{% endif %} data-qty-step="{{ qty_step }}" class="inline-flex items-center justify-center size-9 text-on-surface-secondary hover:text-on-surface cursor-pointer motion-safe:transition-[color,transform] motion-safe:active:scale-[0.90] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" aria-label="{{ 'product.quantity_increase' | t: title: safe_title }}">
+          <input type="number" inputmode="numeric" value="{{ item.quantity }}" min="{{ qty_min }}"{% if qty_max != blank %} max="{{ qty_max }}"{% endif %} step="{{ qty_step }}" data-quantity-display aria-describedby="quantity-help-{{ cart_transition_scope }}-{{ line_transition_key }}" data-variant-id="{{ item.variant_id }}" data-line-key="{{ item.key }}" data-qty-min="{{ qty_min }}"{% if qty_max != blank %} data-qty-max="{{ qty_max }}"{% endif %} data-qty-step="{{ qty_step }}" aria-label="{{ 'carnestly.cart.quantity' | t: offer: item.variant.title | escape }}" class="w-12 h-touch-target text-center border-0 rounded-none px-1 py-0 bg-transparent text-on-surface text-sm [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none">
+          <button type="button" commandfor="{{ cart_id }}" command="--update-quantity" data-delta="{{ qty_step }}" data-variant-id="{{ item.variant_id }}" data-line-key="{{ item.key }}" data-qty-min="{{ qty_min }}"{% if qty_max != blank %} data-qty-max="{{ qty_max }}"{% endif %} data-qty-step="{{ qty_step }}" class="inline-flex items-center justify-center size-touch-target text-on-surface-secondary hover:text-on-surface cursor-pointer motion-safe:transition-[color,transform] motion-safe:active:scale-[0.90] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" aria-label="{{ 'product.quantity_increase' | t: title: safe_title }}">
             <span class="inline-flex items-center justify-center shrink-0 size-3.5" aria-hidden="true">{{- 'icon-plus.svg' | inline_asset_content -}}</span>
           </button>
         </div>
@@ -105,14 +105,14 @@
           {% endif %}
           {{ unit_price }}
         </div>
-        <p class="text-base font-medium shrink-0"><bdi>{{ item.line_price | money }}</bdi></p>
+        <p class="text-base font-medium shrink-0"><bdi>{{ item.final_line_price | money }}</bdi></p>
       </div>
 
       <div class="flex items-center gap-5 mt-4">
         <div class="inline-flex items-center border border-border rounded-input">
-          <button type="button" commandfor="{{ cart_id }}" command="--update-quantity" data-delta="-{{ qty_step }}" data-variant-id="{{ item.variant_id }}" data-line-key="{{ item.key }}" data-qty-min="{{ qty_min }}"{% if qty_max != blank %} data-qty-max="{{ qty_max }}"{% endif %} data-qty-step="{{ qty_step }}" class="inline-flex items-center justify-center size-9 text-on-surface-secondary hover:text-on-surface cursor-pointer motion-safe:transition-[color,transform] motion-safe:active:scale-[0.90] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" aria-label="{{ 'product.quantity_decrease' | t: title: safe_title }}"><span class="inline-flex items-center justify-center shrink-0 size-3.5" aria-hidden="true">{{- 'icon-minus.svg' | inline_asset_content -}}</span></button>
-          <input type="number" inputmode="numeric" value="{{ item.quantity }}" min="{{ qty_min }}"{% if qty_max != blank %} max="{{ qty_max }}"{% endif %} step="{{ qty_step }}" data-quantity-display data-variant-id="{{ item.variant_id }}" data-line-key="{{ item.key }}" data-qty-min="{{ qty_min }}"{% if qty_max != blank %} data-qty-max="{{ qty_max }}"{% endif %} data-qty-step="{{ qty_step }}" aria-label="{{ 'product.quantity_input' | t: title: safe_title }}" class="w-10 h-9 text-center border-0 rounded-none p-0 bg-transparent text-on-surface text-sm [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none">
-          <button type="button" commandfor="{{ cart_id }}" command="--update-quantity" data-delta="{{ qty_step }}" data-variant-id="{{ item.variant_id }}" data-line-key="{{ item.key }}" data-qty-min="{{ qty_min }}"{% if qty_max != blank %} data-qty-max="{{ qty_max }}"{% endif %} data-qty-step="{{ qty_step }}" class="inline-flex items-center justify-center size-9 text-on-surface-secondary hover:text-on-surface cursor-pointer motion-safe:transition-[color,transform] motion-safe:active:scale-[0.90] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" aria-label="{{ 'product.quantity_increase' | t: title: safe_title }}"><span class="inline-flex items-center justify-center shrink-0 size-3.5" aria-hidden="true">{{- 'icon-plus.svg' | inline_asset_content -}}</span></button>
+          <button type="button" commandfor="{{ cart_id }}" command="--update-quantity" data-delta="-{{ qty_step }}" data-variant-id="{{ item.variant_id }}" data-line-key="{{ item.key }}" data-qty-min="{{ qty_min }}"{% if qty_max != blank %} data-qty-max="{{ qty_max }}"{% endif %} data-qty-step="{{ qty_step }}" class="inline-flex items-center justify-center size-touch-target text-on-surface-secondary hover:text-on-surface cursor-pointer motion-safe:transition-[color,transform] motion-safe:active:scale-[0.90] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" aria-label="{{ 'product.quantity_decrease' | t: title: safe_title }}"><span class="inline-flex items-center justify-center shrink-0 size-3.5" aria-hidden="true">{{- 'icon-minus.svg' | inline_asset_content -}}</span></button>
+          <input type="number" inputmode="numeric" value="{{ item.quantity }}" min="{{ qty_min }}"{% if qty_max != blank %} max="{{ qty_max }}"{% endif %} step="{{ qty_step }}" data-quantity-display aria-describedby="quantity-help-{{ cart_transition_scope }}-{{ line_transition_key }}" data-variant-id="{{ item.variant_id }}" data-line-key="{{ item.key }}" data-qty-min="{{ qty_min }}"{% if qty_max != blank %} data-qty-max="{{ qty_max }}"{% endif %} data-qty-step="{{ qty_step }}" aria-label="{{ 'carnestly.cart.quantity' | t: offer: item.variant.title | escape }}" class="w-12 h-touch-target text-center border-0 rounded-none p-0 bg-transparent text-on-surface text-sm [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none">
+          <button type="button" commandfor="{{ cart_id }}" command="--update-quantity" data-delta="{{ qty_step }}" data-variant-id="{{ item.variant_id }}" data-line-key="{{ item.key }}" data-qty-min="{{ qty_min }}"{% if qty_max != blank %} data-qty-max="{{ qty_max }}"{% endif %} data-qty-step="{{ qty_step }}" class="inline-flex items-center justify-center size-touch-target text-on-surface-secondary hover:text-on-surface cursor-pointer motion-safe:transition-[color,transform] motion-safe:active:scale-[0.90] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" aria-label="{{ 'product.quantity_increase' | t: title: safe_title }}"><span class="inline-flex items-center justify-center shrink-0 size-3.5" aria-hidden="true">{{- 'icon-plus.svg' | inline_asset_content -}}</span></button>
         </div>
         {{ remove_button }}
       </div>
@@ -131,3 +131,33 @@
     </div>
   </div>
 {%- endif -%}
+
+<p id="quantity-help-{{ cart_transition_scope }}-{{ line_transition_key }}" class="text-sm text-on-surface-secondary pb-4">{{ 'carnestly.cart.quantity_help' | t }}</p>
+{% if item.quantity == 1 and item.product.options.size == 2 and item.selling_plan_allocation == blank and item.properties.size == 0 %}
+  {% assign selected_offer = item.variant.options.last | downcase %}
+  {% assign selected_count = selected_offer | split: ' ' | first %}
+  {% if selected_count == '1' and selected_offer contains 'lot' %}
+    {% assign candidate_found = false %}
+    {% for candidate in item.product.variants %}
+      {% assign candidate_offer = candidate.options.last | downcase %}
+      {% assign candidate_count = candidate_offer | split: ' ' | first %}
+      {% if candidate_count == '2' and candidate_found == false and candidate.available and candidate.options.first == item.variant.options.first and candidate_offer contains '2 lots' %}
+        {% if candidate.price > item.variant.price and candidate.quantity_rule.min == 1 %}
+          {% assign candidate_found = true %}
+          {% assign double_price = item.variant.price | times: 2 %}
+          {% assign saving = double_price | minus: candidate.price %}
+          {% assign candidate_price = candidate.price | money %}
+          <div class="border border-border rounded-card p-4 mb-4 space-y-2 text-sm">
+            <p class="font-medium text-on-surface">{{ 'carnestly.cart.two_total' | t: price: candidate_price }}</p>
+            {% if saving > 0 %}
+              {% assign saving_money = saving | money %}
+              <p class="text-on-surface">{{ 'carnestly.cart.saving' | t: saving: saving_money }}</p>
+            {% endif %}
+            <a href="{{ candidate.url | escape }}" class="inline-flex items-center min-h-touch-target underline underline-offset-4 text-on-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">{{ 'carnestly.cart.compare' | t }}</a>
+            <p class="text-on-surface-secondary">{{ 'carnestly.cart.compare_note' | t }}</p>
+          </div>
+        {% endif %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+{% endif %}
