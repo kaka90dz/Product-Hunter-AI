@@ -79,3 +79,4 @@ ligne, et relit le travail de l'autre. Ce fichier est le tableau de bord commun.
   d'export retiré ensuite ; à supprimer par l'utilisateur (la suppression de thème est bloquée pour les IA) — oui.
 
 - 06/12/2026 — Codex — lecture seule de la liste des thèmes et des pages après contrôle `store_info` ; aucun thème atelier trouvé, aucune écriture admin ni envoi — vérifié Carnestly oui.
+- 07/12/2026 — Codex — recontrôle en lecture seule des thèmes après `store_info` : atelier toujours absent ; aucune écriture admin — vérifié Carnestly oui.
