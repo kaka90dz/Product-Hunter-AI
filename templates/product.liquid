@@ -67,7 +67,7 @@
     <script type="application/json" data-variants>
       [
         {%- for variant in offer_product.variants -%}
-          {"id":{{ variant.id }},"options":{{ variant.options | json }},"price":{{ variant.price | money | json }},"media":{% if variant.featured_media %}{{ variant.featured_media.position | minus: 1 }}{% else %}null{% endif %}}{%- unless forloop.last -%},{%- endunless -%}
+          {"id":{{ variant.id }},"options":{{ variant.options | json }},"price":{{ variant.price | money | json }},"available":{{ variant.available | json }},"media":{% if variant.featured_media %}{{ variant.featured_media.position | minus: 1 }}{% else %}null{% endif %}}{%- unless forloop.last -%},{%- endunless -%}
         {%- endfor -%}
       ]
     </script>
@@ -221,13 +221,13 @@
 
               <p class="m-0 text-sm text-on-surface-secondary">{{ 'carnestly.buy.fit_note' | t }}</p>
               <div data-sticky-anchor class="flex flex-col gap-3">
-                {%- if current_variant.available -%}
-                  {% block 'button', type: 'submit', name: 'add', variant: 'button-primary', class: 'relative h-15 w-full overflow-hidden px-6 text-lg font-medium rounded-button shadow-[0_12px_40px_-12px_var(--color-accent)] motion-safe:animate-breathe', attributes: 'aria-describedby="carnestly-buy-error"' %}<span class="relative">{{ 'carnestly.buy.add' | t }} · <bdi data-price-label>{{ price_from }}</bdi></span><span class="pointer-events-none absolute inset-y-0 -start-[60%] w-2/5 -skew-x-12 bg-linear-to-r from-transparent via-white/40 to-transparent motion-safe:animate-shine" aria-hidden="true"></span>{% endblock %}
-                {%- else -%}
-                  {% block 'button', type: 'button', inert: true, disabled: true, variant: 'button-primary', class: 'h-15 px-6 text-base rounded-button w-full' %}{{ 'product.sold_out' | t }}{% endblock %}
-                {%- endif -%}
+                {%- comment -%} Le bouton reste en place ; carnestly-buy.js le désactive si la couleur et l'offre choisies ne sont pas disponibles. {%- endcomment -%}
+                {%- capture add_attributes -%}aria-describedby="carnestly-buy-stock carnestly-buy-error"{% unless current_variant.available %} disabled{% endunless %}{%- endcapture -%}
+                {%- capture add_label -%}<span data-add-text data-available-text="{{ 'carnestly.buy.add' | t | escape }}" data-unavailable-text="{{ 'product.sold_out' | t | escape }}">{% if current_variant.available %}{{ 'carnestly.buy.add' | t }}{% else %}{{ 'product.sold_out' | t }}{% endif %}</span>{%- endcapture -%}
+                {% block 'button', type: 'submit', name: 'add', variant: 'button-primary', class: 'relative h-15 w-full overflow-hidden px-6 text-lg font-medium rounded-button shadow-[0_12px_40px_-12px_var(--color-accent)] motion-safe:animate-breathe disabled:cursor-not-allowed disabled:opacity-50 disabled:shadow-none', attributes: add_attributes %}<span class="relative">{{ add_label }} · <bdi data-price-label>{{ price_from }}</bdi></span><span class="pointer-events-none absolute inset-y-0 -start-[60%] w-2/5 -skew-x-12 bg-linear-to-r from-transparent via-white/40 to-transparent motion-safe:animate-shine" aria-hidden="true"></span>{% endblock %}
+                <div role="status" class="contents"><p id="carnestly-buy-stock" data-stock-note data-message="{{ 'carnestly.buy.unavailable' | t | escape }}" class="m-0 text-sm font-medium text-sale empty:hidden">{% unless current_variant.available %}{{ 'carnestly.buy.unavailable' | t }}{% endunless %}</p></div>
                 <p id="carnestly-buy-error" data-add-to-cart-error role="alert" hidden class="m-0 text-sm text-sale"></p>
-                <div class="[--shopify-accelerated-checkout-button-block-size:var(--spacing-touch-target)] [--shopify-accelerated-checkout-button-border-radius:var(--radius-button)] [--shopify-accelerated-checkout-button-box-shadow:none] [--shopify-accelerated-checkout-skeleton-background-color:var(--color-surface-secondary)]">
+                <div data-payment-buttons{% unless current_variant.available %} hidden{% endunless %} class="[--shopify-accelerated-checkout-button-block-size:var(--spacing-touch-target)] [--shopify-accelerated-checkout-button-border-radius:var(--radius-button)] [--shopify-accelerated-checkout-button-box-shadow:none] [--shopify-accelerated-checkout-skeleton-background-color:var(--color-surface-secondary)]">
                   {{ form | payment_button }}
                 </div>
                 {%- if shop.enabled_payment_types.size > 0 -%}
@@ -303,7 +303,8 @@
           <span class="block truncate text-sm font-medium">{{ offer_product.title | escape }}</span>
           <span class="block text-sm text-on-surface-secondary">{% if color_option %}<span data-color-name>{{ color_option.selected_value | escape }}</span> · {% endif %}<bdi data-price-label>{{ price_from }}</bdi></span>
         </p>
-        {% block 'button', type: 'submit', name: 'add', variant: 'button-primary', class: 'h-12 shrink-0 px-6 text-base font-medium rounded-button', attributes: 'form="carnestly-buy-form"' %}{{ 'carnestly.buy.sticky_add' | t }}{% endblock %}
+        {%- capture sticky_attributes -%}form="carnestly-buy-form"{% unless current_variant.available %} disabled{% endunless %}{%- endcapture -%}
+        {% block 'button', type: 'submit', name: 'add', variant: 'button-primary', class: 'h-12 shrink-0 px-6 text-base font-medium rounded-button disabled:cursor-not-allowed disabled:opacity-50', attributes: sticky_attributes %}<span data-add-text data-available-text="{{ 'carnestly.buy.sticky_add' | t | escape }}" data-unavailable-text="{{ 'product.sold_out' | t | escape }}">{% if current_variant.available %}{{ 'carnestly.buy.sticky_add' | t }}{% else %}{{ 'product.sold_out' | t }}{% endif %}</span>{% endblock %}
       </div>
     </div>
   </carnestly-buy>
