@@ -530,3 +530,18 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
 ### 07/12/2026 — Codex : chantier X1, X2 et contrôles X3
 - PR #17 (pages de confiance, garanties, accès conditionnel à la rétractation) et #18 (panier et comparaison des lots) vers `boutique`, en brouillon en attendant les captures Shopify ; rapport et tests dans `docs/codex/qualite/CONTROLE_X1_X2_2026-12-07.md`, 30 assertions locales réussies, 6 simulations sans débordement ni violation axe, dette de traductions signalée. Aucune publication, modification de prix, de politique ou de donnée Shopify.
 - Recontrôle Shopify le 07/12 : le thème atelier reste absent. PR documentaire #19 fusionnée ; PR de code #17/#18 conservées en brouillon.
+
+### 07/12/2026 — Claude : liaison Shopify vérifiée, relecture de Codex, demandes C2/C3 traitées
+- Liaison : « Carnestly — atelier » (thème 214406529362) est relié à `boutique` et identique au thème publié
+  (sommes de contrôle + captures ordinateur et téléphone). **Synchronisation bloquée** depuis : les fusions du 07/12
+  (#17, #18, #21, #22, #23, #24) ne sont pas arrivées sur l'atelier. `boutique-en-ligne` n'est relié à aucun thème.
+  À débloquer par l'utilisateur dans Shopify.
+- Compilation CSS automatique vérifiée : par rapport au CSS d'origine, seules des classes inutilisées disparaissent ;
+  toutes les animations utilisées restent.
+- Relecture des PR de Codex #17 (pages légales), #18 (panier), #21 (traductions), #22 (panier) : rien de bloquant,
+  aucune donnée inventée, aucun secret.
+- PR #23 (C2) : une couleur/offre indisponible ne peut plus être ajoutée au panier (boutons « Épuisé », message,
+  paiement express masqué). Test Playwright local réussi. PR #24 (C3) : pas de pop-up sur les pages légales, le contact
+  et les politiques. Les deux fusionnées dans `boutique`, CSS recompilé.
+- Chantier : deux nouveaux lots pour Codex, X4 (référencement et partage) et X5 (pages de navigation) ; réponse sur le
+  périmètre des traductions (français seulement).
