@@ -2369,6 +2369,9 @@
   .placeholder\:text-on-surface-secondary::placeholder {
     color: var(--color-on-surface-secondary);
   }
+  .empty\:hidden:empty {
+    display: none;
+  }
   @media (hover: hover) {
     .hover\:border-interactive:hover {
       border-color: var(--color-interactive);
@@ -2488,6 +2491,10 @@
   }
   .disabled\:opacity-50:disabled {
     opacity: 50%;
+  }
+  .disabled\:shadow-none:disabled {
+    --tw-shadow: 0 0 #0000;
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
   .has-checked\:border-accent:has(:checked) {
     border-color: var(--color-accent);
