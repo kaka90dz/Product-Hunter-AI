@@ -427,7 +427,22 @@
 
     {% render 'notification-host' %}
     {% render 'theme-scripts' %}
-    {%- unless template.name == 'cart' or template.name == 'password' or template contains 'customers' -%}{% render 'carnestly-popup' %}{%- endunless -%}
+    {%- liquid
+      # Pop-up -10 % (lot C3) : jamais sur le panier, le mot de passe, le compte client,
+      # les pages légales Carnestly (dont la rétractation en ligne), le contact et les politiques.
+      assign popup_allowed = true
+      if template.name == 'cart' or template.name == 'password' or template.name == 'policy' or template contains 'customers'
+        assign popup_allowed = false
+      endif
+      if template.name == 'page'
+        if template.suffix contains 'carnestly-' or template.suffix == 'contact'
+          assign popup_allowed = false
+        endif
+      endif
+      if popup_allowed
+        render 'carnestly-popup'
+      endif
+    -%}
     {% render 'command-polyfill' %}
   </body>
 </html>
