@@ -526,3 +526,6 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   `AGENTS.md`, `CLAUDE.md`, `docs/codex/TACHES.md` et D19 mis à jour.
 - En attente de l'utilisateur : installer l'application GitHub de Shopify et relier les deux branches ; supprimer les
   thèmes « TEST qui triche » et « Export GitHub (temporaire) ».
+
+### 07/12/2026 — Codex : chantier X1, X2 et contrôles X3
+- PR #17 (pages de confiance, garanties, accès conditionnel à la rétractation) et #18 (panier et comparaison des lots) vers `boutique`, en brouillon en attendant les captures Shopify ; rapport et tests dans `docs/codex/qualite/CONTROLE_X1_X2_2026-12-07.md`, 30 assertions locales réussies, 6 simulations sans débordement ni violation axe, dette de traductions signalée. Aucune publication, modification de prix, de politique ou de donnée Shopify.
