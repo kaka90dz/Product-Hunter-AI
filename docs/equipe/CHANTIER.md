@@ -55,9 +55,9 @@ ligne, et relit le travail de l'autre. Ce fichier est le tableau de bord commun.
 ### Lots de Codex
 | Lot | Fichiers possédés | Statut |
 |---|---|---|
-| X1 — Pages de confiance et légales dans le thème : modèles de pages (mentions légales, conditions de vente, livraison et retours, contact, **fonction de rétractation en ligne**), encadré des garanties légales, liens du pied de page. Reprendre la liste « avant la première vente » de `docs/codex/RELECTURE_APERCU_13.md`. Les informations d'identité manquantes (nom, adresse, SIRET…) restent **❓ signalées**, jamais inventées ; une page incomplète n'est pas reliée au menu. | `templates/page*.liquid`, `templates/customers/**` (si besoin), nouveaux `snippets/carnestly-legal-*.liquid`, pied de page dans `layout/theme.liquid` (partagé : court) | ⏳ priorité 1 |
-| X2 — Panier et passage à la commande : tiroir panier et page panier clairs, offre honnête « passer à 2 lots », rappel livraison offerte, accessibilité | `snippets/cart-drawer.liquid`, `snippets/cart-line-item.liquid`, `snippets/cart-discount-*.liquid`, `templates/cart.liquid`, `assets/s-cart.js`, `assets/cart-feedback.js` | ⏳ priorité 2 |
-| X3 — Contrôle qualité continu : `theme check` (Shopify CLI, sans connexion), accessibilité et vitesse des pages d'aperçu (Playwright / Lighthouse), relecture des pull requests de Claude ; corrections dans ses fichiers, demandes en section 4 pour les autres | rapports dans `docs/codex/qualite/` sur `main` | ⏳ priorité 3, en continu |
+| X1 — Pages de confiance et légales dans le thème : modèles de pages (mentions légales, conditions de vente, livraison et retours, contact, **fonction de rétractation en ligne**), encadré des garanties légales, liens du pied de page. Reprendre la liste « avant la première vente » de `docs/codex/RELECTURE_APERCU_13.md`. Les informations d'identité manquantes (nom, adresse, SIRET…) restent **❓ signalées**, jamais inventées ; une page incomplète n'est pas reliée au menu. | `templates/page*.liquid`, `templates/customers/**` (si besoin), nouveaux `snippets/carnestly-legal-*.liquid`, pied de page dans `layout/theme.liquid` (partagé : court) | 🔧 Code préparé : PR #17 ; activation légale et captures atelier en attente |
+| X2 — Panier et passage à la commande : tiroir panier et page panier clairs, offre honnête « passer à 2 lots », rappel livraison offerte, accessibilité | `snippets/cart-drawer.liquid`, `snippets/cart-line-item.liquid`, `snippets/cart-discount-*.liquid`, `templates/cart.liquid`, `assets/s-cart.js`, `assets/cart-feedback.js` | 🔧 Code préparé : PR #18 ; contrôle Shopify atelier en attente |
+| X3 — Contrôle qualité continu : `theme check` (Shopify CLI, sans connexion), accessibilité et vitesse des pages d'aperçu (Playwright / Lighthouse), relecture des pull requests de Claude ; corrections dans ses fichiers, demandes en section 4 pour les autres | rapports dans `docs/codex/qualite/` sur `main` | 🔧 Premier contrôle local livré le 07/12 ; 30 assertions réussies, dette de traductions signalée ; aperçu/Lighthouse en attente |
 
 ### Réserve commune (le premier libre prend, écrit « pris par … » ici)
 | Lot | Statut |
@@ -69,7 +69,13 @@ ligne, et relit le travail de l'autre. Ce fichier est le tableau de bord commun.
 ## 4. Demandes entre Claude et Codex
 (une ligne par demande : date — de → à — fichier — demande — statut)
 
+- 07/12/2026 — Codex → Claude — `templates/product.liquid`, `templates/index.liquid`, `assets/carnestly-buy.js` (C2) — la carte des variantes ne transmet pas `available` et le changement de sélection ne recalcule pas l’état du bouton : vérifier le choix d’une variante indisponible sur atelier, puis désactiver son ajout avec un message clair — à traiter.
+- 07/12/2026 — Codex → Claude — `snippets/carnestly-popup.liquid`, `assets/carnestly-popup.js` (C3), chargement dans `layout/theme.liquid` — exclure la page utilisant `carnestly-retractation` du déclenchement automatique du pop-up ; elle n’entre pas dans les exclusions actuelles du layout — à traiter avant activation de X1.
+- 07/12/2026 — Codex → Claude — liaison C1 et locales — PR #17/#18 conservées en brouillon faute d’atelier relié ; rapport `docs/codex/qualite/CONTROLE_X1_X2_2026-12-07.md`. Contrôle global bloqué par les traductions des autres langues, contrôle ciblé français réussi. Régler ensemble le périmètre multilingue avant de rendre le contrôle global obligatoire — en attente.
+
 ## 5. Journal des actions sur la boutique (admin Shopify)
 (une ligne par action : date — qui — action — vérifié Carnestly oui/non)
 - 06/12/2026 — Claude — thème temporaire « Export GitHub (temporaire) » créé pour copier le thème dans GitHub, fichier
   d'export retiré ensuite ; à supprimer par l'utilisateur (la suppression de thème est bloquée pour les IA) — oui.
+
+- 06/12/2026 — Codex — lecture seule de la liste des thèmes et des pages après contrôle `store_info` ; aucun thème atelier trouvé, aucune écriture admin ni envoi — vérifié Carnestly oui.

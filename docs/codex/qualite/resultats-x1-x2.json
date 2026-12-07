@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-07",
+  "baseline": "720438f",
+  "scope": "Simulations locales, pas de rendu Shopify ni de données réelles de client",
+  "fixtures": {
+    "assertions": 30,
+    "passed": true,
+    "scope": "Local Liquid fixtures; Shopify runtime not exercised"
+  },
+  "visual": [
+    {
+      "name": "garanties",
+      "width": 390,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "name": "garanties",
+      "width": 1440,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "name": "retractation",
+      "width": 390,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "name": "retractation",
+      "width": 1440,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "name": "panier",
+      "width": 390,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "name": "panier",
+      "width": 1440,
+      "overflow": false,
+      "violations": []
+    }
+  ],
+  "theme_check": {
+    "baseline": {
+      "OrphanedSnippet:warning": 1,
+      "MatchingTranslations:error": 5049,
+      "UnusedAssign:warning": 10,
+      "UnusedDocParam:warning": 6
+    },
+    "x1": {
+      "OrphanedSnippet:warning": 1,
+      "MatchingTranslations:error": 5790,
+      "UnusedAssign:warning": 10,
+      "UnusedDocParam:warning": 6
+    },
+    "x2": {
+      "OrphanedSnippet:warning": 1,
+      "MatchingTranslations:error": 5379,
+      "UnusedAssign:warning": 10,
+      "UnusedDocParam:warning": 6
+    }
+  },
+  "toolkit": {
+    "x1": {
+      "success": true,
+      "files": 14
+    },
+    "x2": {
+      "success": true,
+      "files": 5
+    }
+  },
+  "versions": {
+    "@shopify/cli": "5.2.1",
+    "@shopify/theme-check-node": "4.1.0",
+    "@tailwindcss/cli": "4.3.3",
+    "playwright": "1.65.2",
+    "@axe-core/playwright": "4.14.1",
+    "liquidjs": "10.31.0"
+  }
+}
