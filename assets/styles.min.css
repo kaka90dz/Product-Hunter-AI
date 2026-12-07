@@ -733,9 +733,6 @@
   .h-5 {
     height: calc(var(--spacing) * 5);
   }
-  .h-9 {
-    height: calc(var(--spacing) * 9);
-  }
   .h-10 {
     height: calc(var(--spacing) * 10);
   }
@@ -759,6 +756,9 @@
   }
   .h-full {
     height: 100%;
+  }
+  .h-touch-target {
+    height: var(--spacing-touch-target);
   }
   .max-h-8 {
     max-height: calc(var(--spacing) * 8);
@@ -825,9 +825,6 @@
   }
   .w-5 {
     width: calc(var(--spacing) * 5);
-  }
-  .w-10 {
-    width: calc(var(--spacing) * 10);
   }
   .w-12 {
     width: calc(var(--spacing) * 12);
