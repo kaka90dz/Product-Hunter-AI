@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-10",
+  "results": [
+    {
+      "name": "contact",
+      "width": 390,
+      "overflow": false,
+      "translationMissing": false,
+      "violations": [
+        {
+          "id": "frame-title",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "#PBarNextFrame"
+              ],
+              "summary": "Fix any of the following:\n  Element has no title attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "panier-vide",
+      "width": 390,
+      "overflow": false,
+      "translationMissing": false,
+      "violations": [
+        {
+          "id": "frame-title",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "#PBarNextFrame"
+              ],
+              "summary": "Fix any of the following:\n  Element has no title attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "tiroir",
+      "width": 390,
+      "overflow": false,
+      "translationMissing": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".shopify-payment-button__button"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.59 (foreground color: #ffffff, background color: #1990c6, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "frame-title",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "#PBarNextFrame"
+              ],
+              "summary": "Fix any of the following:\n  Element has no title attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "comparaison",
+      "width": 390,
+      "visible": true,
+      "href": "/products/cache-espace-siege-auto?variant=55749841912146"
+    },
+    {
+      "name": "panier-rempli",
+      "width": 390,
+      "overflow": false,
+      "translationMissing": false,
+      "violations": [
+        {
+          "id": "frame-title",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "#PBarNextFrame"
+              ],
+              "summary": "Fix any of the following:\n  Element has no title attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "quantite-plus",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "name": "checkout-bouton",
+      "width": 390,
+      "submitterName": "checkout",
+      "height": 56
+    },
+    {
+      "name": "suppression",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "name": "contact",
+      "width": 1440,
+      "overflow": false,
+      "translationMissing": false,
+      "violations": [
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "nodes": [
+            {
+              "target": [
+                "#PBarNextFrame",
+                "._GrabberButton_3033z_8"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        },
+        {
+          "id": "frame-title",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "#PBarNextFrame"
+              ],
+              "summary": "Fix any of the following:\n  Element has no title attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "panier-vide",
+      "width": 1440,
+      "overflow": false,
+      "translationMissing": false,
+      "violations": [
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "nodes": [
+            {
+              "target": [
+                "#PBarNextFrame",
+                "._GrabberButton_3033z_8"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        },
+        {
+          "id": "frame-title",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "#PBarNextFrame"
+              ],
+              "summary": "Fix any of the following:\n  Element has no title attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "tiroir",
+      "width": 1440,
+      "overflow": false,
+      "translationMissing": false,
+      "violations": [
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "nodes": [
+            {
+              "target": [
+                "#PBarNextFrame",
+                "._GrabberButton_3033z_8"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".shopify-payment-button__button"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.59 (foreground color: #ffffff, background color: #1990c6, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "frame-title",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "#PBarNextFrame"
+              ],
+              "summary": "Fix any of the following:\n  Element has no title attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "comparaison",
+      "width": 1440,
+      "visible": true,
+      "href": "/products/cache-espace-siege-auto?variant=55749841912146"
+    },
+    {
+      "name": "panier-rempli",
+      "width": 1440,
+      "overflow": false,
+      "translationMissing": false,
+      "violations": [
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "nodes": [
+            {
+              "target": [
+                "#PBarNextFrame",
+                "._GrabberButton_3033z_8"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        },
+        {
+          "id": "frame-title",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "#PBarNextFrame"
+              ],
+              "summary": "Fix any of the following:\n  Element has no title attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "quantite-plus",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "name": "checkout-bouton",
+      "width": 1440,
+      "submitterName": "checkout",
+      "height": 56
+    },
+    {
+      "name": "suppression",
+      "width": 1440,
+      "passed": true
+    }
+  ]
+}

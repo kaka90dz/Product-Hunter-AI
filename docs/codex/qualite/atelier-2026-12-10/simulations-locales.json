@@ -1,0 +1,38 @@
+[
+  {
+    "name": "garanties",
+    "width": 390,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "garanties",
+    "width": 1440,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "retractation",
+    "width": 390,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "retractation",
+    "width": 1440,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "panier",
+    "width": 390,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "panier",
+    "width": 1440,
+    "overflow": false,
+    "violations": []
+  }
+]

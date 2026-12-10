@@ -55,6 +55,7 @@ const fixtures=[
  ['other-color',i=>i.product.variants[0].options[0]='Café',false],['subscription',i=>i.selling_plan_allocation={id:1},false],
  ['custom-properties',i=>i.properties=[['Text','Example']],false],['no-offer-option',i=>i.product.options=['Couleur'],false],
  ['higher-total',i=>i.product.variants[0].price=5500,true],['min-two',i=>i.product.variants[0].quantity_rule.min=2,false],
+ ['no-properties',i=>delete i.properties,true],['no-quantity-rule',i=>delete i.product.variants[0].quantity_rule,true],
 ];
 let cartHTML;
 for(const [name,mutate,show] of fixtures){const item=structuredClone(baseItem);mutate(item);html=await render2('snippets/cart-line-item.liquid',{item,cart_id:'cart',compact:true,unit_price:'',remove_button:''});check(html.includes('Comparer avec')===show,name);if(name==='higher-total')check(!html.includes('d’économie'),'No invented saving');if(name==='one'){cartHTML=html;check(html.includes('22,41'),'Discounted total');check(html.includes('39,90'),'Actual double offer price');check(html.includes('9,90'),'Real quantity comparison');}}

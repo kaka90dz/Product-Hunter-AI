@@ -26,3 +26,25 @@ SHOPIFY_CLI_NO_ANALYTICS=1 shopify theme check --path /chemin/du/theme --output 
 ```
 
 Ce contrôle global échoue actuellement sur les clés absentes des autres langues, y compris avant nos changements. Le rapport donne les totaux avant/après ; aucune désactivation du contrôle n'est livrée. Ne pas déduire d'un test local réussi que la boutique est conforme, publiée ou reliée à GitHub.
+
+## Après l’intégration dans l’atelier
+
+La correction #21 découpe les traductions trop longues. Pour rejouer les contrôles sur le code actuel, utiliser une copie de `boutique` à jour pour les deux chemins X1 et X2. Le script contient maintenant deux cas supplémentaires concernant les champs facultatifs du panier. Le fichier `resultats-x1-x2.json` conserve les résultats historiques du premier contrôle.
+
+Contrôle supplémentaire, sans dépendance ni connexion :
+
+```sh
+node controler-limites-locales.mjs /chemin/du/theme
+```
+
+Il vérifie les limites Shopify des fichiers de langue français et par défaut ; le validateur Liquid utilisé lors du premier contrôle n’avait pas signalé leur dépassement.
+
+## Vérification réelle de l’atelier
+
+`controle-atelier.mjs` utilise les mêmes dépendances Playwright et axe. Après avoir vérifié `store_info` = Carnestly et identifié le thème atelier non publié, copier le script dans le dossier contenant ces dépendances, puis :
+
+```sh
+node controle-atelier.mjs ID_DU_THEME_ATELIER DOSSIER_DE_SORTIE_HORS_DEPOT
+```
+
+Le script ajoute une offre au panier de sa session anonyme puis la supprime, refuse les cookies facultatifs et n’envoie ni contact ni paiement. Il utilise les animations réduites et sort en erreur si une étape du parcours échoue. Lire aussi les violations axe dans `resultats.json`. Les captures de produits restent hors du dépôt public pour ne pas y recopier les photos du fournisseur.
