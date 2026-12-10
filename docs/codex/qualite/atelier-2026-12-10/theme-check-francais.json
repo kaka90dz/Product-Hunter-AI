@@ -1,0 +1,178 @@
+{
+  "valid": true,
+  "issues": [
+    {
+      "filePath": "snippets/swatch.liquid",
+      "check": "OrphanedSnippet",
+      "severity": "warning",
+      "startRow": 1,
+      "startColumn": 1,
+      "endRow": 1,
+      "endColumn": 2,
+      "message": "This snippet is not referenced by any other files"
+    },
+    {
+      "filePath": "templates/product.liquid",
+      "check": "UnusedAssign",
+      "severity": "warning",
+      "startRow": 35,
+      "startColumn": 5,
+      "endRow": 35,
+      "endColumn": 51,
+      "message": "The variable 'colors_count' is assigned but not used"
+    },
+    {
+      "filePath": "templates/product.liquid",
+      "check": "UnusedAssign",
+      "severity": "warning",
+      "startRow": 49,
+      "startColumn": 3,
+      "endRow": 49,
+      "endColumn": 72,
+      "message": "The variable 'media_phone' is assigned but not used"
+    },
+    {
+      "filePath": "templates/product.liquid",
+      "check": "UnusedAssign",
+      "severity": "warning",
+      "startRow": 50,
+      "startColumn": 3,
+      "endRow": 50,
+      "endColumn": 74,
+      "message": "The variable 'media_console' is assigned but not used"
+    },
+    {
+      "filePath": "templates/product.liquid",
+      "check": "UnusedAssign",
+      "severity": "warning",
+      "startRow": 51,
+      "startColumn": 3,
+      "endRow": 51,
+      "endColumn": 73,
+      "message": "The variable 'media_buckle' is assigned but not used"
+    },
+    {
+      "filePath": "templates/product.liquid",
+      "check": "UnusedAssign",
+      "severity": "warning",
+      "startRow": 52,
+      "startColumn": 3,
+      "endRow": 52,
+      "endColumn": 75,
+      "message": "The variable 'media_measures' is assigned but not used"
+    },
+    {
+      "filePath": "templates/product.liquid",
+      "check": "UnusedAssign",
+      "severity": "warning",
+      "startRow": 55,
+      "startColumn": 3,
+      "endRow": 55,
+      "endColumn": 66,
+      "message": "The variable 'final_cta' is assigned but not used"
+    },
+    {
+      "filePath": "templates/product.liquid",
+      "check": "UnusedAssign",
+      "severity": "warning",
+      "startRow": 57,
+      "startColumn": 3,
+      "endRow": 57,
+      "endColumn": 41,
+      "message": "The variable 'contact_url' is assigned but not used"
+    },
+    {
+      "filePath": "templates/product.liquid",
+      "check": "UnusedAssign",
+      "severity": "warning",
+      "startRow": 58,
+      "startColumn": 3,
+      "endRow": 58,
+      "endColumn": 229,
+      "message": "The variable 'check_svg' is assigned but not used"
+    },
+    {
+      "filePath": "templates/product.liquid",
+      "check": "UnusedAssign",
+      "severity": "warning",
+      "startRow": 61,
+      "startColumn": 3,
+      "endRow": 61,
+      "endColumn": 207,
+      "message": "The variable 'cross_svg' is assigned but not used"
+    },
+    {
+      "filePath": "templates/index.liquid",
+      "check": "UnusedAssign",
+      "severity": "warning",
+      "startRow": 54,
+      "startColumn": 3,
+      "endRow": 54,
+      "endColumn": 75,
+      "message": "The variable 'media_measures' is assigned but not used"
+    },
+    {
+      "filePath": "snippets/drawer.liquid",
+      "check": "UnusedDocParam",
+      "severity": "warning",
+      "startRow": 17,
+      "startColumn": 3,
+      "endRow": 17,
+      "endColumn": 102,
+      "message": "The parameter 'title' is never passed to this snippet."
+    },
+    {
+      "filePath": "snippets/drawer.liquid",
+      "check": "UnusedDocParam",
+      "severity": "warning",
+      "startRow": 18,
+      "startColumn": 3,
+      "endRow": 18,
+      "endColumn": 247,
+      "message": "The parameter 'close_button' is never passed to this snippet."
+    },
+    {
+      "filePath": "snippets/drawer.liquid",
+      "check": "UnusedDocParam",
+      "severity": "warning",
+      "startRow": 21,
+      "startColumn": 3,
+      "endRow": 21,
+      "endColumn": 87,
+      "message": "The parameter 'class' is never passed to this snippet."
+    },
+    {
+      "filePath": "snippets/cart-line-item.liquid",
+      "check": "UnusedDocParam",
+      "severity": "warning",
+      "startRow": 13,
+      "startColumn": 3,
+      "endRow": 13,
+      "endColumn": 82,
+      "message": "The parameter 'class' is never passed to this snippet."
+    },
+    {
+      "filePath": "snippets/cart-line-item.liquid",
+      "check": "UnusedDocParam",
+      "severity": "warning",
+      "startRow": 14,
+      "startColumn": 3,
+      "endRow": 14,
+      "endColumn": 96,
+      "message": "The parameter 'attributes' is never passed to this snippet."
+    },
+    {
+      "filePath": "snippets/placeholder-texture.liquid",
+      "check": "UnusedDocParam",
+      "severity": "warning",
+      "startRow": 9,
+      "startColumn": 3,
+      "endRow": 9,
+      "endColumn": 78,
+      "message": "The parameter 'alt' is never passed to this snippet."
+    }
+  ],
+  "errorCount": 0,
+  "warningCount": 17,
+  "infoCount": 0
+}

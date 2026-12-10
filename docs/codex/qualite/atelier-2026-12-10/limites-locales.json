@@ -1,0 +1,14 @@
+[
+  {
+    "fichier": "fr.json",
+    "traductions": 371,
+    "maximumCaracteres": 494,
+    "reussi": true
+  },
+  {
+    "fichier": "en.default.json",
+    "traductions": 371,
+    "maximumCaracteres": 494,
+    "reussi": true
+  }
+]

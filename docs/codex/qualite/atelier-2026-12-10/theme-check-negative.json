@@ -1,0 +1,18 @@
+{
+  "valid": false,
+  "issues": [
+    {
+      "filePath": "locales/fr.json",
+      "check": "MatchingTranslations",
+      "severity": "error",
+      "startRow": 1,
+      "startColumn": 23206,
+      "endRow": 1,
+      "endColumn": 23897,
+      "message": "The translation for 'carnestly.cart.checkout' is missing"
+    }
+  ],
+  "errorCount": 1,
+  "warningCount": 0,
+  "infoCount": 0
+}

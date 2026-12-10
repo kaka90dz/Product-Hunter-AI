@@ -545,3 +545,6 @@ Tâche 07 préparée pour Codex : outil IA gratuit « même geste, autre décor 
   et les politiques. Les deux fusionnées dans `boutique`, CSS recompilé.
 - Chantier : deux nouveaux lots pour Codex, X4 (référencement et partage) et X5 (pages de navigation) ; réponse sur le
   périmètre des traductions (français seulement).
+
+### 10/12/2026 — Codex : atelier vérifié, panier terminé et contrôle français
+- Reprise des travaux du 07/12 : X1/X2 et corrections #17/#18/#21/#22 reçues dans l’atelier, puis vérification des changements C2/C3 de Claude. Tests réels téléphone/ordinateur : ajout, comparaison, quantité et suppression réussis, aucune traduction manquante ni débordement dans les vues contrôlées. Rapport `docs/codex/qualite/CONTROLE_ATELIER_2026-12-10.md`, captures et résultats datés. #26 fusionnée : contrôle global adapté aux langues actives, sans erreur, 17 avertissements ; test négatif français réussi. Informations légales, parcours de rétractation, mesure Lighthouse et signalement de contraste restent à traiter. Aucune publication, commande, remise ni modification de prix ; X4/X5 restent dans la file du chantier.
