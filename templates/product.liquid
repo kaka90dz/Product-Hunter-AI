@@ -152,12 +152,7 @@
           {%- endif -%}
         </div>
 
-        <ul role="list" class="stagger-fade-in m-0 flex list-none flex-col gap-2.5 p-0 text-base">
-          {%- for i in (1..4) -%}
-            {%- assign tick_key = 'carnestly.buy.tick_' | append: i -%}
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 inline-flex size-5 shrink-0 items-center justify-center rounded-full bg-interactive text-interactive-text">{{ check_svg_xs }}</span><span>{{ tick_key | t }}</span></li>
-          {%- endfor -%}
-        </ul>
+        {% render 'carnestly-fit-guide' %}
 
         <s-product-form class="block" data-product-form data-product-id="{{ offer_product.id }}" data-error-message="{{ 'cart.update_error' | t | escape }}">
           <script type="application/json" data-product-view-payload>{{ offer_product | standard_event_data: 'view' }}</script>
@@ -192,7 +187,7 @@
                     assign offer_per_seat = 'carnestly.buy.per_seat' | t: price: offer_seat
                     assign offer_saving = ''
                     if forloop.first
-                      assign offer_sub = 'carnestly.buy.offer_one_sub' | t
+                      assign offer_sub = 'carnestly.buy.details_content' | t
                     else
                       assign offer_sub = 'carnestly.buy.offer_two_sub' | t: price: second_lot
                       if saving_cents > 0
@@ -219,7 +214,6 @@
               {%- comment -%} Seul identifiant envoyé au panier ; carnestly-buy.js le recopie depuis la couleur et l'offre choisies. {%- endcomment -%}
               <input type="hidden" name="id" value="{{ current_variant.id }}">
 
-              <p class="m-0 text-sm text-on-surface-secondary">{{ 'carnestly.buy.fit_note' | t }}</p>
               <div data-sticky-anchor class="flex flex-col gap-3">
                 {%- comment -%} Le bouton reste en place ; carnestly-buy.js le désactive si la couleur et l'offre choisies ne sont pas disponibles. {%- endcomment -%}
                 {%- capture add_attributes -%}aria-describedby="carnestly-buy-stock carnestly-buy-error"{% unless current_variant.available %} disabled{% endunless %}{%- endcapture -%}
@@ -241,6 +235,13 @@
             </div>
           {% endform %}
         </s-product-form>
+
+        <ul role="list" class="stagger-fade-in m-0 flex list-none flex-col gap-2.5 p-0 text-base">
+          {%- for i in (1..4) -%}
+            {%- assign tick_key = 'carnestly.buy.tick_' | append: i -%}
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 inline-flex size-5 shrink-0 items-center justify-center rounded-full bg-interactive text-interactive-text">{{ check_svg_xs }}</span><span>{{ tick_key | t }}</span></li>
+          {%- endfor -%}
+        </ul>
 
         <ul role="list" class="m-0 grid list-none grid-cols-2 gap-x-3 gap-y-4 border-t border-border p-0 pt-5 text-sm font-medium">
           <li class="flex items-center gap-2"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>{{ 'carnestly.buy.trust_payment' | t }}</li>
@@ -316,7 +317,7 @@
   <div class="border-t border-border py-16 md:py-20" aria-labelledby="pdp-steps-title">
     <div class="flex max-w-xl flex-col gap-3">
       {% block 'overline', class: 'text-accent' %}{{ 'carnestly.steps.overline' | t }}{% endblock %}
-      {% block 'heading', tag: 'h2', variant: 'lg', class: 'max-md:text-4xl leading-none tracking-tight', attributes: 'id="pdp-steps-title"' %}{{ 'carnestly.steps.title' | t }}{% endblock %}
+      {% block 'heading', tag: 'h2', variant: 'lg', class: 'max-md:text-4xl leading-none tracking-tight', attributes: 'id="pdp-steps-title" tabindex="-1"' %}{{ 'carnestly.steps.title' | t }}{% endblock %}
       {% block 'text', variant: 'lg', class: 'text-on-surface-secondary' %}{{ 'carnestly.steps.text' | t }}{% endblock %}
     </div>
     <ol role="list" class="mt-8 grid gap-4 md:grid-cols-3">
